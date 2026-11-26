@@ -1,0 +1,145 @@
+{
+  "site": "bongacams",
+  "name": "BongaCams",
+  "verdict": "Yes, from her profile only: once she has withdrawn at least $100, the model help pages let her link OnlyFans in her profile's Social Networks section, though the newer performer agreement lists only Instagram, X, Snapchat, Reddit and her own website.",
+  "cells": {
+    "onlyfans": {
+      "answer": "limits",
+      "label": "profile only, after $100 withdrawn",
+      "means": "The model help pages (FAQ, undated) list OnlyFans and Fansly among the accounts she may link, in \"Profile, photo, video\" > \"Social Networks\". She may show them only once she has withdrawn at least $100 from the site, which reads as $100 actually paid out to her, not tokens sitting in her balance; models can cash out from $50, so that can take one or two payouts. The catch: the performer agreement (last revision 24.07.2026), which says its newest version wins, lists only Instagram, Twitter, Snapchat, Reddit and a personal website, and bans advertising any site it doesn't expressly allow. So she uses the profile field only, and keeps OnlyFans out of chat, the topic, her stream and private messages.",
+      "rules": [
+        {"quote": "On the site, you can provide links to the following social media accounts: Instagram, X (Twitter), Snapchat, TikTok, OnlyFans, Fansly, and Reddit.", "url": "https://en.bongamodels.com/faq", "file": "da66b4f1c79503c8"},
+        {"quote": "You can mention your social media accounts if you have withdrawn at least $100 from the site.", "url": "https://en.bongamodels.com/faq", "file": "da66b4f1c79503c8"},
+        {"quote": "This rule will not apply for links to Model’s or Studio’s accounts in Instagram, Twitter, Snapchat, Reddit nor to Model’s/Studio’s personal website which are allowed to be added by the Model/Studio to their BongaCams Profile.", "url": "https://en.bongamodels.com/terms", "file": "e22012e425bcf147"}
+      ]
+    },
+    "social": {
+      "answer": "limits",
+      "label": "profile only, after $100 withdrawn",
+      "means": "Instagram, X, Snapchat, TikTok and Reddit go in the same Social Networks section, under the same $100-withdrawn condition. BongaCams wants her on social media: it has an auto-tweet tool that links her account to X, and runs contests where she posts on X or Instagram and tags BongaCams. Outside the profile, the agreement fines \"publishing of links to other Internet resources\" ($25) and bans swapping contact details with members, so in chat she says ‘my socials are on my profile’ rather than typing a link. Facebook and LinkedIn count as personal information and are banned.",
+      "rules": [
+        {"quote": "You can add links to allowed social networks to your profile in the “Profile, photo, video” > “Social Networks” section.", "url": "https://en.bongamodels.com/faq", "file": "da66b4f1c79503c8"},
+        {"quote": "Autotweeting – Make social networks work for you and your popularity by synchronising BongaCams and X (Twitter)!", "url": "https://en.bongamodels.com/faq", "file": "da66b4f1c79503c8"},
+        {"quote": "E-mail addresses from outside the Websites, online messenger IDs (such as: Yahoo!, MSN, ICQ, Skype, etc.), permanent addresses, social accounts (Facebook, LinkedIn), etc. are considered personal information and are forbidden to be asked and/or provided.", "url": "https://en.bongamodels.com/terms", "file": "e22012e425bcf147"}
+      ]
+    },
+    "linkPage": {
+      "answer": "no",
+      "label": "no: not on either allowed list",
+      "means": "Neither the help pages nor the agreement list Linktree, Beacons or any link-in-bio page, and both lists are closed: anything the agreement doesn't expressly allow counts as advertising another site. Posting one would be \"publishing of links to other Internet resources\", a $25 fine. The only way in would be to call it her personal website, and no page says a link page counts as one. She doesn't need one here, since the help pages let her link OnlyFans directly.",
+      "rules": [
+        {"quote": "Advertising other websites or services is strictly prohibited, unless expressly allowed by the Website Operator in this Agreement.", "url": "https://en.bongamodels.com/terms", "file": "e22012e425bcf147"},
+        {"quote": "Publishing of links to other Internet resources $ 25.00", "url": "https://en.bongamodels.com/terms", "file": "e22012e425bcf147"}
+      ]
+    },
+    "ownSite": {
+      "answer": "limits",
+      "label": "profile only, next to her socials",
+      "means": "Both the help pages and the agreement let her add a link to her personal website, but only in her BongaCams profile, with her social links. The help page ties these links to the same $100-withdrawn rule. On her stream, in chat, in the topic or in messages, the same link is a fineable outside link. Her site must not be, or point to, another live cam site: advertising other cam sites can be fined at once with no warning.",
+      "rules": [
+        {"quote": "In addition, you can give a link to your personal site.", "url": "https://en.bongamodels.com/faq", "file": "da66b4f1c79503c8"},
+        {"quote": "nor to Model’s/Studio’s personal website which are allowed to be added by the Model/Studio to their BongaCams Profile.", "url": "https://en.bongamodels.com/terms", "file": "e22012e425bcf147"}
+      ]
+    },
+    "elsewhere": {
+      "answer": "yes",
+      "label": "yes, help pages explain multi-streaming",
+      "means": "She may stream to other sites at the same time; the FAQ walks her through sending one OBS stream to BongaCams and other cam sites with \"Add new cam site\". What she cannot do is mention or promote those other cam sites on BongaCams: referring to another live cam site is a $50 fine, and posting or broadcasting its link is $100.",
+      "rules": [
+        {"quote": "Click “Add new cam site”, and an additional window will open.", "url": "https://en.bongamodels.com/faq", "file": "da66b4f1c79503c8"},
+        {"quote": "Specify the site’s name, and add the stream key and the server, which can be found on your streaming page on BongaModels", "url": "https://en.bongamodels.com/faq", "file": "da66b4f1c79503c8"}
+      ]
+    }
+  },
+  "route": {
+    "steps": [
+      "first: withdraw at least $100 in total from BongaCams",
+      "Profile, photo, video > Social Networks: OnlyFans, plus Instagram or X",
+      "chat and private messages: only ‘my links are on my profile’"
+    ],
+    "why": "The help pages name OnlyFans as an allowed profile link, and BongaCams' own forum representative said the same in 2023.",
+    "risk": "If BongaCams goes by its newer agreement, which leaves OnlyFans off its list, the link could be treated as advertising; the safest version links only Instagram or X in the profile and puts OnlyFans on those accounts."
+  },
+  "never": [
+    "Any link or site name in chat, the topic, her stream or private messages ($25 for a link)",
+    "Naming another live cam site by text, logo or picture ($50), or posting its link ($100)",
+    "Giving or asking for contact details, Facebook or LinkedIn, or answering \"later\" instead of a clear no",
+    "Asking for payment outside BongaCams ($50, or $100 with payment details)",
+    "Spamming her own referral link in chat ($25)",
+    "Social links in her profile before she has withdrawn $100"
+  ],
+  "penalty": {
+    "text": "A first breach normally brings a warning, but advertising other cam sites can be fined at once; fines run from $25 to $100, come out of her payouts and can double for repeats.",
+    "quote": "However, in case of the egregious violation (e.g. advertising of other webcam websites and/or referring their direct links) the Website Operator reserves the right to fine the Performer immediately without giving a prior warning.",
+    "url": "https://en.bongamodels.com/terms",
+    "file": "e22012e425bcf147"
+  },
+  "practice": [
+    {
+      "point": "BongaCams' own representative wrote in 2023 that advertising other platforms is banned except Instagram, X, Snapchat, TikTok, OnlyFans and Reddit, and can lead to suspension. That backs the help pages over the 2026 agreement, though it is from before 2024.",
+      "quote": "We wish to clarify that advertising third-party platforms, except for Instagram, X (formerly Twitter), Snapchat, TikTok, OnlyFans, and Reddit, is strictly prohibited on our site.",
+      "source": "acf",
+      "ref": "acf1205138",
+      "url": "https://www.ambercutie.com/forums/posts/1205138/",
+      "date": "2023-09-15",
+      "kind": "staff"
+    },
+    {
+      "point": "In 2021 the profile links needed $500 earned, not $100 withdrawn, and BongaCams' representative said a newer model could still share these accounts in chat or private messages. This is from before 2024; today's agreement fines links outside the profile and bans swapping contact details, so she shouldn't rely on the chat part.",
+      "quote": "This function is available to models, who have earned at least $500 on BongaCams. However, you can still share your Instagram, Twitter, Snapchat, Tiktok, OnlyFans, Reddit or link to a personal website with members in your chat room or private messages.",
+      "source": "acf",
+      "ref": "acf1108931",
+      "url": "https://www.ambercutie.com/forums/posts/1108931/",
+      "date": "2021-06-29",
+      "kind": "staff"
+    },
+    {
+      "point": "In 2023 a member reported a model who kept pushing her gaming streams on other platforms from her BongaCams room. Reports seemed to change nothing for weeks, and after a warning she switched to telling viewers to check her X. This is from before 2024; it suggests enforcement is slow and driven by reports, not that it is allowed.",
+      "quote": "I know I and several others have reported her and nothing is done.",
+      "source": "acf",
+      "ref": "acf1204928",
+      "url": "https://www.ambercutie.com/forums/posts/1204928/",
+      "date": "2023-09-13",
+      "kind": "first-hand"
+    },
+    {
+      "point": "A third-party guide (undated) says moderators don't watch every show but act quickly on member complaints, so a report from a fan or a rival is the usual way a fine starts.",
+      "quote": "Permanently, moderators will not watch the show, but they promptly respond to the complaints of members.",
+      "source": "web",
+      "ref": "1a22413fe07c89b3",
+      "url": "https://camstargirl.com/bongacams-rules/",
+      "date": "",
+      "kind": "advice"
+    },
+    {
+      "point": "A member wrote in 2024 that most BongaCams models advertise their Instagram, and that it isn't treated as banned personal information.",
+      "quote": "Many social media are allowed on BongaCams, most models advertise their Instagram, this can hardly be considered personal information.",
+      "source": "acf",
+      "ref": "acf1217823",
+      "url": "https://www.ambercutie.com/forums/posts/1217823/",
+      "date": "2024-01-14",
+      "kind": "advice"
+    },
+    {
+      "point": "BongaCams asks models to tag it on social media and reposts their best posts, and its contests ask for posts on X or Instagram, so being active there is welcome.",
+      "quote": "Join us on social networks, tag BongaCams – and all our followers will see the reposts of your best posts!",
+      "source": "acf",
+      "ref": "acf1246712",
+      "url": "https://www.ambercutie.com/forums/posts/1246712/",
+      "date": "2024-11-18",
+      "kind": "staff"
+    }
+  ],
+  "contradictions": [
+    "The model FAQ (undated) lets her link Instagram, X, Snapchat, TikTok, OnlyFans, Fansly, Reddit and her own site. The performer agreement (last revision 24.07.2026), which says its latest revision takes precedence, lists only Instagram, Twitter, Snapchat, Reddit and her own site, and bans advertising any site it doesn't expressly allow. So TikTok, OnlyFans and Fansly are allowed by the help page but not by the agreement.",
+    "The $100-withdrawn condition appears only in the FAQ; the agreement has no threshold. In 2021 BongaCams' forum representative gave it as $500 earned.",
+    "BongaModels' sign-up page offers \"Promotion of your accounts on OnlyFans, Instagram, and other social networks\" as a benefit, in line with the FAQ, not the agreement."
+  ],
+  "unknowns": [
+    "Whether \"withdrawn at least $100\" means her payouts in total or one payout, and whether a studio model's payouts count, is not said.",
+    "No page says whether she may say her handles aloud on stream or in chat once they are in her profile.",
+    "No page names Linktree or any link-in-bio page, or says whether one counts as a personal website.",
+    "No post in the forum data reports a fine for an OnlyFans link in the profile."
+  ],
+  "flags": []
+}

@@ -1,0 +1,94 @@
+{
+  "site": "camsoda",
+  "name": "CamSoda",
+  "verdict": "Yes, but only by a side door: CamSoda's training pages tell her to send cam fans to OnlyFans while its terms ban advertising on the site, so she lists Instagram, X or Bluesky on her profile and lets those accounts lead to OnlyFans.",
+  "cells": {
+    "onlyfans": {
+      "answer": "limits",
+      "label": "grey: training yes, terms no",
+      "means": "CamSoda University, the site's own free course, says yes: send cam viewers to OnlyFans, mention your content platforms at the end of a show, pin your subscription in your bio. CamSoda's Terms (last changed 7 May 2025) say no: she may not use the site to advertise any goods or services or send any commercial message, and anyone can report her room for \"Advertising\". The course is advice and the Terms are the rule she signed, so the Terms win if an admin acts. There is no OnlyFans field, so in practice she never names OnlyFans on CamSoda and says her links are on her socials.",
+      "rules": [
+        {"quote": "You will not use the Platform to solicit funds from any other user nor to advertise or solicit for any goods or services, including, by way of example only and not a limitation, in-person meetings.", "url": "https://www.camsoda.com/support/terms", "file": "9a6eef2ab836a756"},
+        {"quote": "You will not use the Platform to distribute or share any chain letters, advertisements, spam or any other type of commercial message through the Platform.", "url": "https://www.camsoda.com/support/terms", "file": "9a6eef2ab836a756"},
+        {"quote": "Cross-promoting between them—directing cam viewers to your content platform and vice versa—increases overall reach without requiring you to produce entirely different content.", "url": "https://www.camsoda.com/university/business/income-goals", "file": "c92ed7f093bc0400"}
+      ]
+    },
+    "social": {
+      "answer": "yes",
+      "label": "yes: Instagram, X, Bluesky profile fields",
+      "means": "Her profile has fields for Instagram, X and Bluesky, plus an Amazon wishlist, and the help pages tell her to put her social names in her bio and ask fans to follow. She can connect X so CamSoda tweets each time her show starts. TikTok and Reddit have no field, but the bio advice ends in \"etc.\", so a handle typed in the bio fits. The only catch is what she says with them: ‘follow me’ is fine, ‘pay me on another site’ is not.",
+      "rules": [
+        {"quote": "You have the options to add your Amazon Wishlist link, your Instagram, Bluesky, and your Twitter / X account.", "url": "https://www.camsoda.com/support/faq/linking-your-social-media-accounts", "file": "1ea55db9572607c8"},
+        {"quote": "Add your social media names to your bio (Twitter / X, Instagram, Bluesky, etc...).", "url": "https://www.camsoda.com/support/faq/camsoda-model-profile-advice", "file": "3ed72f5ee3e7c3ac"},
+        {"quote": "Encourage your fans to follow you and connect your Twitter account to automatically post when you come online.", "url": "https://www.camsoda.com/support/faq/camsoda-model-profile-advice", "file": "3ed72f5ee3e7c3ac"}
+      ]
+    },
+    "linkPage": {
+      "answer": "silent",
+      "label": "not addressed for her profile",
+      "means": "No CamSoda page says whether she may put a Linktree or Beacons link on her CamSoda profile, and there is no field for one. CamSoda likes link pages pointing the other way: it gives free daily boosts when her X bio or Linktree links to CamSoda, and its course tells her to put a link page in her Instagram bio. A link page listing OnlyFans, posted on CamSoda, would run into the advertising ban, so she keeps it one step away on Instagram or X.",
+      "rules": []
+    },
+    "ownSite": {
+      "answer": "silent",
+      "label": "not addressed",
+      "means": "No page mentions a model linking her own website. The Terms expect users to post links to outside websites and say CamSoda takes no responsibility for them, so links are not banned as such. But the same Terms ban advertising goods or services, so a site that sells anything is caught by that. A plain site with nothing for sale is the safer version, and even that is untested.",
+      "rules": []
+    },
+    "elsewhere": {
+      "answer": "limits",
+      "label": "yes, except during a private show",
+      "means": "She may stream on other sites at the same time as CamSoda. When she accepts a CamSoda private show, she must end every other broadcast until that show is over. If CamSoda gave her the Exclusive tag, she may not stream anywhere else at all while live on CamSoda; it checks with spot checks and member reports, and a breach costs the tag plus a penalty.",
+      "rules": [
+        {"quote": "You may broadcast on other platforms when you are not in a private show.", "url": "https://www.camsoda.com/support/faq/general-rules-for-broadcasting", "file": "f308f820869cd8bb"},
+        {"quote": "When you accept a private show on CamSoda, you are expected to end any other active broadcasts for the duration of that show.", "url": "https://www.camsoda.com/support/faq/general-rules-for-broadcasting", "file": "f308f820869cd8bb"},
+        {"quote": "Creators who hold the Exclusive designation agree not to broadcast on other platforms at any time while live on CamSoda.", "url": "https://www.camsoda.com/support/faq/general-rules-for-broadcasting", "file": "f308f820869cd8bb"}
+      ]
+    }
+  },
+  "route": {
+    "steps": [
+      "CamSoda profile: Instagram, X or Bluesky field, and the same handles in her bio",
+      "her Instagram or X bio: a link page such as Linktree or Beacons",
+      "the link page: OnlyFans"
+    ],
+    "why": "CamSoda's own fields and help pages ask for these social links, and the word OnlyFans never appears on CamSoda.",
+    "risk": "The advertising ban is broad and never defined, so an admin who decides her socials exist only to sell OnlyFans could still warn or suspend her, and no page or forum post shows how strictly CamSoda reads it."
+  },
+  "never": [
+    "Naming OnlyFans to send viewers there, in chat, on stream, in her bio or in private messages",
+    "An OnlyFans card, QR code or logo on her stream, even though one course page suggests a card",
+    "Asking for payment off CamSoda: Venmo, PayPal, CashApp or any other deal outside the site",
+    "Streaming on another site during a CamSoda private show",
+    "Streaming anywhere else while live, if she holds the Exclusive tag",
+    "Ignoring an admin who asks to talk to her"
+  ],
+  "penalty": {
+    "text": "CamSoda can suspend or close her account without warning for breaking the Terms, and if it closes her for a breach she loses the Credits left in her account.",
+    "quote": "We may, in our sole discretion, without advance notice, terminate or suspend your access to all or part of the Platform at any time, with or without notice, for any reason, including, without limitation, breach of this Agreement or in the event that we determine to cease operating the Platform.",
+    "url": "https://www.camsoda.com/support/terms",
+    "file": "9a6eef2ab836a756"
+  },
+  "practice": [
+    {
+      "point": "No post in the forum data reports a CamSoda model warned or banned over OnlyFans or links, so how CamSoda enforces its advertising ban is unknown. Asked in 2023 whether CamSoda would mind links to her own blog, a model said most token sites are relaxed but their rules can be vague, so ask support first. This is from before 2024.",
+      "quote": "most token sites are pretty relaxed with linking blogs or websites. i recommend reading the ToS just to have all your ducks in a row before posting links. you can also send messages to support asking for allowance/clarification if you are still unclear because the ToS can sometimes be a bit ambiguous.",
+      "source": "acf",
+      "ref": "acf1209603",
+      "url": "https://www.ambercutie.com/forums/posts/1209603/",
+      "date": "2023-10-22",
+      "kind": "advice"
+    }
+  ],
+  "contradictions": [
+    "CamSoda University (its pages carry a 2026 footer but no date of their own) tells her to cross-promote OnlyFans, mention other content platforms at the end of a show, pin a subscription in her bio and put a card on her stream. The Terms (last changed 7 May 2025) ban advertising any goods or services and any commercial message on the site. The course footer is newer, but the course is advice and the Terms are the rule.",
+    "The broadcasting rules ban \"requests for offsite transactions\", while a University page calls a subscription service from another provider normal for established models; no page says whether pointing fans to OnlyFans counts as an offsite transaction."
+  ],
+  "unknowns": [
+    "No model agreement or model-only rules page could be saved; the Terms are the general user terms.",
+    "The course says \"mention the subscription\" and \"pin it in your bio\" without saying whether it means CamSoda's own fan club or an outside site like OnlyFans.",
+    "No page addresses a Linktree, Beacons or own-website link on her CamSoda profile.",
+    "No page or forum post shows CamSoda warning or fining anyone for an OnlyFans or link-page mention."
+  ],
+  "flags": []
+}

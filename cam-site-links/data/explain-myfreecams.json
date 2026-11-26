@@ -1,0 +1,162 @@
+{
+  "site": "myfreecams",
+  "name": "MyFreeCams",
+  "verdict": "Not directly by the written rules, which ban advertising other commercial sites, so she mentions her X or Instagram quietly on MyFreeCams and lets those accounts lead to OnlyFans, even though models report MyFreeCams has let OnlyFans links slide because the two sites shared an owner.",
+  "cells": {
+    "onlyfans": {
+      "answer": "no",
+      "label": "no: bans third-party commercial sites",
+      "means": "The Rules for Models (last edited 24 September 2026) ban advertising \"competing websites or third-party commercial websites\", and promoting other websites is on the Forbidden list, where most items mean a ban the first time. OnlyFans is never named, but it is a paid site, so a link or plug in her profile, room topic, chat or stream breaks the written rule. Models on the forum say OnlyFans links are tolerated because the same man owned both sites, and MFC's own application asks for her OnlyFans username, but no MFC page allows it and that owner died in March 2026. So OnlyFans stays one step away, on her X or Instagram.",
+      "rules": [
+        {"quote": "Models are not allowed to advertise competing websites or third-party commercial websites.", "url": "https://wiki.myfreecams.com/wiki/Rules_for_Models", "file": "29f213baa060f24b"},
+        {"quote": "Promoting other websites or services (spamming).", "url": "https://wiki.myfreecams.com/wiki/Rules_for_Models", "file": "29f213baa060f24b"}
+      ]
+    },
+    "social": {
+      "answer": "limits",
+      "label": "an unobtrusive mention, not a pitch",
+      "means": "She may mention her social media, personal profiles and wishlists \"in an unobtrusive manner\". MFC never defines unobtrusive, but the sentence sits under the heading \"Advertising and spam\", right after the ban on advertising commercial sites, and the matching Forbidden item says \"(spamming)\"; mass MFC mail or PMs to members she doesn't know are banned too. Read together, it means mentioned, not pushed: her handles in her MFC profile or MFC Share profile (which has a place to link socials), and said when a fan asks, but not a banner, the handle in every message, or a mass PM. Swapping contact details one to one with a member is allowed.",
+      "rules": [
+        {"quote": "As long as it is done in an unobtrusive manner, models are allowed to mention their personal profiles, social media, and wishlists.", "url": "https://wiki.myfreecams.com/wiki/Rules_for_Models", "file": "29f213baa060f24b"},
+        {"quote": "Models may not send mass MFC mail or PMs to members they do not know.", "url": "https://wiki.myfreecams.com/wiki/Rules_for_Models", "file": "29f213baa060f24b"},
+        {"quote": "Here you can create your bio, link your social media accounts, set your watermarks, set your VIPs and Managers, etc.", "url": "https://wiki.myfreecams.com/wiki/MFC_Share", "file": "c8a58dbb9fab958d"}
+      ]
+    },
+    "linkPage": {
+      "answer": "silent",
+      "label": "not addressed",
+      "means": "No MFC page names Linktree, Beacons or any link-in-bio page. The nearby rules allow an unobtrusive mention of her social media but ban advertising third-party commercial sites, so a link page listing OnlyFans, posted on MFC, would likely be read as advertising. She keeps the link page on her X or Instagram, not on MFC.",
+      "rules": []
+    },
+    "ownSite": {
+      "answer": "no",
+      "label": "no: caught by the commercial-site ban",
+      "means": "No rule names a model's own website, but she may not advertise third-party commercial sites or promote other websites, and her own paid site is one. The allowance used to include homepages: a 2017 forum post quotes the wiki letting models mention \"personal profiles, homepages, wishlists\", while today's page says \"personal profiles, social media, and wishlists\". To sell, she uses MFC Share, where she can list items, clubs and videos for tokens.",
+      "rules": [
+        {"quote": "Models are not allowed to advertise competing websites or third-party commercial websites.", "url": "https://wiki.myfreecams.com/wiki/Rules_for_Models", "file": "29f213baa060f24b"},
+        {"quote": "Promoting other websites or services (spamming).", "url": "https://wiki.myfreecams.com/wiki/Rules_for_Models", "file": "29f213baa060f24b"},
+        {"quote": "You can sell anything on your MFC Share profile by listing it as an Item.", "url": "https://wiki.myfreecams.com/wiki/MFC_Share", "file": "c8a58dbb9fab958d"}
+      ]
+    },
+    "elsewhere": {
+      "answer": "yes",
+      "label": "yes, no penalty for split-camming",
+      "means": "She may stream on other sites at the same time, and MFC says there is no penalty; it even recommends re-streaming services for it. MFC discourages it, saying models who work only on MFC earn much more, and an older guide page (2021) still says not to split-cam, but that is advice about connection speed, not a rule. What she still cannot do is name or promote those other cam sites on MFC.",
+      "rules": [
+        {"quote": "It is allowed for models to work on multiple sites at the same time. There is no penalty for it.", "url": "https://wiki.myfreecams.com/wiki/Rules_for_Models", "file": "29f213baa060f24b"},
+        {"quote": "If you choose to split-cam, it is highly recommended to use a re-streaming service to deliver the highest possible stream quality to all sites you are broadcasting to.", "url": "https://wiki.myfreecams.com/wiki/Rules_for_Models", "file": "29f213baa060f24b"}
+      ]
+    }
+  },
+  "route": {
+    "steps": [
+      "MFC profile or MFC Share profile: her X or Instagram, mentioned once",
+      "chat: her handle only when a fan asks",
+      "her X or Instagram bio: a link page",
+      "the link page: OnlyFans"
+    ],
+    "why": "MFC allows an unobtrusive mention of her social media, and the OnlyFans link then lives off MFC.",
+    "risk": "MFC never defines unobtrusive and most Forbidden items mean a ban the first time, so repeating the handle or naming OnlyFans in chat could cost her the account and the tokens earned while breaking the rule."
+  },
+  "never": [
+    "Naming or linking OnlyFans or a clip store in her profile, topic, chat or stream, going by the written rules",
+    "Naming or promoting any other cam site on MFC",
+    "Text or watermarks on her avatar",
+    "Mass MFC mail or PMs to members she does not know",
+    "Asking for, or taking, payment outside MFC"
+  ],
+  "penalty": {
+    "text": "Most Forbidden things, including promoting other websites, mean a ban the first time with no warning, and even if she gets her account back she loses the tokens earned while breaking the rule.",
+    "quote": "Most of them constitute Zero-Tolerance violations which means you will be banned the first time it happens, without warning.",
+    "url": "https://wiki.myfreecams.com/wiki/Rules_for_Models",
+    "file": "29f213baa060f24b"
+  },
+  "practice": [
+    {
+      "point": "A model's 2025 list of rules that get you banned says MFC lets models mention and even link their OnlyFans. This goes against the written rules, and no MFC page says it.",
+      "quote": "One notable exception is with OnlyFans. MyFreeCams allows you to not only mention, but link your OnlyFans account with your MFC account.",
+      "source": "acf",
+      "ref": "acf1251914",
+      "url": "https://www.ambercutie.com/forums/posts/1251914/",
+      "date": "2025-01-14",
+      "kind": "advice"
+    },
+    {
+      "point": "A model said in 2023 that pushing her OnlyFans link on her MFC stream brought her more followers than paid promotion, and that MFC allows it because of shared ownership. This is from before 2024 and contradicts the written rule.",
+      "quote": "I get more new followers myself, for free, if I just log onto MFC, and pump my OF link out there on my stream. Which mfc allows (unlike SM).",
+      "source": "acf",
+      "ref": "acf1202232",
+      "url": "https://www.ambercutie.com/forums/posts/1202232/",
+      "date": "2023-08-22",
+      "kind": "first-hand"
+    },
+    {
+      "point": "Another model said in 2023 that whenever she goes on MFC she advertises her OnlyFans link constantly, and reported no trouble. This is from before 2024.",
+      "quote": "when I get on MFC (rarely now, only a couple times per month) I advertise my OF link constantly.",
+      "source": "acf",
+      "ref": "acf1178233",
+      "url": "https://www.ambercutie.com/forums/posts/1178233/",
+      "date": "2023-01-23",
+      "kind": "first-hand"
+    },
+    {
+      "point": "Asked in 2022 about Fansly, a forum moderator said Fansly probably isn't allowed but OnlyFans is, because the same owner held both sites. So the tolerance, if real, is for OnlyFans only, not other fan sites. This is from before 2024.",
+      "quote": "Onlyfans is OK because they are owned by the MFC owner.",
+      "source": "acf",
+      "ref": "acf1140831",
+      "url": "https://www.ambercutie.com/forums/posts/1140831/",
+      "date": "2022-02-02",
+      "kind": "advice"
+    },
+    {
+      "point": "After the man who owned both MFC and OnlyFans died in March 2026, a model said she understood both sit in a trust since 2024 and expects things to carry on. Nothing official was posted, so the OnlyFans tolerance rests on an ownership tie that could change.",
+      "quote": "My understanding is OF and MFC are in a trust since 2024 so I assume things will continue as is for now..",
+      "source": "acf",
+      "ref": "acf1292432",
+      "url": "https://www.ambercutie.com/forums/posts/1292432/",
+      "date": "2026-03-23",
+      "kind": "hearsay"
+    },
+    {
+      "point": "A 2017 answer: she can tell fans to check her Twitter and keep other links there, but promoting another cam site on MFC in any way can get her warned, suspended or banned. This is from before 2024, and it is the same route that works today.",
+      "quote": "a model can absolutely say \"please go look at my twitter for more information\" and then post a link to a different camsite on her twitter account, but if she promotes other camsites on MFC in any way she's breaking TOS and can be warned, suspended, or potentially even banned.",
+      "source": "acf",
+      "ref": "acf870747",
+      "url": "https://www.ambercutie.com/forums/posts/870747/",
+      "date": "2017-08-07",
+      "kind": "advice"
+    },
+    {
+      "point": "In 2017 models said clip-store links such as ManyVids were no longer allowed on MFC and pointed sellers to MFC Share instead. This is from before 2024.",
+      "quote": "you can no longer post links to your manyvids store on MFC",
+      "source": "acf",
+      "ref": "acf896233",
+      "url": "https://www.ambercutie.com/forums/posts/896233/",
+      "date": "2017-11-19",
+      "kind": "advice"
+    },
+    {
+      "point": "Also from 2017: most models put their Twitter on MFC and promote their clip sites from Twitter, not from MFC. This is from before 2024.",
+      "quote": "Most models advertise their Twitter on MFC, and then promote their clipsites through there.",
+      "source": "acf",
+      "ref": "acf896187",
+      "url": "https://www.ambercutie.com/forums/posts/896187/",
+      "date": "2017-11-18",
+      "kind": "advice"
+    }
+  ],
+  "contradictions": [
+    "MFC's own model application asks for her \"OnlyFans username\" next to her X, Instagram, TikTok and Bluesky names, while the Rules for Models ban advertising third-party commercial sites. The form shows MFC expects her to have OnlyFans, not that she may promote it.",
+    "Forum posts from 2022 to 2025 say MFC allows OnlyFans links; no MFC page says so, and the Rules for Models were last edited 24 September 2026.",
+    "The model guide (last edited 6 March 2021) says not to split-cam; the newer Rules for Models (24 September 2026) say it is allowed with no penalty."
+  ],
+  "unknowns": [
+    "MFC never defines \"unobtrusive\" or says how often a mention is too often.",
+    "No page names Linktree or any link-in-bio page.",
+    "The Model Agreement she signs was not saved, so any rule in it is unread.",
+    "Whether the OnlyFans tolerance models describe survives the owner's death in March 2026 is unknown."
+  ],
+  "flags": [
+    "onlyfans: the written rules give no, but MFC's own application asks for her \"OnlyFans username:\" and four forum posts from 2022 to 2025 (two first-hand) say MFC lets models link OnlyFans. If those reports hold, the answer in practice is closer to limits; no MFC page states the allowance, so no stands on the text."
+  ]
+}

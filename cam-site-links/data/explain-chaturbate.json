@@ -1,0 +1,102 @@
+{
+  "site": "chaturbate",
+  "name": "Chaturbate",
+  "verdict": "Yes: she can link her OnlyFans from the Social Media section of her bio, but she must keep it out of the room subject, the bio location field, her stream and any sales pitch in chat or private messages.",
+  "cells": {
+    "onlyfans": {
+      "answer": "limits",
+      "label": "bio Social Media section only",
+      "means": "She adds OnlyFans in the Social Media section of her bio. That is the list on her Bio tab that she fills with \"Add new social media\", not the free-text About Me box. Models say OnlyFans and Fansly have been choices there since June 2024. It must stay out of the room subject, the bio location field and stream overlays, and she should not push it in chat or private messages, because Chaturbate bans promoting live-streaming sites and OnlyFans now has live shows too.",
+      "rules": [
+        {"quote": "Unlike other sites, we do not prohibit the promotion of third-party sites. However, we ask that you limit such promotions to the ‘Social Media’ section of your bio.", "url": "https://chaturcommunity.com/community-guidelines-and-platform-safety", "file": "6fc84f85f26347cf"},
+        {"quote": "Community members may not post links (or references to links or third party sites generally) in their room subject or as their location in their bio pages.", "url": "https://chaturbate.com/terms/", "file": "211a60c2a6d7e45c"},
+        {"quote": "you may not use the Platform to promote or advertise any third-party products, sites, or services that deliver live-streaming content.", "url": "https://chaturbate.com/terms/", "file": "211a60c2a6d7e45c"}
+      ]
+    },
+    "social": {
+      "answer": "limits",
+      "label": "bio Social Media list; can sell access",
+      "means": "She adds Instagram, X, Snapchat and similar accounts on her Bio tab with \"Add new social media\". Chaturbate even lets her charge tokens for access to some of them. It suggests she make them under her Chaturbate username. She should not hand out handles in chat or private messages: in November 2026 a model was warned for giving her Twitter in a private message.",
+      "rules": [
+        {"quote": "To add social accounts, head to your “Bio” and click “Add new social media.”", "url": "https://support.chaturbate.com/hc/en-us/articles/360048893591-Sell-Access-to-Your-Social-Media", "file": "ff2417721438d976"},
+        {"quote": "However, we ask that you limit such promotions to the ‘Social Media’ section of your bio.", "url": "https://chaturcommunity.com/community-guidelines-and-platform-safety", "file": "6fc84f85f26347cf"},
+        {"quote": "To help protect your privacy (and for recognition of your brand), it’s recommended that you create new social profiles with your Chaturbate username.", "url": "https://support.chaturbate.com/hc/en-us/articles/360048893151-Get-Users-Into-Your-Room", "file": "1e0cc728d6369381"}
+      ]
+    },
+    "linkPage": {
+      "answer": "limits",
+      "label": "same as any site: bio only",
+      "means": "No Chaturbate page names Linktree, Beacons or AllMyLinks. A link page counts as an outside site, so the same rule applies: put it in the bio's Social Media section, never in the room subject or the location field. Chaturbate says it may narrow which sites she can link to later. To be safe, she should keep other live cam sites off the page she links from Chaturbate.",
+      "rules": [
+        {"quote": "Unlike other sites, we do not prohibit the promotion of third-party sites. However, we ask that you limit such promotions to the ‘Social Media’ section of your bio.", "url": "https://chaturcommunity.com/community-guidelines-and-platform-safety", "file": "6fc84f85f26347cf"},
+        {"quote": "We reserve the right to further restrict where links may be shared and to which third party websites you may link or reference.", "url": "https://chaturbate.com/terms/", "file": "211a60c2a6d7e45c"}
+      ]
+    },
+    "ownSite": {
+      "answer": "limits",
+      "label": "yes, if it's not a cam site",
+      "means": "She may mention and link her own homepage from her bio. Chaturbate's own bio course uses a link to an outside \"VIP page\" as its example. Her site must not offer live webcam shows, and its web address must not contain or misspell the word Chaturbate. She must not ask Chaturbate viewers to pay her there, because payments off Chaturbate are banned apart from wish lists.",
+      "rules": [
+        {"quote": "You will not advertise commercial websites that offer live webcam streams, under any circumstances; but Community Members are allowed to mention their own personal profiles, homepages and wish lists.", "url": "https://chaturbate.com/terms/appendix-c/", "file": "b3503ce388a85914"},
+        {"quote": "<a href=\"https://your-link.com\">Check out my VIP page</a>", "url": "https://chaturcommunity.com/course/update-your-bio", "file": "95bd4b97253650ad"},
+        {"quote": "register any domain name which incorporates or is a \"misspelling\" or variation of \"Chaturbate.\"", "url": "https://chaturbate.com/terms/appendix-b/", "file": "6c3c78ef1c6bfcf3"}
+      ]
+    },
+    "elsewhere": {
+      "answer": "yes",
+      "label": "yes, even at the same time",
+      "means": "She can stream on other sites, even while she is live on Chaturbate. Nothing in the data asks her to be exclusive. The catch is that she must not tell her Chaturbate room where else she is live, or promote any other cam site through Chaturbate. Models confirm this: streaming on two sites at once is fine as long as she never sends Chaturbate viewers to the other stream.",
+      "rules": [
+        {"quote": "Community Members are also free to use other video streaming platforms either at different times or at the same time as such Community Members use our Platform", "url": "https://chaturbate.com/terms/", "file": "211a60c2a6d7e45c"},
+        {"quote": "it is prohibited to use the Platform to solicit any Community Member(s) to utilize another product, site, or service that delivers live-streaming content.", "url": "https://chaturbate.com/terms/", "file": "211a60c2a6d7e45c"}
+      ]
+    }
+  },
+  "route": {
+    "steps": [
+      "Chaturbate Bio tab: Social Media section (\"Add new social media\")",
+      "Social Media section: OnlyFans, plus Instagram or X under her Chaturbate name",
+      "chat and private messages: only \"check my bio\", no site names"
+    ],
+    "why": "The 2026 guidelines allow promoting outside sites and only ask that it stay in this section of the bio.",
+    "risk": "Talking about OnlyFans too often in chat or private messages can still bring a warning, and the undated Code of Conduct still says no outside links at all."
+  },
+  "never": [
+    "Links or site names in the room subject",
+    "A link or site name in the bio's location field",
+    "OnlyFans text, logos or QR codes laid over her stream",
+    "Naming another live cam site, or telling viewers where else she is live",
+    "Asking viewers to pay her off Chaturbate (wish lists are the exception)",
+    "Giving handles or contact details in private messages to sell customs or move fans",
+    "Mass promotional messages or spam"
+  ],
+  "penalty": {
+    "text": "She can be suspended, closed or banned for life, with or without notice. For a bio problem, Chaturbate first asks her to fix it.",
+    "quote": "Any breach by you of this Code of Conduct is a material breach of the Terms and can result in your immediate account suspension or termination, a lifetime ban from the Platform",
+    "url": "https://chaturbate.com/terms/appendix-c/",
+    "file": "b3503ce388a85914"
+  },
+  "practice": [
+    {"point": "Chaturbate's own representative said in 2018 that links to outside sites are fine except competing cam sites, and banned ManyVids links once ManyVids started live cams. This is from before 2024, and the newer guidelines now also ask that links stay in the bio's Social Media section.", "quote": "Chaturbate is unique in that our terms do not prohibit users from providing links on Chaturbate to third party sites, except to competitive cam sites.", "source": "acf", "ref": "acf960906", "url": "https://www.ambercutie.com/forums/posts/960906/", "date": "2018-07-30", "kind": "staff"},
+    {"point": "In June 2024 Chaturbate updated the social media links on the bio. Models saw Fansly and Throne added, and read it as OnlyFans and Fansly now being allowed choices.", "quote": "Glad Fansly is there as well as an alternative to Onlyfans.", "source": "acf", "ref": "acf1232334", "url": "https://www.ambercutie.com/forums/posts/1232334/", "date": "2024-06-02", "kind": "first-hand"},
+    {"point": "A model was warned for giving her Twitter in a private message, without even inviting contact there. She now only says \"check my bio\" and never names a platform.", "quote": "I was warned once for giving my twitter in a pm and I didn't even say anything about contacting me there or anything.", "source": "acf", "ref": "acf1312845", "url": "https://www.ambercutie.com/forums/posts/1312845/", "date": "2026-11-11", "kind": "first-hand"},
+    {"point": "Another model got a warning for mentioning OnlyFans in 2026 and has stopped mentioning it at all. Fans find it in her bio.", "quote": "I got a warning for OF a few months ago. I don't even mention it anymore.", "source": "acf", "ref": "acf1312774", "url": "https://www.ambercutie.com/forums/posts/1312774/", "date": "2026-11-10", "kind": "first-hand"},
+    {"point": "A room moderator got strikes after posting models' OnlyFans links in chat. The moderator blamed mass reports, but this matches the rule that links belong in the bio, not chat.", "quote": "I was posting their OF links in chat and referring people to the bio.", "source": "acf", "ref": "acf1312724", "url": "https://www.ambercutie.com/forums/posts/1312724/", "date": "2026-11-09", "kind": "first-hand"},
+    {"point": "A model who asked support was told a link in her bio was fine but not on screen. Models suggest emailing support with the exact plan first, because the rules aren't enforced the same for everyone.", "quote": "When I asked about this, in bio was fine but not on screen, best is to email support with how you plan on doing it and ask them if it's ok.", "source": "acf", "ref": "acf1309641", "url": "https://www.ambercutie.com/forums/posts/1309641/", "date": "2026-10-09", "kind": "first-hand"},
+    {"point": "Models say sharing OnlyFans is allowed, but Chaturbate doesn't like it being talked about much in the room.", "quote": "While we are allowed to share our OF, CB gets cranky pants about talking about it too much.", "source": "acf", "ref": "acf1249666", "url": "https://www.ambercutie.com/forums/posts/1249666/", "date": "2024-12-21", "kind": "advice"},
+    {"point": "Models confirm she can stream on other sites at the same time, as long as she never tells Chaturbate viewers to go watch her there.", "quote": "CB does allow public/private shows to be streamed on other platforms without putting those other platforms in a non-public setting as long as you don't tell anyone on CB to go watch your show on the other site.", "source": "acf", "ref": "acf1226160", "url": "https://www.ambercutie.com/forums/posts/1226160/", "date": "2024-04-06", "kind": "advice"}
+  ],
+  "contradictions": [
+    "The undated Code of Conduct says she will not post any links to outside sites. The Community Guidelines (updated 23 Sep 2026) allow promoting outside sites from the bio's Social Media section, and the Terms (14 Jan 2026) ban links only in the room subject and the bio location field. The 2026 pages match what models report.",
+    "The bio course (about Oct 2026) and the bio help page show clickable links to outside pages in the About Me box, but the guidelines ask her to keep promotion to the Social Media section. The Social Media section is the safer place.",
+    "The ChaturSafe news of 12 Mar 2026 says its chat filter covers public chat only. The news of 8 Oct 2026 says it now works in private messages too, so private messages are filtered now."
+  ],
+  "unknowns": [
+    "No saved Chaturbate page names OnlyFans, Fansly or any link-page service. The June 2024 Social Media list update is known only from models.",
+    "Whether Chaturbate counts OnlyFans as a live-streaming site, which it bans promoting. Models think this is why it frowns on OnlyFans talk.",
+    "How much counts as \"excessively redirecting traffic\". No limit is given.",
+    "No fines or warning steps are listed, apart from a notice to fix a flagged bio.",
+    "The Code of Conduct has no date, so it can't be placed in time against the 2026 pages."
+  ],
+  "flags": []
+}

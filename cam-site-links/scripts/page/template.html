@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cam sites and OnlyFans links</title>
+<meta name="description" content="What nine cam sites let a model link to, from each site's own rules and what models report on the forums. Checked 26 Nov 2026.">
+<style>
+  :root {
+    --bg: #faf9f6; --fg: #22211e; --muted: #6f6c64; --line: #e6e3db; --soft: #f3f1eb;
+    --yes: #23714a; --yes-bg: #e4f1e8; --lim: #855800; --lim-bg: #f9eed7; --no: #ad2a22; --no-bg: #f9e5e2;
+    --sil: #5e5b55; --sil-bg: #ebeae5; --accent: #2c5bc4;
+    --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    color-scheme: light;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #151514; --fg: #e9e7e1; --muted: #a09d95; --line: #2f2e2b; --soft: #1d1d1b;
+      --yes: #79cfa0; --yes-bg: #18352a; --lim: #ebc26f; --lim-bg: #392c12; --no: #f59088; --no-bg: #3b1b18;
+      --sil: #b3b0a8; --sil-bg: #2a2a27; --accent: #92b2ff;
+      color-scheme: dark;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 17px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif; }
+  main { max-width: 780px; margin: 0 auto; padding: 48px 20px 96px; }
+  h1 { font-size: clamp(28px, 5vw, 38px); line-height: 1.15; margin: 0 0 14px; letter-spacing: -0.012em; }
+  h2 { font-size: 24px; line-height: 1.25; margin: 0 0 8px; letter-spacing: -0.006em; }
+  h3 { font-size: 18px; margin: 0 0 6px; }
+  h4 { font-size: 16px; margin: 0 0 6px; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+  p { margin: 0 0 14px; }
+  a { color: var(--accent); text-underline-offset: 2px; }
+  .lede { color: var(--muted); font-size: 18px; }
+  .meta, .muted { color: var(--muted); font-size: 14.5px; }
+  .part { margin-top: 64px; }
+  .part > .sub { color: var(--muted); }
+  .answer { background: var(--soft); border-radius: 12px; padding: 20px 22px; margin-top: 30px; }
+  .answer ol { margin: 8px 0 0; padding-left: 22px; }
+  .answer li { margin: 10px 0; }
+  .jump { font-size: 15px; margin-top: 22px; color: var(--muted); }
+  .scroll { overflow-x: auto; border: 1px solid var(--line); border-radius: 12px; }
+  table { border-collapse: collapse; width: 100%; font-size: 14px; line-height: 1.45; }
+  th, td { text-align: left; vertical-align: top; padding: 10px 11px; border-bottom: 1px solid var(--line); }
+  th { font-size: 12.5px; color: var(--muted); font-weight: 600; background: var(--soft); }
+  tr:last-child td { border-bottom: 0; }
+  td.site { font-weight: 650; white-space: nowrap; }
+  td.site a { color: inherit; text-decoration: none; }
+  .grid table { min-width: 760px; }
+  .wide { margin-left: calc(-1 * min(100px, (100vw - 780px) / 2)); margin-right: calc(-1 * min(100px, (100vw - 780px) / 2)); }
+  a.cell { text-decoration: none; }
+  a.cell:hover .c { outline: 1px solid currentColor; }
+  .c { display: inline-block; padding: 2px 9px; border-radius: 999px; font-size: 13px; line-height: 1.4; font-weight: 500; }
+  .yes { background: var(--yes-bg); color: var(--yes); }
+  .lim { background: var(--lim-bg); color: var(--lim); }
+  .no { background: var(--no-bg); color: var(--no); }
+  .sil { background: var(--sil-bg); color: var(--sil); }
+  .chg { color: var(--accent); font-size: 10px; margin-left: 5px; vertical-align: 2px; }
+  .legend { display: flex; flex-wrap: wrap; gap: 8px 16px; font-size: 13.5px; color: var(--muted); margin: 12px 0 0; }
+  details { border-top: 1px solid var(--line); }
+  details:last-child { border-bottom: 1px solid var(--line); }
+  summary { cursor: pointer; list-style: none; padding: 14px 30px 14px 0; font-weight: 600; position: relative; }
+  summary::-webkit-details-marker { display: none; }
+  summary::after { content: "+"; position: absolute; right: 4px; top: 11px; font-size: 21px; font-weight: 400; color: var(--muted); }
+  details[open] > summary::after { content: "−"; }
+  summary .hint { display: block; font-weight: 400; color: var(--muted); font-size: 15px; }
+  details > .body { padding: 2px 0 20px; }
+  .tactics details summary { font-weight: 600; }
+  section.site { margin-top: 56px; padding-top: 28px; border-top: 2px solid var(--line); }
+  .verdict { font-size: 18px; }
+  .route { background: var(--soft); border-radius: 12px; padding: 16px 18px; margin: 6px 0 18px; }
+  .route .label { font-size: 13px; color: var(--muted); font-weight: 600; text-transform: uppercase; letter-spacing: .05em; margin-bottom: 8px; }
+  .hops { list-style: none; margin: 0 0 12px; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+  .hops li { background: var(--bg); border: 1px solid var(--line); border-radius: 8px; padding: 4px 10px; font-size: 15px; }
+  .hops li + li::before { content: "→"; margin: 0 8px 0 -2px; color: var(--muted); }
+  .route p { margin: 0 0 6px; font-size: 15.5px; }
+  .risk { color: var(--lim); }
+  .cellx { padding: 12px 0 16px; }
+  .cellx + .cellx { border-top: 1px dashed var(--line); }
+  .cellx:target { background: color-mix(in srgb, var(--accent) 7%, transparent); border-radius: 8px; padding-left: 10px; padding-right: 10px; }
+  blockquote { margin: 10px 0 2px; padding: 2px 0 2px 14px; border-left: 3px solid var(--line); color: color-mix(in srgb, var(--fg) 85%, var(--muted)); font-size: 15.5px; }
+  .src { font-family: var(--mono); font-size: 12px; color: var(--muted); word-break: break-all; margin-bottom: 8px; }
+  .src a { color: var(--muted); }
+  ul.voices { list-style: none; margin: 0; padding: 0; }
+  ul.voices > li { padding: 12px 0; }
+  ul.voices > li + li { border-top: 1px dashed var(--line); }
+  ul.voices p { margin: 4px 0 0; }
+  .tags { display: flex; flex-wrap: wrap; gap: 6px; }
+  .tag { font-size: 12px; padding: 1px 8px; border-radius: 6px; background: var(--soft); border: 1px solid var(--line); color: var(--fg); }
+  .tag.plain { color: var(--muted); }
+  .tag.old { color: var(--lim); border-color: color-mix(in srgb, var(--lim) 40%, var(--line)); }
+  h4 + ul.facts { margin-top: 4px; }
+  ul.facts, ul.plain { padding-left: 20px; margin: 6px 0 12px; }
+  ul.facts li, ul.plain li { margin: 6px 0; }
+  ol.deciding { padding-left: 22px; font-size: 15px; margin: 4px 0 18px; }
+  ol.deciding li { margin: 5px 0; }
+  ol.deciding .muted { font-size: 13px; word-break: break-all; }
+  .steps { padding-left: 22px; }
+  .steps li { margin: 10px 0; }
+  .num { font-variant-numeric: tabular-nums; font-weight: 700; }
+  footer { margin-top: 72px; padding-top: 18px; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; }
+  @media (max-width: 600px) { body { font-size: 16px; } .wide { margin: 0; } }
+</style>
+</head>
+<body>
+<main>
+
+<h1>Can a cam model send her fans to OnlyFans?</h1>
+<p class="lede">Nine cam sites, answered from their own rules and from what models say about those rules on the forums. Every quote on this page is copied word for word, and a script checked each one.</p>
+<p class="meta">HALO · 26 Nov 2026 · {{F_read}} official pages and {{F_posts}} forum posts read · second edition</p>
+
+<div class="answer">
+  <b>The short answer</b>
+  <ol>
+    <li><b>Straight to OnlyFans</b> is allowed on <b>Chaturbate</b>, in her bio's Social Media section. On <b>BongaCams</b> it's allowed in her profile once she has withdrawn $100. <b>CamSoda</b> is a grey area: its training course tells models to sell on OnlyFans too, but its terms ban advertising.</li>
+    <li>Everywhere else the route is <b>cam profile → her Instagram or X → a link page → OnlyFans</b>, with OnlyFans never named on the cam site. Stripchat and xHamsterLive allow the link page itself on her profile. <b>MyFreeCams</b> says no in writing, but models report it has let OnlyFans links slide, and its own application form asks for her OnlyFans username.</li>
+    <li><b>Cam4</b> bans even that route: her linked socials may not "contain or lead to" OnlyFans. On <b>LiveJasmin</b> the only link allowed is its own BeMyFan page. <b>Flirt4Free</b> allows no link to any other site at all.</li>
+  </ol>
+</div>
+<p class="jump">Jump to a site: {{NAV}}</p>
+
+<div class="part">
+<h2>The grid</h2>
+<p class="sub">Tap any answer to read what it means, in plain words, with the site's own sentence under it.</p>
+<div class="wide">{{GRID_TABLE}}</div>
+<div class="legend"><span><span class="c yes">green</span> allowed</span><span><span class="c lim">amber</span> allowed, with a catch</span><span><span class="c no">red</span> a sentence bans it</span><span><span class="c sil">grey</span> the rules don't say</span><span><span class="chg" style="margin:0">●</span> changed on 26 Nov after the recheck</span></div>
+</div>
+
+<div class="part tactics">
+<h2>Ways round a "no"</h2>
+<p class="sub">These stay inside each site's own rules. Breaking a rule costs money or the account: each site's penalties are in its section below.</p>
+{{TACTICS}}
+</div>
+
+<div class="part">
+<h2>Site by site</h2>
+<p class="sub">Each site starts with one line and the route that works. Open a dropdown for the detail: what each answer means, what models report, the penalties, and every page we read.</p>
+</div>
+{{SITES}}
+
+<div class="part">
+<h2>How this was checked</h2>
+<p>No cheap model touched the data. Scripts collected it, Opus read it, and scripts checked every quote Opus wrote. Every answer was read twice by Opus, the pages were fetched twice by two different methods, and every quote was checked by a script.</p>
+<details><summary>The seven steps<span class="hint">What ran, in order, with the counts</span></summary><div class="body"><ol class="steps">
+  <li><b>A script fetched every official page.</b> It took each help centre's own article list, followed sitemaps and the links inside each site's help, rules and legal sections, and re-fetched every address an earlier pass had found. It tried <span class="num">{{F_tried}}</span> addresses and saved <span class="num">{{F_read}}</span> pages with text. <span class="num">{{F_browser}}</span> pages only show their text in a real browser, so those were opened in headless Chromium.</li>
+  <li><b>A script pulled out every sentence that matters:</b> anything about OnlyFans, links, socials, link pages, websites, promotion, advertising, other sites, payment, exclusivity or penalties. That came to <span class="num">{{F_sentences}}</span> sentences.</li>
+  <li><b>Opus read all of it, blind.</b> Eight Opus readers took one site each (Stripchat and xHamsterLive together), without seeing the earlier answers, and wrote <span class="num">{{F_decisions}}</span> decisions, each with the exact sentence behind it.</li>
+  <li><b>Opus settled every disagreement from the source.</b> The blind readings were set against an earlier pass on all 45 grid cells. 21 matched. For the other 24, every row was read again: 10 answers changed (marked ● in the grid) and the rest gained a condition.</li>
+  <li><b>A script read the forums.</b> It listed <span class="num">{{F_threads}}</span> threads on AmberCutie's Forum, the main English forum for cam models: the newest and the most-replied on its Chaturbate, MyFreeCams, Stripchat and BongaCams boards and two general boards. It opened the <span class="num">{{F_picked}}</span> whose titles are about links, OnlyFans, socials, promotion, bans or rules, and kept the <span class="num">{{F_posts}}</span> posts that talk about those things ({{F_first}} to {{F_last}}). It saved no poster names. It also saved {{F_web}} articles and guides.</li>
+  <li><b>Opus explained each answer.</b> Three Opus readers took three sites each. They wrote what each answer means in practice and picked <span class="num">{{F_used}}</span> forum posts that show how the rules work. Each post is marked as site staff, first-hand, a tip or second-hand.</li>
+  <li><b>A script checked every quote again.</b> All <span class="num">{{F_nq}}</span> rule quotes and every forum quote on this page were found word for word in the saved page or post they name.</li>
+</ol></div></details>
+<details><summary>What we couldn't read<span class="hint">Pages behind a login or an age check, and Reddit</span></summary><div class="body"><ul class="plain">
+  <li><b>The model agreements a model signs</b> on Stripchat (404), CamSoda (404 in 11 languages), MyFreeCams and LiveJasmin (behind the model login), and Cam4's Content Provider Agreement (not published). Only a model account can read these.</li>
+  <li><b>BongaCams' main-site rules pages</b> sit behind the UK age check, which wants an ID or a face scan, not a button. The BongaCams answers rest on its model FAQ and model agreement. The Internet Archive holds no copy.</li>
+  <li><b>Flirt4Free's performer FAQ and list of banned acts</b> are behind the studio login.</li>
+  <li><b>Reddit</b> refuses scripts, and the Reddit archive we tried asks automated readers not to scrape it, so Reddit isn't included. AmberCutie's Forum is the main source for what models report.</li>
+  <li><b>Forum posts are people's experience, not rules.</b> Some are old, and sites change their rules. Where a post is from before 2024 it is marked.</li>
+</ul></div></details>
+<details><summary>The data and the scripts<span class="hint">Every decision, every page tried, and the code</span></summary><div class="body">
+<p>For each site: every decision with its quote, address and reasoning (<code>decisions-*.tsv</code>), every address tried with its result (<code>pages-*.tsv</code>), and the explanations behind this page (<code>explain-*.json</code>), in <a href="https://github.com/HALO-AGENCY/halo-public/tree/main/cam-site-links/data">the data folder</a>. The saved pages and forum posts themselves aren't republished, but every row names its address.</p>
+<p>The scripts, in order: <a href="https://github.com/HALO-AGENCY/halo-public/blob/main/cam-site-links/scripts/collect.py">collect.py</a> fetches the official pages, <a href="https://github.com/HALO-AGENCY/halo-public/blob/main/cam-site-links/scripts/extract.py">extract.py</a> pulls out the sentences, <a href="https://github.com/HALO-AGENCY/halo-public/blob/main/cam-site-links/scripts/check_quotes.py">check_quotes.py</a> checks each decision's quote, <a href="https://github.com/HALO-AGENCY/halo-public/blob/main/cam-site-links/scripts/forums.py">forums.py</a> reads the forum, <a href="https://github.com/HALO-AGENCY/halo-public/blob/main/cam-site-links/scripts/scraped.py">scraped.py</a> counts what was read, <a href="https://github.com/HALO-AGENCY/halo-public/blob/main/cam-site-links/scripts/check_explain.py">check_explain.py</a> checks the explanations' quotes, and <a href="https://github.com/HALO-AGENCY/halo-public/blob/main/cam-site-links/scripts/build_page.py">build_page.py</a> builds this page. The Opus readers followed <a href="https://github.com/HALO-AGENCY/halo-public/blob/main/cam-site-links/scripts/BRIEF-OPUS.md">this brief</a> and <a href="https://github.com/HALO-AGENCY/halo-public/blob/main/cam-site-links/scripts/BRIEF-EXPLAIN.md">this one</a>.</p>
+</div></details>
+</div>
+
+<script>
+  // A grid cell links into a closed dropdown: open it, then scroll to the answer.
+  function openTarget() {
+    var el = location.hash && document.getElementById(location.hash.slice(1));
+    if (!el) return;
+    for (var d = el.closest('details'); d; d = d.parentElement && d.parentElement.closest('details')) d.open = true;
+    el.scrollIntoView({block: 'start'});
+  }
+  window.addEventListener('hashchange', openTarget);
+  openTarget();
+</script>
+<footer>Published by HALO. These are the rules as published on 26 Nov 2026, plus what models report, not legal advice. Sites change their rules, so check the linked page before relying on an answer.</footer>
+</main>
+</body>
+</html>

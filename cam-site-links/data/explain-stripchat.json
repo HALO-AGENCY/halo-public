@@ -1,0 +1,95 @@
+{
+  "site": "stripchat",
+  "name": "Stripchat and xHamsterLive",
+  "verdict": "Not directly: OnlyFans can never be named, linked or shown on Stripchat or xHamsterLive, but she can link her own socials and a link-in-bio page, and that page can carry the OnlyFans link.",
+  "cells": {
+    "onlyfans": {
+      "answer": "no",
+      "label": "no: subscription sites banned, never named",
+      "means": "Neither site names OnlyFans, but both ban advertising 'subscription sites' and 'content-selling websites', and the ban covers every spot: bio, profile panels, room topic, chat, private messages, what she says on stream, and anything on camera such as a QR code or logo. Her own Instagram, X or link page may still list OnlyFans; staff say that is fine as long as she never says on the site what is behind the link. So: no OnlyFans or Fansly wording anywhere on the site, and no 'find my other sites on my X'. xHamsterLive's rules are the same word for word.",
+      "rules": [
+        {"quote": "You cannot advertise other cam platforms, payment services, or subscription sites.", "url": "https://support.stripchat.com/hc/en-us/articles/4410728008977-Stripchat-Community-Guidelines", "file": "58c90565f0ad25b9"},
+        {"quote": "Moreover, it is forbidden to advertise other adult streaming websites (and adult streaming-related sites), websites that offer alternative means of payment, fundraising websites with links, text material, logos, pictures, videos, and content-selling websites.", "url": "https://support.stripchat.com/hc/en-us/articles/15307096703889-How-does-Stripchat-work-guide-for-models-and-studios", "file": "5cfa212e16847513"},
+        {"quote": "These rules apply equally to all types of content shared on our Website, including, among others, chats, photos, videos, live-broadcasts and any other forms of communication or media.", "url": "https://support.stripchat.com/hc/en-us/articles/22536961950097-Rules-Penalties", "file": "2463169c804934ac"}
+      ]
+    },
+    "social": {
+      "answer": "yes",
+      "label": "yes: socials and messengers, not spammed",
+      "means": "She can link Instagram, X and other socials in her profile panels and give out Telegram, WhatsApp or Snapchat in chat or private messages; staff on the forum say she may even sell a Snapchat or WhatsApp handle for tokens. 'Repeatedly' is the spam line: the same handle posted again and again in a short window, by hand or by a chat bot, or a room that mostly exists to push people off the site; no page gives a number, so a handle in her profile plus a reply when someone asks is the safe pattern. She also may not send fans to her socials to buy content or get a show there, such as a paid Snap call. On xHamsterLive an older 2021 help page still bans inviting users to any messaging service outright, so there keep messengers to the profile and to fans who ask.",
+      "rules": [
+        {"quote": "You can share your own social media accounts, messaging platforms, and your link-in-bio page.", "url": "https://support.stripchat.com/hc/en-us/articles/4410728008977-Stripchat-Community-Guidelines", "file": "58c90565f0ad25b9"},
+        {"quote": "Posting the same contact information again and again within a short window is spam, and an account that clearly exists mainly to lead users elsewhere will be treated as a spam account.", "url": "https://support.stripchat.com/hc/en-us/articles/4410728008977-Stripchat-Community-Guidelines", "file": "58c90565f0ad25b9"},
+        {"quote": "Repeatedly sharing ways of contact leading outside the platform;", "url": "https://support.stripchat.com/hc/en-us/articles/4410728008977-Stripchat-Community-Guidelines", "file": "58c90565f0ad25b9"}
+      ]
+    },
+    "linkPage": {
+      "answer": "yes",
+      "label": "yes: link-in-bio page allowed by name",
+      "means": "The Guidelines name a link-in-bio page as hers to share, so a Linktree-style page can go in a profile panel. The page itself can list OnlyFans, but what she writes on the site must stay neutral: 'check out my links' is fine, 'my OnlyFans is on my links page' is not. Don't build the whole profile around the link, because an account whose main purpose is sending users off the site is treated as spam.",
+      "rules": [
+        {"quote": "You can share your own social media accounts, messaging platforms, and your link-in-bio page.", "url": "https://support.stripchat.com/hc/en-us/articles/4410728008977-Stripchat-Community-Guidelines", "file": "58c90565f0ad25b9"},
+        {"quote": "Any case where it is sufficiently clear that an account's primary purpose is to lead users off the platform.", "url": "https://support.stripchat.com/hc/en-us/articles/4410728008977-Stripchat-Community-Guidelines", "file": "58c90565f0ad25b9"}
+      ]
+    },
+    "ownSite": {
+      "answer": "silent",
+      "label": "not on pages; staff say allowed",
+      "means": "No official page mentions her own website. Nearby, the Guidelines allow socials and a link-in-bio page but ban cam sites, payment services and subscription sites, and Rules & Penalties makes 'advertising other Websites' a suspension offence with no exception. Stripchat's forum rep wrote in May 2026 that personal websites may be shared, so treat her site like a link page: fine as a plain hub, not if it sells content, takes payments or streams. Safest is to reach it through her link page rather than linking it straight from the profile.",
+      "rules": []
+    },
+    "elsewhere": {
+      "answer": "limits",
+      "label": "public yes; paid shows never free elsewhere",
+      "means": "She can stream her public show on other cam sites at the same time; the models guide even plans for it. The limit starts when a fan pays here: during a Private or Exclusive Private on Stripchat no other site may show it free, so she switches the others to a paid mode (spy, ticket or secret show) or goes offline there, and should not react to their chat or tips. The Studio Rules go further and ban streaming any private show to other cam sites, and staff told a viewer in 2025 that models may not keep broadcasting elsewhere during an Exclusive, so studio models and anyone in an Exclusive should simply shut the other streams. She also may not offer or arrange shows off the site.",
+      "rules": [
+        {"quote": "Private and Exclusive Private shows can run on other platforms only if they are private or behind a paywall there as well.", "url": "https://support.stripchat.com/hc/en-us/articles/4410728008977-Stripchat-Community-Guidelines", "file": "58c90565f0ad25b9"},
+        {"quote": "Any streaming of any type of private show to other cam sites is not allowed.", "url": "https://support.stripchat.com/hc/en-us/articles/19410761348113-Studio-Rules", "file": "071dde514102cfb5"},
+        {"quote": "If you're broadcasting from other platforms at the same time, 4 Mbps will not be enough, you will need a higher upload speed", "url": "https://support.stripchat.com/hc/en-us/articles/15307096703889-How-does-Stripchat-work-guide-for-models-and-studios", "file": "5cfa212e16847513"}
+      ]
+    }
+  },
+  "route": {
+    "steps": ["Stripchat profile: a custom panel linking her link-in-bio page (and her X or Instagram)", "link-in-bio page: OnlyFans"],
+    "why": "Her own socials and a link-in-bio page are allowed by name, and the ban only bites when OnlyFans itself is named, shown or linked on the site.",
+    "risk": "If she or her chat bot says what is behind the link, or posts it again and again, it counts as advertising or spam, and the link-page service itself may remove adult accounts."
+  },
+  "never": [
+    "Typing, saying or showing OnlyFans, Fansly or any subscription or cam site, including a QR code or logo on camera",
+    "Saying what is behind her links, like 'my OnlyFans is on my links page'",
+    "Posting the same handle or link again and again, by hand or by bot",
+    "Offering a Snap or WhatsApp call, a show, or content for sale off the site",
+    "Asking for or accepting any payment other than tokens; sharing the details is already the offence",
+    "Leaving another site's stream free and public during a Private or Exclusive here",
+    "A username tied to another site (on xHamsterLive a username can never be changed)"
+  ],
+  "penalty": {
+    "text": "Advertising another site is a suspension offence (24 hours to 30 days); lighter cases such as asking for outside payments or shows get a site-wide chat mute of up to 30 days; repeats can end in a permanent ban, and xHamsterLive adds that her tokens can be withheld.",
+    "quote": "An account will be temporarily suspended for violations including, but not limited to, the depiction of illegal drugs and bodily fluids, depiction of violence, arranging real-life meetings, offering shows off the Website, scams, advertising other Websites, hateful speech, threats or coercions.",
+    "url": "https://support.stripchat.com/hc/en-us/articles/22536961950097-Rules-Penalties",
+    "file": "2463169c804934ac"
+  },
+  "practice": [
+    {"point": "Stripchat's rep spelled out the line: socials and messengers are fine; other streaming sites, subscription and content-selling sites, payment links and fundraisers are not; and she may not send fans to her socials to buy content or get a show. If her X happens to show another site, that is fine.", "quote": "If you provide your social media or messaging platform to a user, and it happens to have another site name on it, that is fine. Just don't tell a user, \"find my links to other platforms on my X\".", "source": "acf", "ref": "acf1277314", "url": "https://www.ambercutie.com/forums/posts/1277314/", "date": "2025-11-05", "kind": "staff"},
+    {"point": "In May 2026 the rep confirmed that link pages and personal websites may be shared, but the site may not be used to push direct payments, content elsewhere, subscriptions or outside shows.", "quote": "Linktrees and personal websites are allowed to be shared. However, models may not use our platform to advertise direct payment methods, content on another platform, ask users to subscribe on another website, or arrange shows outside of our platform.", "source": "acf", "ref": "acf1297789", "url": "https://www.ambercutie.com/forums/posts/1297789/", "date": "2026-05-20", "kind": "staff"},
+    {"point": "A model of five to six years was permanently terminated for 'advertising other websites or platforms' while multistreaming; in the same thread she says she had an OnlyFans QR code on screen.", "quote": "So I added a QR code with my OnlyFans link too, so people could connect directly to my social media.", "source": "acf", "ref": "acf1270842", "url": "https://www.ambercutie.com/forums/posts/1270842/", "date": "2025-09-05", "kind": "first-hand"},
+    {"point": "From before 2024: a model got a 7-day suspension for marketing her OnlyFans, then moved to a links page in her bio and says the wording on the site is what counts.", "quote": "You may say \"Go check out allmylinks\" but you may not say \"my is OF on allmylinks\"", "source": "acf", "ref": "acf1182970", "url": "https://www.ambercutie.com/forums/posts/1182970/", "date": "2023-03-04", "kind": "first-hand"},
+    {"point": "The rep says she may advertise her messengers, even sell them for tokens, and advertise her socials, but may not offer a show off the site, such as a call on Snap.", "quote": "You can advertise your messaging platforms (or sell them for tokens). You can also advertise your socials.", "source": "acf", "ref": "acf1297749", "url": "https://www.ambercutie.com/forums/posts/1297749/", "date": "2026-05-19", "kind": "staff"},
+    {"point": "A rep told a viewer that models may not keep broadcasting on other platforms at all during an Exclusive Private. That is stricter than the Guidelines, which allow the show elsewhere if it is behind a paywall there.", "quote": "Our models are NOT allowed to continue broadcasting on other platforms while they are in an Exclusive Private on Stripchat.", "source": "acf", "ref": "acf1266995", "url": "https://www.ambercutie.com/forums/posts/1266995/", "date": "2025-07-18", "kind": "staff"},
+    {"point": "A model who splits Stripchat and Chaturbate puts the other site into a paid spy show when she is in a private, and goes offline there if someone pays for an Exclusive.", "quote": "As a personal choice, I enter Spy Show on SC while I am on pvt on CB, and visceversa, and stop broadcasting on the other site if somebody pays for exclusive pvt on either site.", "source": "acf", "ref": "acf1294315", "url": "https://www.ambercutie.com/forums/posts/1294315/", "date": "2026-04-10", "kind": "first-hand"},
+    {"point": "Enforcement of the private-show rule is patchy: a viewer says two reports and two appeals, with footage of his Exclusive streamed free on Chaturbate, were all rejected. In practice this contradicts the written rule.", "quote": "the mod team says this is totally OK and no violations were found.", "source": "acf", "ref": "acf1285403", "url": "https://www.ambercutie.com/forums/posts/1285403/", "date": "2026-01-11", "kind": "first-hand"}
+  ],
+  "contradictions": [
+    "Streaming elsewhere: the Community Guidelines (the newest page; it cites a law starting 6 November 2026) let Private and Exclusive Private shows run on other platforms if they are private or paywalled there, while the Studio Rules (created October 2023) say any streaming of any type of private show to other cam sites is not allowed. Both sites carry both pages.",
+    "Messengers: the Guidelines say her social accounts and messengers are hers to share, while the older models guide (created May 2023) answers the Skype question with 'Taking users off the site and inviting them elsewhere is strictly prohibited.' xHamsterLive's third-party software page (November 2021) is a flat ban with immediate removal; Stripchat's version only says it strongly does not recommend it.",
+    "Her own site and link page: Rules & Penalties (created February 2024) lists 'advertising other Websites' as a suspension offence with no exception, while the newer Guidelines allow a link-in-bio page."
+  ],
+  "unknowns": [
+    "No page says how many times counts as 'repeatedly' or how long 'a short window' is.",
+    "No page names OnlyFans, Fansly or any link-page service; Linktree and allmylinks come up only on the forum.",
+    "The Model Agreement text was not among the saved pages, so any exclusivity term in it can't be checked.",
+    "Every forum post about enforcement is about Stripchat; nothing shows whether xHamsterLive enforces differently.",
+    "No page states a fine for models; studios whose models keep breaking rules face payout holds of one week to one month."
+  ],
+  "flags": []
+}

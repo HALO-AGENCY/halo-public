@@ -1,0 +1,94 @@
+{
+  "site": "flirt4free",
+  "name": "Flirt4Free",
+  "verdict": "No: Flirt4Free bans promoting any website VS Media doesn't run, so nothing on it may point to OnlyFans, socials or a link page; the only flow is the reverse, from her socials and OnlyFans into her Flirt4Free room, which earns her a referral bonus.",
+  "cells": {
+    "onlyfans": {
+      "answer": "no",
+      "label": "no, no outside site at all",
+      "means": "Flirt4Free's broadcaster agreement works the other way round from most sites: instead of listing banned sites, it bans promoting \"any non-VS Media related website\", by chat, by text \"or by any other means\". VS Media runs Flirt4Free and its sister cam sites, so OnlyFans, socials, link pages and her own site are all out, in her bio, chat, room topic, DMs or on stream. Its section against prostitution and trafficking also bans even discussing with a fan a deal on \"any other Internet-based service\", and breaking that one means certain termination and lost pay.",
+      "rules": [
+        {"quote": "Promoting any non-VS Media related website by Broadcaster or any Broadcaster-designated studios or streamers is prohibited. This includes, but is not limited to, by chat, by text, or by any other means.", "url": "https://studios.flirt4free.com/modelsignup/", "file": "430fbfb17e1201e4"},
+        {"quote": "(2) discuss with any Website user any type of transaction involving use of any other service or method of interfacing with that Website user, including using any other Internet-based service or product.", "url": "https://studios.flirt4free.com/modelsignup/", "file": "430fbfb17e1201e4"}
+      ]
+    },
+    "social": {
+      "answer": "no",
+      "label": "no, not even a handle",
+      "means": "There is no list of allowed socials: Instagram, X and TikTok are non-VS Media websites like any other. A handle given to a fan is also personal contact information, which she may not exchange with any user. The fan terms (27 July 2026, the newest page) forbid fans any contact with a broadcaster outside the site: \"This includes social media.\" She can have socials; she just can't point to them from Flirt4Free.",
+      "rules": [
+        {"quote": "This includes using the Website or the Services to: (1) exchange any personal contact information with any Website user or have any type of face-to-face meeting involving one or more Website users;", "url": "https://studios.flirt4free.com/modelsignup/", "file": "430fbfb17e1201e4"},
+        {"quote": "The Company prohibits any form of interaction with a broadcaster outside of the Website or its Interactive Services. This includes social media.", "url": "https://www.flirt4free.com/terms.php", "file": "fc900171f9e391c2"}
+      ]
+    },
+    "linkPage": {
+      "answer": "no",
+      "label": "no, it's another website",
+      "means": "A Linktree, Beacons or AllMyLinks page is itself a non-VS Media website, so linking it is promoting another site. No Flirt4Free page names link pages, and nothing carves them out. Her main profile photo may carry no text at all, so a URL can't go there either.",
+      "rules": [
+        {"quote": "Promoting any non-VS Media related website by Broadcaster or any Broadcaster-designated studios or streamers is prohibited. This includes, but is not limited to, by chat, by text, or by any other means.", "url": "https://studios.flirt4free.com/modelsignup/", "file": "430fbfb17e1201e4"},
+        {"quote": "No filters, borders, text, or graphic effects are allowed.", "url": "https://studios.flirt4free.com/modelsignup/", "file": "430fbfb17e1201e4"}
+      ]
+    },
+    "ownSite": {
+      "answer": "no",
+      "label": "no, unless it feeds VS Media",
+      "means": "Her own website is a non-VS Media website too, so she can't link or name it on Flirt4Free. VS Media welcomes models' own sites only the other way round: it offers a revenue share and a plugin to show members-only Flirt4Free shows on her site. She may not put Flirt4Free's logos or branding on her site without written consent. The \"personalized website\" a Flirt4Free fan club unlocks is most likely a page Flirt4Free hosts for her (our reading).",
+      "rules": [
+        {"quote": "Promoting any non-VS Media related website by Broadcaster or any Broadcaster-designated studios or streamers is prohibited. This includes, but is not limited to, by chat, by text, or by any other means.", "url": "https://studios.flirt4free.com/modelsignup/", "file": "430fbfb17e1201e4"},
+        {"quote": "Along with our revenue sharing program for established models, we offer a plugin solution for models who wish to broadcast members-only shows through their pay sites or websites.", "url": "https://webcam4money.com/faq.php", "file": "49929d83c95822ab"},
+        {"quote": "Place any of the Company’s trademarks, service marks, logos, or branding on your website.", "url": "https://studios.flirt4free.com/terms-of-use/", "file": "82739638fdf8d141"}
+      ]
+    },
+    "elsewhere": {
+      "answer": "yes",
+      "label": "yes, no exclusivity contract",
+      "means": "VS Media's own model FAQ says it doesn't stop models streaming on other sites and doesn't bind them to exclusivity, and the broadcaster agreement takes only a nonexclusive licence to her shows. The one catch is the promotion ban: she can work elsewhere, but can't mention it on Flirt4Free.",
+      "rules": [
+        {"quote": "Technically, yes. We do not stop cam guys and girls from broadcasting with other sites, and don't believe in inhibiting a models' career by binding them to an exclusivity contract.", "url": "https://webcam4money.com/faq.php", "file": "49929d83c95822ab"},
+        {"quote": "an irrevocable, perpetual, nonexclusive, sublicensable, transferable, worldwide license to broadcast", "url": "https://studios.flirt4free.com/modelsignup/", "file": "430fbfb17e1201e4"}
+      ]
+    }
+  },
+  "route": {
+    "steps": [
+      "her Instagram, X or OnlyFans: a link to her Flirt4Free room",
+      "Flirt4Free: new fans sign up and spend there",
+      "VS Media: pays her double the lifetime credits those fans spend on her"
+    ],
+    "why": "The promotion ban covers only what she does on Flirt4Free, and VS Media's Member Bonus Program pays models who bring new customers in, so traffic may flow in, never out.",
+    "risk": "Nothing on Flirt4Free may point back, so fans she brings in can't be sent on to OnlyFans from there; she also can't use Flirt4Free's logos on her own pages without written consent, and the saved pages don't explain how the bonus tracks a fan."
+  },
+  "never": [
+    "Naming, linking or hinting at any outside site on Flirt4Free: OnlyFans, socials, link pages, her own site",
+    "Giving a fan any handle, phone, email or messenger ID, or taking his",
+    "Talking with a fan about a deal on any other service",
+    "Text, a URL or a logo on her main profile photo, or another site's logo or QR code on stream",
+    "A brand or handle in her stage name, which must be a realistic first and last name",
+    "Taking payment outside Flirt4Free's billing",
+    "Flirt4Free's logos on her own site without written consent"
+  ],
+  "penalty": {
+    "text": "Breaking the no-promotion rule can end her agreement, suspend or close her account and hold back her earnings; swapping contact details or pitching a deal on another service means certain termination, a block on new accounts and withheld pay. Moderators watch streams live and can cut one without warning. No fine amounts are given.",
+    "quote": "Any violation of these prohibitions will result in termination of Broadcaster’s account, blocking Broadcaster from opening a new account on the Website, and withholding payments owed to Broadcaster.",
+    "url": "https://studios.flirt4free.com/modelsignup/",
+    "file": "430fbfb17e1201e4"
+  },
+  "practice": [
+    {"point": "A model who keeps a public cam-site rules sheet dropped Flirt4Free in 2024 because the site wouldn't help document its rules, so there are almost no public model reports on how it enforces them.", "quote": "I don't necessarily want to drop them because I feel they could be useful but the lack of cooperation is obvious and I don't like how low the payout percentage is for Flirt4Free.", "source": "acf", "ref": "acf1229298", "url": "https://www.ambercutie.com/forums/posts/1229298/", "date": "2024-05-06", "kind": "first-hand"},
+    {"point": "The same model had asked Flirt4Free support for its rules a few weeks earlier, because its terms and agreements say little in detail.", "quote": "I've added it to the sheet anyway alongside Flirt4Free and just sent a support request to see if the Cam Sites themselves can give me some more information.", "source": "acf", "ref": "acf1224352", "url": "https://www.ambercutie.com/forums/posts/1224352/", "date": "2024-03-23", "kind": "first-hand"},
+    {"point": "A model about to join Flirt4Free suspected it would not let her send fans to her own blog; the broadcaster agreement bears that out. This is from 2023, before 2024.", "quote": "For some reason I get vibes that flirt4free may not be down with it", "source": "acf", "ref": "acf1209601", "url": "https://www.ambercutie.com/forums/posts/1209601/", "date": "2023-10-22", "kind": "hearsay"},
+    {"point": "The reply she got said most token sites are relaxed about blog links and to ask support when unsure. That does not hold on Flirt4Free, whose agreement bans every non-VS Media website. This is from 2023, before 2024.", "quote": "most token sites are pretty relaxed with linking blogs or websites. i recommend reading the ToS just to have all your ducks in a row before posting links.", "source": "acf", "ref": "acf1209603", "url": "https://www.ambercutie.com/forums/posts/1209603/", "date": "2023-10-22", "kind": "advice"}
+  ],
+  "contradictions": [
+    "Content ownership: the studio terms (last updated 1 April 2019) assign everything she posts to the company, while the undated broadcaster agreement on the current signup page says VS Media claims no ownership and takes a nonexclusive licence. That matters if she wants to sell the same videos on OnlyFans.",
+    "The fan terms (27 July 2026, the newest page) forbid fans from contacting her on social media, while VS Media's model FAQ doesn't mention socials at all."
+  ],
+  "unknowns": [
+    "No page lists which sites count as \"VS Media related\"; the agreement says only that VS Media runs \"numerous adult webcam websites\".",
+    "No Flirt4Free page names OnlyFans, a social network or a link page; every no rests on the general rule.",
+    "The Member Bonus Program is described in one FAQ answer on VS Media's model site; how a new fan is tied to her isn't in the data.",
+    "No page says whether a passing mention of another site, with no promotion, is punished."
+  ],
+  "flags": []
+}

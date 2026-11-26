@@ -1,0 +1,102 @@
+{
+  "site": "livejasmin",
+  "name": "LiveJasmin",
+  "verdict": "Not directly: OnlyFans is banned by name, and the only opening is LiveJasmin's own BeMyFan link page posted in her Notes, which can carry her Instagram, whose bio can then lead to OnlyFans, with real risk.",
+  "cells": {
+    "onlyfans": {
+      "answer": "no",
+      "label": "no, banned by name",
+      "means": "LiveJasmin's model wiki asks \"Can I send my Onlyfans to my fans?\" and answers no. She may not link, name or hint at it anywhere on LiveJasmin: bio page, chat, private shows, messages, Notes, Stories or on stream, because even talking about other web services is banned. The penalty is all her accounts suspended for at least 24 hours, or an instant ban. For paid fan content LiveJasmin wants her to use its own Premium Content, or LoyalFans, which it sets up for her.",
+      "rules": [
+        {"quote": "Can I send my Onlyfans to my fans? No, sharing Onlyfans links and promoting competitor sites on LiveJasmin is strictly prohibited and it can lead to different sanctions.", "url": "https://livejasminwiki.com/penalty-system/", "file": "8c196cf644801e00"},
+        {"quote": "Talking about other web services is not permitted on LiveJasmin.", "url": "https://livejasminwiki.com/penalty-system/", "file": "8c196cf644801e00"}
+      ]
+    },
+    "social": {
+      "answer": "no",
+      "label": "no, not even a handle",
+      "means": "\"Social networking site contacts\" are on LiveJasmin's list of contact details she may never give out, an immediate-ban offence, and her Stories may not mention her other accounts \"even if they belong to you\". She may still run Instagram, X and Facebook: the traffic guide wants them active, but only to send people to her LiveJasmin room. The one place a social reaches LiveJasmin is through her BeMyFan page (see link page).",
+      "rules": [
+        {"quote": "Exchanging, giving out, asking for, or accepting personal and contact information is prohibited on our site.", "url": "https://livejasminwiki.com/penalty-system/", "file": "8c196cf644801e00"},
+        {"quote": "Mentioning of other accounts even if they belong to you", "url": "https://livejasminwiki.com/mystory/", "file": "0db515f02a43c2b4"},
+        {"quote": "Please note the rules of the site: promoting other services is not allowed. Use the other platforms instead, to help Members finding you on our site.", "url": "https://livejasminwiki.com/traffic-guide/", "file": "d0044934b2ce128b"}
+      ]
+    },
+    "linkPage": {
+      "answer": "limits",
+      "label": "only its own BeMyFan",
+      "means": "LiveJasmin's Model Center FAQ lists a BeMyFan link among the links she may promote, \"anywhere on social media and your Notes\". Notes are the free text posts in her My Content section, so Notes is the one place on LiveJasmin it can go. The wiki says her BeMyFan page can hold her LiveJasmin profile, Instagram, Facebook, Twitter and her own website, but it never mentions OnlyFans. Linktree, Beacons and every other link page fall under the ban on promoting other websites.",
+      "rules": [
+        {"quote": "-BeMyFan link: After you set up your profile on BeMyFan , you may share your link anywhere on social media and your Notes.", "url": "https://livejasminwiki.com/model-center/", "file": "c59f77ba7e15950e"},
+        {"quote": "Add social media links, including Instagram, Facebook, Twitter, or links to your own personal website!", "url": "https://livejasminwiki.com/bemyfan-link-sharing-platform/", "file": "99c54cf1b8713fb4"},
+        {"quote": "Advertising or promoting third party services or other websites during your time on LiveJasmin is strictly forbidden.", "url": "https://livejasminwiki.com/penalty-system/", "file": "8c196cf644801e00"}
+      ]
+    },
+    "ownSite": {
+      "answer": "no",
+      "label": "no, only via BeMyFan",
+      "means": "Promoting any other website is banned, and her profile pictures may not promote one either, so she can't name or link her own site on LiveJasmin. The wiki does let her put her own website on her BeMyFan page, so it can sit one click behind the BeMyFan link in her Notes.",
+      "rules": [
+        {"quote": "Advertising or promoting third party services or other websites during your time on LiveJasmin is strictly forbidden.", "url": "https://livejasminwiki.com/penalty-system/", "file": "8c196cf644801e00"},
+        {"quote": "promoting any other website", "url": "https://livejasminwiki.com/main-profile-picture/", "file": "316b40bf39c317d0"},
+        {"quote": "Add social media links, including Instagram, Facebook, Twitter, or links to your own personal website!", "url": "https://livejasminwiki.com/bemyfan-link-sharing-platform/", "file": "99c54cf1b8713fb4"}
+      ]
+    },
+    "elsewhere": {
+      "answer": "limits",
+      "label": "yes, but no Exclusive status",
+      "means": "She may stream on other sites at the same time, and LiveJasmin's own splitter guide expects it. The catch is Exclusive status, which brings better placement and a highlighted label: it is closed to anyone who appears on competitor sites. And she must never mention the other sites on LiveJasmin.",
+      "rules": [
+        {"quote": "Yes, you can be online on more sites at the same time, but you need to be aware of the site rules of LiveJasmin not to be sanctioned.", "url": "https://livejasminwiki.com/visitor-handling-and-chat-behavior/", "file": "9d2162592aa93a4a"},
+        {"quote": "If a Model appears on competitor sites, she/he cannot have an Exclusive status.", "url": "https://livejasminwiki.com/exclusive-model/", "file": "58db080d0995d1a5"}
+      ]
+    }
+  },
+  "route": {
+    "steps": [
+      "LiveJasmin Notes: her BeMyFan link",
+      "BeMyFan page: her LiveJasmin profile and Instagram, no OnlyFans",
+      "Instagram bio: link page",
+      "link page: OnlyFans"
+    ],
+    "why": "BeMyFan is the one link page LiveJasmin's own FAQ lets her post in Notes, and its wiki tells her to put Instagram on it, so OnlyFans sits several clicks from LiveJasmin and is never named there.",
+    "risk": "LiveJasmin also bans using its sites \"to promote user content on any other website\", so if staff read the chain as sharing her OnlyFans, all her accounts can be suspended for 24 hours or more, or closed; putting OnlyFans on the BeMyFan page itself makes that far more likely."
+  },
+  "never": [
+    "Naming, linking or hinting at OnlyFans or any other site, on stream, in chat, in privates, messages, Notes or Stories",
+    "Giving any social handle, email, phone, Skype, WhatsApp or Telegram ID, or taking a fan's",
+    "Any link page but BeMyFan, and BeMyFan anywhere on LiveJasmin except her Notes",
+    "Other platforms' logos, watermarks or QR codes on photos, Stories or stream",
+    "Sharing an Amazon wish list or asking for money, on or off the site",
+    "A brand name or a handle in her display name",
+    "Contact or meetings with fans off LiveJasmin"
+  ],
+  "penalty": {
+    "text": "Promoting another website suspends all her accounts for at least 24 hours, and she has to email support to reopen them; if that site breaks LiveJasmin's content rules, or she gives out contact details such as a social handle, it is an immediate ban. No fine amounts are stated.",
+    "quote": "In case of “Promoting other websites” penalty, all of your accounts will be suspended for minimum 24 hours.",
+    "url": "https://livejasminwiki.com/penalty-system/",
+    "file": "8c196cf644801e00"
+  },
+  "practice": [
+    {"point": "A 2026 multi-streaming guide says the same as the wiki: models without Exclusive status can stream on LiveJasmin and other sites at once, Exclusive models can't.", "quote": "LiveJasmin: Two-tier system. Non-exclusive models can multi-stream. Exclusive models (who get better placement) cannot.", "source": "acf", "ref": "acf1294226", "url": "https://www.ambercutie.com/forums/posts/1294226/", "date": "2026-04-10", "kind": "advice"},
+    {"point": "A viewer got a warning from LiveJasmin just for naming another cam site in a private show, which shows how fast it reacts to a site name. This is from 2018, before 2024.", "quote": "one time I mentioned another camsite during a pvt show and promptly got a warning from LJ", "source": "acf", "ref": "acf924410", "url": "https://www.ambercutie.com/forums/posts/924410/", "date": "2018-03-17", "kind": "first-hand"},
+    {"point": "A model's tip: keep socials and use the same name as on cam, so fans find her by search, but never direct them there from LiveJasmin. This is from 2018, before 2024.", "quote": "But if you use the same handle as your camname you are easy to find with the search bar. Studios also set up their models Twitter. There is no rule for not having social media on LJ, just can't direct them to it.", "source": "acf", "ref": "acf928593", "url": "https://www.ambercutie.com/forums/posts/928593/", "date": "2018-04-02", "kind": "advice"},
+    {"point": "A member said he had heard LiveJasmin runs the most extensive keyword alerts of any site, so hints get caught. Second-hand, and from 2018, before 2024.", "quote": "I have also heard they have the most extensive keyword alerts of any site and I tend to believe that.", "source": "acf", "ref": "acf928508", "url": "https://www.ambercutie.com/forums/posts/928508/", "date": "2018-04-01", "kind": "hearsay"},
+    {"point": "A former studio model said studio owners can watch everything and log in to every account, Twitter included, so a studio model's socials are watched too. This is from 2018, before 2024.", "quote": "Studio owner and manager can monitor everything. They can and do mirror our whole desktop (so member cams can be watched too), log in to all accounts.", "source": "acf", "ref": "acf928968", "url": "https://www.ambercutie.com/forums/posts/928968/", "date": "2018-04-03", "kind": "first-hand"},
+    {"point": "Someone who worked at a LiveJasmin studio said studios read the models' social accounts and drop a model who swaps contact details or takes money off the site. This is from 2018, before 2024.", "quote": "girls do the talk on social media, yet studio has access to accounts. they do read everything to prevent any exchange of personal info and money sent other way than their approved methods.", "source": "acf", "ref": "acf931028", "url": "https://www.ambercutie.com/forums/posts/931028/", "date": "2018-04-10", "kind": "first-hand"},
+    {"point": "A model who keeps a public cam-site rules sheet left LiveJasmin out in 2024 and spoke of its fines on models. No saved LiveJasmin page states a fine, so treat this as unconfirmed.", "quote": "possibly reverse there policy on fines for Models", "source": "acf", "ref": "acf1229298", "url": "https://www.ambercutie.com/forums/posts/1229298/", "date": "2024-05-06", "kind": "hearsay"}
+  ],
+  "contradictions": [
+    "LiveJasmin's contact rules ban giving out social handles, and Stories may not mention her other accounts, yet the Model Center FAQ lets her post a BeMyFan link in Notes, and BeMyFan holds her Instagram. Neither page is dated, so the data can't say which is newer; read BeMyFan as the one approved exception.",
+    "The BeMyFan wiki page says to post the link \"anywhere else on the web\", but the Model Center FAQ names only social media and her Notes, and the penalty page bans promoting other websites anywhere on LiveJasmin.",
+    "The wiki defines a competitor as a site offering \"live adult webcam services\", which OnlyFans isn't, yet the same page bans OnlyFans links by name.",
+    "LiveJasmin tells her to promote LoyalFans, a fan-subscription site like OnlyFans, on her social media, but no page says she may link LoyalFans on LiveJasmin itself."
+  ],
+  "unknowns": [
+    "Who runs bemyfan.com isn't in the data, and no page says whether OnlyFans may be listed on a BeMyFan page.",
+    "No page says whether the BeMyFan link may go in her bio page, chat or messages; only Notes and social media are named.",
+    "No forum post reports a model using BeMyFan, or being punished for what her BeMyFan page links to.",
+    "Most forum posts on LiveJasmin's contact rules are from 2017 and 2018, and most are about studio models."
+  ],
+  "flags": []
+}

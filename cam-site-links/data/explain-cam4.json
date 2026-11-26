@@ -1,0 +1,194 @@
+{
+ "site": "cam4",
+ "name": "Cam4",
+ "verdict": "No: Cam4 bans OnlyFans by name and every path to it, so the only clean way is a Cam4-only Instagram or X in her profile's social links that points back to Cam4, with fans finding her OnlyFans by her stage name on their own.",
+ "cells": {
+  "onlyfans": {
+   "answer": "no",
+   "label": "no, banned by name",
+   "means": "OnlyFans is on Cam4's banned list by name, with Fansly, ManyVids and the other fan sites. She may not link it, write it or say it anywhere on Cam4: profile, bio, tip menu, room title, chat, private messages, username, uploads, or out loud on stream. The Terms of 6 November 2026 also cover \"coded references\" and \"shortened or disguised links\", so hints like \"OF\", ‘my spicy page’, an emoji code or a bit.ly link count too (our examples). She may keep using OnlyFans privately; it just can't appear on Cam4.",
+   "rules": [
+    {
+     "quote": "Which platforms are NOT allowed? The following types of platforms cannot be linked or mentioned on your profile, bio, or during streams:",
+     "url": "https://www.cam4.com/faq/cam4-policy-third-party-apps-links",
+     "file": "4d01b1a5f4efa930"
+    },
+    {
+     "quote": "Fan subscription & content sale sites (e.g., OnlyFans, Fansly, FanCentro, LoyalFans, MYM, ManyVids, Clips4Sale, iWantClips, JustForFans)",
+     "url": "https://www.cam4.com/faq/cam4-policy-third-party-apps-links",
+     "file": "4d01b1a5f4efa930"
+    },
+    {
+     "quote": "These restrictions apply to URLs, usernames, handles, account names, QR codes, shortened or disguised links, coded references, watermarks, overlays, images, video, audio, profiles, room titles, chat messages, and any other method of communicating or displaying the destination.",
+     "url": "https://www.cam4.com/legal/termsofuse",
+     "file": "3ebca86d44ce9e44"
+    }
+   ]
+  },
+  "social": {
+   "answer": "limits",
+   "label": "profile only, must not lead to OnlyFans",
+   "means": "She may link Instagram, X, TikTok and Bluesky (plus Facebook on one of the two FAQ pages) in the social-networks area of her profile, set under My Account, and nowhere else: not on stream, not as a QR code. She may mention them in chat or out loud, and the chat bot may post her handles, but she may not use them to \"redirect traffic away from CAM4\". The catch is in the Terms: a linked profile must not \"contain or lead to\" anything banned, so the Instagram she links can't have OnlyFans in its bio, a link page that lists OnlyFans, or a pinned post pointing there (contain = on that account, lead to = one click or more away). Snapchat, Telegram, WhatsApp and Discord can't be named at all, and no handle may be offered as a way to message her off Cam4.",
+   "rules": [
+    {
+     "quote": "Which platforms am I allowed to link on my CAM4 profile? You may only link the following social media platforms:",
+     "url": "https://www.cam4.com/faq/cam4-policy-third-party-apps-links",
+     "file": "4d01b1a5f4efa930"
+    },
+    {
+     "quote": "Links to social media must be confined to the designated area of your profile, and not within your stream.",
+     "url": "https://www.cam4.com/legal/cam4-content-policy",
+     "file": "65b8decbddb42500"
+    },
+    {
+     "quote": "Content Providers may identify personal profiles, homepages, or wish lists only where CAM4 expressly permits them and only if they do not contain or lead to prohibited services, links, payment methods, or commercial solicitations.",
+     "url": "https://www.cam4.com/legal/termsofuse",
+     "file": "3ebca86d44ce9e44"
+    }
+   ]
+  },
+  "linkPage": {
+   "answer": "no",
+   "label": "no, banned by name",
+   "means": "Linktree, Beacons and AllMyLinks are banned by name on both Cam4 FAQ pages, anywhere on her profile, bio or stream. The newer Terms (6 Nov 2026) word it more narrowly, banning a link page that gives access to banned sites, but they never say a clean link page is allowed, so treat it as no. The ban also reaches one step out: a link page in the bio of the Instagram she links on Cam4 breaks the rule if it lists OnlyFans. A creator reported in 2023 that Cam4's watermark rules let her use her own domain but not a link page.",
+   "rules": [
+    {
+     "quote": "Link-in-bio or link-collection tools (e.g., Linktree, Beacons, AllMyLinks)",
+     "url": "https://www.cam4.com/faq/cam4-policy-third-party-apps-links",
+     "file": "4d01b1a5f4efa930"
+    },
+    {
+     "quote": "Link-in-bio services (Linktree, AllMyLinks, Beacons, etc.)",
+     "url": "https://www.cam4.com/faq/cam4-content-policy",
+     "file": "2c55ad713fff4e6f"
+    },
+    {
+     "quote": "a landing page, link collector, link aggregator, or similar service containing prohibited links or contact information;",
+     "url": "https://www.cam4.com/legal/termsofuse",
+     "file": "3ebca86d44ce9e44"
+    }
+   ]
+  },
+  "ownSite": {
+   "answer": "limits",
+   "label": "only if it sells nothing",
+   "means": "Cam4 lets her advertise a personal site or blog, so an about-me page, a show schedule or a blog is fine. The FAQ sets the bar: the site may not host cam shows, content for sale or outside payments, and the Terms add that it may not contain or lead to banned links. So a site with a shop, a tip jar, a subscribe button or a link to OnlyFans fails. No page says which profile field takes the link; the Terms allow it only \"where CAM4 expressly permits\".",
+   "rules": [
+    {
+     "quote": "Personal websites are allowed only if they do not host cam shows, content for sale, or outside payments.",
+     "url": "https://www.cam4.com/faq/cam4-content-policy",
+     "file": "2c55ad713fff4e6f"
+    },
+    {
+     "quote": "Advertising personal sites is allowed, as long as that site does not feature cam shows for outside payment.",
+     "url": "https://www.cam4.com/legal/cam4-content-policy",
+     "file": "65b8decbddb42500"
+    },
+    {
+     "quote": "Advertise your personal blog",
+     "url": "https://www.cam4.com/training/getting-started/camming-dos-and-donts",
+     "file": "0faf7f12248a86a0"
+    }
+   ]
+  },
+  "elsewhere": {
+   "answer": "limits",
+   "label": "yes, but not Cam4 fans or deals",
+   "means": "She may stream on other sites, even at the same time: Cam4's own help pages explain how to multi-stream with OBS. The catch is Article 18(D) of the Terms: she may not use fans or contacts she met on Cam4 to sell shows, content or memberships off Cam4, and doing so can cost her account and her Tokens. Fans she found elsewhere are hers to sell to anywhere. She still may not name the other cam site on Cam4.",
+   "rules": [
+    {
+     "quote": "Content Providers may use other platforms, but may not divert CAM4-originated transactions in violation of Article 18(D).",
+     "url": "https://www.cam4.com/legal/termsofuse",
+     "file": "3ebca86d44ce9e44"
+    },
+    {
+     "quote": "A Content Provider may not use information or relationships obtained through CAM4 to arrange payment for CAM4-originated shows, Content, memberships, or substantially similar services outside the Platform.",
+     "url": "https://www.cam4.com/legal/termsofuse",
+     "file": "3ebca86d44ce9e44"
+    },
+    {
+     "quote": "If you need to broadcast on multiple platforms, we recommend using External Encoder mode instead.",
+     "url": "https://www.cam4.com/faq/obs-virtual-camera",
+     "file": "b1ed5e53cfad70f9"
+    }
+   ]
+  }
+ },
+ "route": {
+  "steps": [
+   "Cam4 profile, social links area: a Cam4-only Instagram or X",
+   "that account: links only to her Cam4 room, with no link page, no OnlyFans and no tag of her main account",
+   "off Cam4: fans who search her stage name find her main account and OnlyFans themselves"
+  ],
+  "why": "Cam4 allows those socials in the profile only if they don't contain or lead to OnlyFans, so the linked account has to be a dead end that points back to Cam4, and what fans find by searching her name is not on Cam4 (our reading).",
+  "risk": "Cam4 can remove any outside link at any time, and if the linked account shows OnlyFans even a click away, or she hints at it on Cam4, she can be flagged, suspended or banned."
+ },
+ "never": [
+  "Naming, linking or hinting at OnlyFans or any fan site anywhere on Cam4, out loud included",
+  "Coded hints: \"OF\", ‘my other page’, emoji codes, short links, or a QR code (only Lovense, Tempted and Fan5 codes are allowed)",
+  "Linktree, Beacons or AllMyLinks, or a linked Instagram or X whose bio or link page reaches OnlyFans",
+  "Snapchat, Telegram, WhatsApp or Discord, or any handle offered as a way to message her off Cam4",
+  "Handles, URLs or logos on stream, in overlays or as video watermarks",
+  "Another site's name in her username or room title",
+  "Taking any payment off Cam4, or selling to a fan she met on Cam4 somewhere else"
+ ],
+ "penalty": {
+  "text": "She must remove banned links before her next stream; if moderators find them, the account is flagged and can be suspended or banned for good. The Terms add payout holds and lost Tokens for taking deals off Cam4. No fine amounts are given.",
+  "quote": "What if I currently have one of these links on my profile? Please remove all disallowed links before your next stream. If disallowed links remain, your account may be suspended or permanently banned.",
+  "url": "https://www.cam4.com/faq/cam4-policy-third-party-apps-links",
+  "file": "4d01b1a5f4efa930"
+ },
+ "practice": [
+  {
+   "point": "Cam4's own support site says the same as its rules: she can keep OnlyFans and a link page, but she may not link or promote them on Cam4. Its FAQ adds that she may mention her socials on stream, but not show clickable links or QR codes. The page was marked about a year old when we read it.",
+   "quote": "You may continue to use these platforms privately , but you may not promote or link them on CAM4 .",
+   "source": "web",
+   "ref": "537c46c579cbb213",
+   "url": "https://www.cam4support.com/cam4-content-policy/",
+   "date": "",
+   "kind": "staff"
+  },
+  {
+   "point": "A creator selling videos on Cam4 said Cam4 sent her a watermark policy allowing her own domain on videos but not a link page, and her older videos carried an AllMyLinks watermark. This is from 2023, before 2024, so the rules may have tightened since.",
+   "quote": "They sent me the new watermark policy that suggests I can use my own domain but not a linktree system",
+   "source": "acf",
+   "ref": "acf1206316",
+   "url": "https://www.ambercutie.com/forums/posts/1206316/",
+   "date": "2023-09-23",
+   "kind": "first-hand"
+  },
+  {
+   "point": "A model couple stream on Chaturbate, Streamate and Cam4 at the same time with one OBS setup, the kind of multi-streaming Cam4's own help pages describe.",
+   "quote": "we do mostly multistream, actually on 4 platform one of which on 2 accounts, CB, SM and Cam4",
+   "source": "acf",
+   "ref": "acf1249926",
+   "url": "https://www.ambercutie.com/forums/posts/1249926/",
+   "date": "2024-12-24",
+   "kind": "first-hand"
+  },
+  {
+   "point": "A broadcaster said Cam4's broadcast screen has a Twitter button that posts \"I'm live\" for him, so Cam4 itself pushes X as the place to promote. This is from 2022, before 2024.",
+   "quote": "click on the Twitter link at the bottom of your broadcasting screen. I just type the words I'm live.",
+   "source": "acf",
+   "ref": "acf1145320",
+   "url": "https://www.ambercutie.com/forums/posts/1145320/",
+   "date": "2022-03-11",
+   "kind": "first-hand"
+  }
+ ],
+ "contradictions": [
+  "Facebook: the Third-Party Apps & Links page allows five socials including Facebook, while the Content Policy FAQ lists four, without it. Neither cam4.com page is dated, and both copies on cam4support.com say \"Last Updated: 1 year ago\", so the data can't say which is newer; Facebook is the riskier pick.",
+  "Link pages: both FAQ pages ban Linktree and the like outright, while the Terms (6 Nov 2026, the only dated and newest page) ban only a link page that holds banned links or contacts. The newer Terms are narrower but don't allow link pages either, so the safe answer stays no.",
+  "Own site: the legal content policy bars only a site selling cam shows for outside payment; the FAQ content policy also bars content for sale and outside payments; the Terms bar any site that leads to a banned link.",
+  "Cam4's social-media training tells her to \"Post teasers and direct followers to your full-content platform\" and to use \"link in bio\" where links are limited, which sits badly with the Terms' rule that a linked profile must not lead to a banned site; read it as advice for pointing socials at Cam4.",
+  "The FAQ says she may mention her socials, but the Terms (Article 4N) ban handles for \"social-media direct messaging\": a handle as a profile is fine, a handle as ‘DM me there’ is not (our reading)."
+ ],
+ "unknowns": [
+  "No page says how far \"lead to\" reaches: one click from her Instagram, or any path at all.",
+  "No page says whether using the same stage name on OnlyFans counts as a \"coded reference\"; nothing suggests it does, and nothing clears it.",
+  "The data shows a social-networks area under My Account but not which fields it has or whether it takes any URL.",
+  "No forum post since the late-2025 link policy reports how Cam4 enforces it or anyone banned under it.",
+  "No fine amounts appear anywhere."
+ ],
+ "flags": []
+}

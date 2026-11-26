@@ -1,6 +1,6 @@
 """Check every <blockquote> and every "quoted" phrase on the public page against the saved pages, word for word.
 
-usage: python3 -I check_page.py <data root> <page.html>
+usage: python3 -I check_page.py <data root> <page.html> [<forums dir>]
 Prints FOUND <site> or MISSING for each; exits 1 on any miss.
 """
 import html, os, re, sys
@@ -23,11 +23,19 @@ for site in sorted(os.listdir(root)):
         continue
     texts[site] = ' '.join(norm(open(os.path.join(d, f), encoding='utf-8', errors='replace').read())
                            for f in os.listdir(d))
+if len(sys.argv) > 3:  # optional forums dir: forum posts and the saved articles count as sources too
+    import csv
+    csv.field_size_limit(10 ** 8)
+    fd = sys.argv[3]
+    texts['forum'] = ' '.join(norm(r['text'].replace(' / ', ' ')) for r in
+                              csv.DictReader(open(os.path.join(fd, 'acf/posts.tsv'), encoding='utf-8'), delimiter='\t'))
+    wd = os.path.join(fd, 'web/text')
+    texts['web'] = ' '.join(norm(open(os.path.join(wd, f), encoding='utf-8').read()) for f in os.listdir(wd))
 
 quotes = [re.sub(r'<[^>]+>', '', q) for q in re.findall(r'<blockquote>(.*?)</blockquote>', src, re.S)]
-LABELS = {'Not said'}  # the page's own answer labels, not quotes
+LABELS = {'Not said', 'OnlyFans'}  # the page's own labels and bare names, not quotes
 segments = re.split(r'<[^>]+>', re.sub(r'<blockquote>.*?</blockquote>', '', src.split('<body>')[1], flags=re.S))
-inline = [q for seg in segments for q in re.findall(r'"([^"]*)"', seg) if len(q) >= 6 and q not in LABELS]
+inline = [q for seg in segments for q in re.findall(r'"([^"]*)"', html.unescape(seg)) if len(q) >= 6 and q not in LABELS]
 miss = 0
 for kind, items in (('quote', quotes), ('inline', inline)):
     for q in items:

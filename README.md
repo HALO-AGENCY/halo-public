@@ -4,7 +4,7 @@ Pages HALO shares outside the agency, served by GitHub Pages at https://halo-age
 
 | Page | What it is |
 |---|---|
-| [cam-site-links/](https://halo-agency.github.io/halo-public/cam-site-links/) | Can a cam model link to OnlyFans? Nine cam sites, read from their own rules on 26 Nov 2026 |
+| [cam-site-links/](https://halo-agency.github.io/halo-public/cam-site-links/) | Can a cam model link to OnlyFans? Nine cam sites, read from their own rules and from what models report on the forums, 26 Nov 2026 |
 
 ## cam-site-links
 
@@ -16,7 +16,18 @@ Pages HALO shares outside the agency, served by GitHub Pages at https://halo-age
   JavaScript pages in headless Chromium. Run it as `python3 -I collect.py <site> <data root>`.
 - `scripts/extract.py`: pulls every sentence that matters into `passages.tsv`.
 - `scripts/check_quotes.py`: checks that every quote in the decision files is word for word in its saved page.
-- `scripts/check_page.py`: checks that every quote on the page is word for word in a saved page.
+- `scripts/check_page.py`: checks that every quote on the page is word for word in a saved page or forum post.
 - `scripts/BRIEF-OPUS.md`: the brief each Opus reader followed.
+- `data/explain-<site>.json`: what each answer means in plain words, the route, the penalties and what models report
+  on AmberCutie's Forum, with exact quotes and links. Stripchat and xHamsterLive share one file.
+- `data/pages-<site>.tsv`: every address tried for that site, how it was found, how it was fetched, its status, its
+  length and when.
+- `scripts/forums.py`: lists threads on AmberCutie's Forum (newest and most-replied), opens those about links,
+  OnlyFans, socials, promotion or rules, and keeps the posts about them. Poster names are never saved; the saved
+  posts aren't republished, but every quote links to its post.
+- `scripts/by_site.py`, `scripts/scraped.py`: split the posts per site, and count what was read per site.
+- `scripts/check_explain.py`: checks every quote in the explain files word for word against the saved pages and posts.
+- `scripts/build_page.py` with `scripts/page/`: builds the page from the explain files. `scripts/BRIEF-EXPLAIN.md`
+  is the brief the explaining Opus readers followed.
 
 These are rules as published on 26 Nov 2026, not legal advice.
