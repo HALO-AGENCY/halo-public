@@ -4,6 +4,7 @@ Pages HALO shares outside the agency, served by GitHub Pages at https://halo-age
 
 | Page | What it is |
 |---|---|
+| [multi-streaming/](https://halo-agency.github.io/halo-public/multi-streaming/) | Multi-streaming: where it stands. Which cam sites HALO streams to today, which are built, and the dates for the rest, 30 Nov 2026 |
 | [cam-site-links/](https://halo-agency.github.io/halo-public/cam-site-links/) | Can a cam model link to OnlyFans? Nine cam sites, read from their own rules and from what models report on the forums, 26 Nov 2026 |
 
 ## cam-site-links

@@ -1,0 +1,361 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Multi-streaming: where it stands</title>
+<meta name="description" content="Which cam sites HALO streams to today, which are built, and the dates for the rest. Updated 30 Nov 2026.">
+<meta name="robots" content="noindex">
+<style>
+  :root {
+    --bg: #fbfaf7; --fg: #1d1c1a; --muted: #6b6860; --line: #e4e1d9; --soft: #f3f1eb; --card: #ffffff;
+    --accent: #2f5fd0;
+    --live: #1f6b45; --live-bg: #e2f0e7;
+    --pause: #8a5a00; --pause-bg: #f8ecd3;
+    --built: #2a55bd; --built-bg: #e5ecfb;
+    --check: #6a3fa6; --check-bg: #efe8f8;
+    --todo: #5e5b55; --todo-bg: #ebeae5;
+    --bar: #c9c4b8; --bar-top: #2f5fd0;
+    color-scheme: light;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #141413; --fg: #ecebe6; --muted: #a29f97; --line: #2e2d2a; --soft: #1c1c1a; --card: #191917;
+      --accent: #8fb0ff;
+      --live: #7fd3a5; --live-bg: #173426;
+      --pause: #ecc272; --pause-bg: #382b11;
+      --built: #9db8ff; --built-bg: #1b2847;
+      --check: #c9a8f5; --check-bg: #2c2140;
+      --todo: #b6b3ab; --todo-bg: #2a2a27;
+      --bar: #3a3935; --bar-top: #8fb0ff;
+      color-scheme: dark;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif; }
+  main { max-width: 1100px; margin: 0 auto; padding: 44px 20px 80px; }
+  .narrow { max-width: 760px; }
+  a { color: var(--accent); text-underline-offset: 2px; }
+  p { margin: 0 0 14px; }
+  .num { font-variant-numeric: tabular-nums; }
+
+  /* Head */
+  .kicker { font-size: 13px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin: 0 0 12px; }
+  h1 { font-size: clamp(32px, 6vw, 52px); line-height: 1.05; letter-spacing: -0.025em; margin: 0 0 18px; font-weight: 750; }
+  .lede { font-size: clamp(18px, 2.2vw, 21px); line-height: 1.5; color: color-mix(in srgb, var(--fg) 78%, var(--muted)); max-width: 760px; }
+  nav.toc { margin: 26px 0 0; display: flex; flex-wrap: wrap; gap: 8px; }
+  nav.toc a { font-size: 14px; text-decoration: none; color: var(--fg); border: 1px solid var(--line); border-radius: 999px; padding: 5px 12px; background: var(--card); }
+  nav.toc a:hover { border-color: var(--accent); color: var(--accent); }
+
+  /* Stats */
+  .stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin: 40px 0 12px; }
+  .stat { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 20px 20px 18px; }
+  .stat .big { font-size: clamp(36px, 5vw, 48px); font-weight: 750; letter-spacing: -0.03em; line-height: 1; display: block; }
+  .stat .big small { font-size: .42em; font-weight: 650; letter-spacing: 0; color: var(--muted); margin-left: 4px; }
+  .stat p { margin: 10px 0 0; font-size: 15.5px; line-height: 1.45; color: var(--muted); }
+  .stat.s1 .big { color: var(--live); } .stat.s2 .big { color: var(--built); } .stat.s3 .big { color: var(--fg); }
+  .note { font-size: 15px; color: var(--muted); max-width: 760px; }
+  .note b { color: var(--fg); font-weight: 600; }
+
+  /* Sections */
+  section { margin-top: 72px; scroll-margin-top: 16px; }
+  h2 { font-size: clamp(24px, 3.4vw, 31px); line-height: 1.15; letter-spacing: -0.015em; margin: 0 0 10px; }
+  .intro { color: var(--muted); max-width: 760px; }
+
+  /* Chips */
+  .chip { display: inline-flex; align-items: center; gap: 6px; padding: 2px 10px 2px 8px; border-radius: 999px; font-size: 13px; font-weight: 600; line-height: 1.5; white-space: nowrap; }
+  .chip::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: currentColor; flex: none; }
+  .chip.live { color: var(--live); background: var(--live-bg); }
+  .chip.pause { color: var(--pause); background: var(--pause-bg); }
+  .chip.pause::before { border-radius: 1px; width: 7px; height: 8px; background: linear-gradient(90deg, currentColor 0 35%, transparent 35% 65%, currentColor 65%); }
+  .chip.built { color: var(--built); background: var(--built-bg); }
+  .chip.check { color: var(--check); background: var(--check-bg); }
+  .chip.todo { color: var(--todo); background: var(--todo-bg); }
+  .chip.todo::before { background: transparent; border: 1.5px solid currentColor; width: 5px; height: 5px; }
+
+  /* Site cards */
+  .cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin-top: 24px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 18px 18px 16px; display: flex; flex-direction: column; gap: 8px; }
+  .card.paused { border-color: color-mix(in srgb, var(--pause) 45%, var(--line)); }
+  .card h3 { margin: 0; font-size: 20px; letter-spacing: -0.01em; display: flex; align-items: baseline; justify-content: space-between; gap: 10px; }
+  .card h3 .rank { font-size: 14px; font-weight: 600; color: var(--muted); }
+  .card .facts { margin: 0; display: grid; grid-template-columns: auto 1fr; gap: 2px 12px; font-size: 14.5px; }
+  .card .facts dt { color: var(--muted); }
+  .card .facts dd { margin: 0; font-weight: 600; }
+  .card p { margin: 4px 0 0; font-size: 15px; line-height: 1.5; color: color-mix(in srgb, var(--fg) 82%, var(--muted)); }
+
+  /* Pictures */
+  .shots { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 5fr); gap: 16px; align-items: end; margin: 36px 0 0; }
+  .shots figure { margin: 0; }
+  .shots img { display: block; border-radius: 14px; border: 1px solid var(--line); background: #6b5a51; }
+  .shots .phone img { width: auto; height: auto; max-width: 100%; max-height: 480px; margin: 0 auto; }
+  .shots .laptop img { width: 100%; height: auto; }
+  .caption { font-size: 14.5px; color: var(--muted); margin-top: 14px; max-width: 760px; }
+  .demo { display: inline-block; font-size: 11.5px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; padding: 1px 7px; border-radius: 5px; border: 1px solid var(--line); color: var(--muted); margin-right: 6px; vertical-align: 1px; }
+
+  /* Tables */
+  .table { margin-top: 24px; border: 1px solid var(--line); border-radius: 14px; overflow: hidden; background: var(--card); }
+  table { border-collapse: collapse; width: 100%; font-size: 15px; line-height: 1.45; }
+  th, td { text-align: left; vertical-align: top; padding: 12px 14px; border-bottom: 1px solid var(--line); }
+  th { font-size: 12.5px; font-weight: 600; color: var(--muted); background: var(--soft); white-space: nowrap; }
+  tr:last-child td { border-bottom: 0; }
+  td.rank { color: var(--muted); font-variant-numeric: tabular-nums; width: 3em; }
+  td.site { font-weight: 650; white-space: nowrap; }
+  td.date { white-space: nowrap; font-variant-numeric: tabular-nums; }
+  td.visits { min-width: 150px; }
+  .vis { display: flex; align-items: center; gap: 10px; }
+  .vis .n { font-variant-numeric: tabular-nums; font-weight: 600; min-width: 4.2em; }
+  .vis .b { flex: 1; height: 4px; border-radius: 2px; background: var(--bar); position: relative; min-width: 60px; max-width: 140px; }
+  .vis .b i { position: absolute; inset: 0 auto 0 0; border-radius: 2px; background: var(--bar-top); }
+  .sub { display: block; font-size: 13px; color: var(--muted); margin-top: 3px; white-space: normal; }
+  .after { font-size: 15px; color: var(--muted); margin-top: 14px; max-width: 760px; }
+
+  @media (max-width: 640px) {
+    .table { border: 0; background: none; border-radius: 0; overflow: visible; }
+    table, tbody, tr, td { display: block; width: 100%; }
+    thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+    tr { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px 10px; margin-bottom: 10px; display: grid; grid-template-columns: auto 1fr; column-gap: 10px; }
+    td { border: 0; padding: 0; width: auto; }
+    td.rank { grid-column: 1; grid-row: 1; align-self: center; width: auto; font-size: 14px; }
+    td.site { grid-column: 2; grid-row: 1; font-size: 18px; white-space: normal; }
+    td.rest { grid-column: 1 / -1; display: grid; grid-template-columns: 7.2em 1fr; gap: 8px; padding-top: 8px; margin-top: 8px; border-top: 1px solid var(--line); }
+    td.rest + td.rest { border-top: 0; margin-top: 0; padding-top: 6px; }
+    td.rest::before { content: attr(data-label); color: var(--muted); font-size: 13px; padding-top: 1px; }
+    td.date { white-space: normal; }
+    td.visits { min-width: 0; }
+    .vis .b { max-width: none; }
+  }
+
+  /* Accounts and pace */
+  .two { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 14px; margin-top: 24px; }
+  .panel { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 18px 20px; }
+  .panel h3 { margin: 0 0 10px; font-size: 17px; display: flex; gap: 10px; align-items: center; }
+  .panel h3 .count { font-size: 13px; font-weight: 700; color: var(--muted); background: var(--soft); border-radius: 999px; padding: 1px 9px; }
+  .panel ul, .panel ol { margin: 0; padding-left: 20px; }
+  .panel li { margin: 5px 0; }
+  .panel li .sub { display: inline; margin-left: 4px; }
+  .pace { counter-reset: p; list-style: none; padding: 0; margin: 24px 0 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+  .pace li { counter-increment: p; border-top: 3px solid var(--fg); padding-top: 14px; }
+  .pace li::before { content: "0" counter(p); display: block; font-size: 13px; font-weight: 700; color: var(--muted); letter-spacing: .06em; margin-bottom: 6px; }
+  .pace b { display: block; font-size: 18px; margin-bottom: 6px; letter-spacing: -0.01em; }
+  .pace span { color: color-mix(in srgb, var(--fg) 80%, var(--muted)); font-size: 15.5px; }
+
+  /* Timeline */
+  ol.tl { list-style: none; margin: 26px 0 0; padding: 0; max-width: 760px; position: relative; }
+  ol.tl::before { content: ""; position: absolute; left: 7px; top: 10px; bottom: 10px; width: 2px; background: var(--line); }
+  ol.tl li { position: relative; padding: 0 0 22px 36px; }
+  ol.tl li::before { content: ""; position: absolute; left: 0; top: 6px; width: 12px; height: 12px; border-radius: 50%; background: var(--bg); border: 2px solid var(--accent); }
+  ol.tl li.key::before { background: var(--accent); }
+  ol.tl time { display: block; font-weight: 700; font-size: 17px; font-variant-numeric: tabular-nums; }
+  ol.tl span { color: color-mix(in srgb, var(--fg) 80%, var(--muted)); }
+
+  footer { margin-top: 72px; padding-top: 18px; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; max-width: 760px; }
+
+  @media (max-width: 900px) {
+    .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+  @media (max-width: 640px) {
+    body { font-size: 16px; }
+    main { padding: 32px 16px 64px; }
+    .stats { grid-template-columns: 1fr; gap: 10px; }
+    .stat { display: grid; grid-template-columns: 7.2em 1fr; gap: 14px; align-items: center; padding: 16px; }
+    .stat p { margin: 0; }
+    .cards, .two, .pace { grid-template-columns: 1fr; }
+    .shots { grid-template-columns: 1fr; }
+    .shots .phone img { max-height: 440px; }
+    section { margin-top: 56px; }
+  }
+</style>
+</head>
+<body>
+<main>
+
+<header>
+  <p class="kicker">HALO · updated 30 Nov 2026</p>
+  <h1>Multi-streaming: where it stands</h1>
+  <p class="lede">One camera, every site at once. HALO sends a creator's show to each cam site she is on, and brings every site's chat and tips back into one screen. This page says which sites work today, which are built, and when the rest arrive.</p>
+  <nav class="toc" aria-label="On this page">
+    <a href="#live">Live and tested</a>
+    <a href="#built">Built</a>
+    <a href="#top11">Top eleven</a>
+    <a href="#next">Sites 12 to 20</a>
+    <a href="#accounts">Accounts</a>
+    <a href="#pace">What sets the pace</a>
+    <a href="#dates">Dates</a>
+  </nav>
+</header>
+
+<div class="stats">
+  <div class="stat s1"><span class="big num">6<small>of 11</small></span><p>Of the eleven biggest sites by traffic, six have gone live through HALO. One of the six is paused.</p></div>
+  <div class="stat s2"><span class="big num">8<small>of 11</small></span><p>Built on HALO's side.</p></div>
+  <div class="stat s3"><span class="big num">11<small>of 11</small></span><p>By Fri 11 Dec: HALO's side ready for all eleven.</p></div>
+</div>
+<p class="note"><b>"Ready on HALO's side" is not the same as live.</b> A site goes live at the creator's first show after that site approves her account.</p>
+
+<section id="live">
+  <h2>Live and tested</h2>
+  <p class="intro">The first creator went on air on each of these through HALO, and HALO saw the room come up on the site. These were short test shows, not shows to an audience.</p>
+
+  <div class="cards">
+    <article class="card">
+      <h3>Stripchat <span class="rank">#1</span></h3>
+      <span><span class="chip live">Live tested</span></span>
+      <dl class="facts"><dt>Visits a month</dt><dd class="num">768.0M</dd><dt>First live test</dt><dd>30 Nov 2026</dd></dl>
+    </article>
+    <article class="card">
+      <h3>LiveJasmin <span class="rank">#3</span></h3>
+      <span><span class="chip live">Live tested</span></span>
+      <dl class="facts"><dt>Visits a month</dt><dd class="num">212.3M</dd><dt>First live test</dt><dd>30 Nov 2026</dd></dl>
+      <p>The picture goes out today. Its chat and tips arrive in HALO's screen by 11 Dec.</p>
+    </article>
+    <article class="card">
+      <h3>xHamsterLive <span class="rank">#5</span></h3>
+      <span><span class="chip live">Live tested</span></span>
+      <dl class="facts"><dt>Visits a month</dt><dd class="num">145.0M</dd><dt>First live test</dt><dd>30 Nov 2026</dd></dl>
+      <p>Carried by the Stripchat show: the two share a network, so one stream reaches both.</p>
+    </article>
+    <article class="card">
+      <h3>Cam4 <span class="rank">#8</span></h3>
+      <span><span class="chip live">Live tested</span></span>
+      <dl class="facts"><dt>Visits a month</dt><dd class="num">31.4M</dd><dt>First live test</dt><dd>29 Nov 2026</dd></dl>
+      <p>Cam4 asks a person to confirm the start on its own page at each show.</p>
+    </article>
+    <article class="card">
+      <h3>CamSoda <span class="rank">#11</span></h3>
+      <span><span class="chip live">Live tested</span></span>
+      <dl class="facts"><dt>Visits a month</dt><dd class="num">21.2M</dd><dt>First live test</dt><dd>30 Nov 2026</dd></dl>
+    </article>
+    <article class="card paused">
+      <h3>Chaturbate <span class="rank">#2</span></h3>
+      <span><span class="chip pause">Paused</span></span>
+      <dl class="facts"><dt>Visits a month</dt><dd class="num">402.7M</dd><dt>First live test</dt><dd>29 Nov 2026</dd></dl>
+      <p>Chaturbate has paused the creator's broadcasting while her ID is verified again. HALO's team is handling it with her and the site. HALO's side is ready: it resumes at her first show after Chaturbate clears her.</p>
+    </article>
+  </div>
+
+  <div class="shots">
+    <figure class="phone"><img src="img/live-phone.jpg" width="480" height="1038" loading="lazy" alt="HALO on a phone during a show, with demo data: the camera view, a live badge for two sites, a tip goal, and chat and tips from every site in one feed. This is the product with demo data, not a real show."></figure>
+    <figure class="laptop"><img src="img/live-laptop.jpg" width="1100" height="687" loading="lazy" alt="HALO on a laptop during a show, with demo data: the camera view on the left and, on the right, a live badge for each site, a tip goal and one chat feed with tips from every site. This is the product with demo data, not a real show."></figure>
+  </div>
+  <p class="caption"><span class="demo">Demo data</span>The creator's screen during a show: one camera, a live badge for each site, and chat and tips from every site in one feed. This is the product with demo data, not a real show. Pictures from a real show will be added after the first creator's next one.</p>
+</section>
+
+<section id="built">
+  <h2>Built, waiting on an account</h2>
+  <p class="intro">The code is written. Each of these goes live at the creator's first show after the site approves her.</p>
+  <div class="cards">
+    <article class="card">
+      <h3>BongaCams <span class="rank">#6</span></h3>
+      <span><span class="chip built">Built</span></span>
+      <dl class="facts"><dt>Visits a month</dt><dd class="num">67.0M</dd></dl>
+      <p>Her account is made. The site asked for a clearer photo of her ID before it approves her. HALO's code lands 3 Dec.</p>
+    </article>
+    <article class="card">
+      <h3>MyFreeCams <span class="rank">#9</span></h3>
+      <span><span class="chip built">Built</span></span>
+      <dl class="facts"><dt>Visits a month</dt><dd class="num">24.3M</dd></dl>
+      <p>Account still to make. MyFreeCams wants the creator to start the show herself on its page, and HALO sends the picture.</p>
+    </article>
+    <article class="card">
+      <h3>Flirt4Free <span class="rank">#20</span></h3>
+      <span><span class="chip built">Built</span></span>
+      <dl class="facts"><dt>Visits a month</dt><dd class="num">4.4M</dd></dl>
+      <p>In build, ready Mon 7 Dec. A performer account is still to make.</p>
+    </article>
+  </div>
+</section>
+
+<section id="top11">
+  <h2>The top eleven, with dates</h2>
+  <div class="table">
+    <table>
+      <thead><tr><th>Rank</th><th>Site</th><th>Visits a month</th><th>Where it stands</th><th>Next step</th><th>Date</th></tr></thead>
+      <tbody>
+        <tr><td class="rank">1</td><td class="site">Stripchat</td><td class="rest visits" data-label="Visits a month"><span class="vis"><span class="n">768.0M</span><span class="b" aria-hidden="true"><i style="width:100%"></i></span></span></td><td class="rest" data-label="Where it stands"><span><span class="chip live">Live tested</span><span class="sub">30 Nov</span></span></td><td class="rest" data-label="Next step">Her next show</td><td class="rest date" data-label="Date">-</td></tr>
+        <tr><td class="rank">2</td><td class="site">Chaturbate</td><td class="rest visits" data-label="Visits a month"><span class="vis"><span class="n">402.7M</span><span class="b" aria-hidden="true"><i style="width:52.4%"></i></span></span></td><td class="rest" data-label="Where it stands"><span><span class="chip pause">Paused</span><span class="sub">live tested 29 Nov</span></span></td><td class="rest" data-label="Next step">Chaturbate clears her ID</td><td class="rest date" data-label="Date">When the site answers</td></tr>
+        <tr><td class="rank">3</td><td class="site">LiveJasmin</td><td class="rest visits" data-label="Visits a month"><span class="vis"><span class="n">212.3M</span><span class="b" aria-hidden="true"><i style="width:27.6%"></i></span></span></td><td class="rest" data-label="Where it stands"><span><span class="chip live">Live tested</span><span class="sub">30 Nov</span></span></td><td class="rest" data-label="Next step">Chat and tips into HALO's screen</td><td class="rest date" data-label="Date">Fri 11 Dec</td></tr>
+        <tr><td class="rank">4</td><td class="site">SuperChatLive</td><td class="rest visits" data-label="Visits a month"><span class="vis"><span class="n">189.7M</span><span class="b" aria-hidden="true"><i style="width:24.7%"></i></span></span></td><td class="rest" data-label="Where it stands"><span><span class="chip check">Checking</span></span></td><td class="rest" data-label="Next step">It appears to share Stripchat's network. We confirm whether a Stripchat show reaches it with no extra account</td><td class="rest date" data-label="Date">Fri 4 Dec</td></tr>
+        <tr><td class="rank">5</td><td class="site">xHamsterLive</td><td class="rest visits" data-label="Visits a month"><span class="vis"><span class="n">145.0M</span><span class="b" aria-hidden="true"><i style="width:18.9%"></i></span></span></td><td class="rest" data-label="Where it stands"><span><span class="chip live">Live tested</span><span class="sub">30 Nov</span></span></td><td class="rest" data-label="Next step">Her next show</td><td class="rest date" data-label="Date">-</td></tr>
+        <tr><td class="rank">6</td><td class="site">BongaCams</td><td class="rest visits" data-label="Visits a month"><span class="vis"><span class="n">67.0M</span><span class="b" aria-hidden="true"><i style="width:8.7%"></i></span></span></td><td class="rest" data-label="Where it stands"><span><span class="chip built">Built</span></span></td><td class="rest" data-label="Next step">Code lands; the site approves her ID photo</td><td class="rest date" data-label="Date">Thu 3 Dec (code)</td></tr>
+        <tr><td class="rank">7</td><td class="site">Jerkmate</td><td class="rest visits" data-label="Visits a month"><span class="vis"><span class="n">31.6M</span><span class="b" aria-hidden="true"><i style="width:4.1%"></i></span></span></td><td class="rest" data-label="Where it stands"><span><span class="chip todo">To build</span></span></td><td class="rest" data-label="Next step">Confirm how it takes a stream and what sign-up needs, then build</td><td class="rest date" data-label="Date"><span>Fri 4 Dec (answer),<br>Fri 11 Dec (built)</span></td></tr>
+        <tr><td class="rank">8</td><td class="site">Cam4</td><td class="rest visits" data-label="Visits a month"><span class="vis"><span class="n">31.4M</span><span class="b" aria-hidden="true"><i style="width:4.1%"></i></span></span></td><td class="rest" data-label="Where it stands"><span><span class="chip live">Live tested</span><span class="sub">29 Nov</span></span></td><td class="rest" data-label="Next step">Her next show</td><td class="rest date" data-label="Date">-</td></tr>
+        <tr><td class="rank">9</td><td class="site">MyFreeCams</td><td class="rest visits" data-label="Visits a month"><span class="vis"><span class="n">24.3M</span><span class="b" aria-hidden="true"><i style="width:3.2%"></i></span></span></td><td class="rest" data-label="Where it stands"><span><span class="chip built">Built</span></span></td><td class="rest" data-label="Next step">Her account</td><td class="rest date" data-label="Date">When she signs up</td></tr>
+        <tr><td class="rank">10</td><td class="site">AdultWork</td><td class="rest visits" data-label="Visits a month"><span class="vis"><span class="n">22.9M</span><span class="b" aria-hidden="true"><i style="width:3.0%"></i></span></span></td><td class="rest" data-label="Where it stands"><span><span class="chip todo">To build</span></span></td><td class="rest" data-label="Next step">Confirm it takes a stream from outside; if it does, build</td><td class="rest date" data-label="Date"><span>Fri 4 Dec (answer),<br>Fri 11 Dec (built)</span></td></tr>
+        <tr><td class="rank">11</td><td class="site">CamSoda</td><td class="rest visits" data-label="Visits a month"><span class="vis"><span class="n">21.2M</span><span class="b" aria-hidden="true"><i style="width:2.8%"></i></span></span></td><td class="rest" data-label="Where it stands"><span><span class="chip live">Live tested</span><span class="sub">30 Nov</span></span></td><td class="rest" data-label="Next step">Her next show</td><td class="rest date" data-label="Date">-</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="after">By Fri 11 Dec HALO's side is ready for all eleven. If a site turns out not to take a stream from outside, this page will say so on 4 Dec and the next site by traffic takes its place.</p>
+</section>
+
+<section id="next">
+  <h2>Sites 12 to 20</h2>
+  <p class="intro">By Mon 7 Dec each of these has a yes or no on three questions: does it take a stream from outside, does it allow streaming elsewhere at the same time, and what does sign-up need. From 8 Dec we build in order of traffic. HALO's side is ready for every one that says yes by Fri 18 Dec.</p>
+  <div class="table">
+    <table>
+      <thead><tr><th>Rank</th><th>Site</th><th>Visits a month</th><th>What we know today</th></tr></thead>
+      <tbody>
+        <tr><td class="rank">12</td><td class="site">ManyVids (MV Live)</td><td class="rest" data-label="Visits a month"><span class="num">16.9M</span></td><td class="rest" data-label="What we know today">Rules not read yet</td></tr>
+        <tr><td class="rank">13</td><td class="site">Amateur.tv</td><td class="rest" data-label="Visits a month"><span class="num">11.0M</span></td><td class="rest" data-label="What we know today">Streaming elsewhere at once: allowed with a catch</td></tr>
+        <tr><td class="rank">14</td><td class="site">Flingster</td><td class="rest" data-label="Visits a month"><span class="num">8.2M</span></td><td class="rest" data-label="What we know today">Random video chat. Probably not a fit; to confirm</td></tr>
+        <tr><td class="rank">15</td><td class="site">ShowUp.tv</td><td class="rest" data-label="Visits a month"><span class="num">7.1M</span></td><td class="rest" data-label="What we know today">Takes a stream from a browser or OBS</td></tr>
+        <tr><td class="rank">16</td><td class="site">SinParty</td><td class="rest" data-label="Visits a month"><span class="num">6.2M</span></td><td class="rest" data-label="What we know today">Rules do not say whether streaming elsewhere is allowed</td></tr>
+        <tr><td class="rank">17</td><td class="site">FC2 Live</td><td class="rest" data-label="Visits a month"><span class="num">6.1M</span></td><td class="rest" data-label="What we know today">Takes a stream from a browser or OBS; streaming elsewhere allowed</td></tr>
+        <tr><td class="rank">18</td><td class="site">MyDirtyHobby</td><td class="rest" data-label="Visits a month"><span class="num">5.1M</span></td><td class="rest" data-label="What we know today">Rules do not say</td></tr>
+        <tr><td class="rank">19</td><td class="site">DirtyRoulette</td><td class="rest" data-label="Visits a month"><span class="num">4.5M</span></td><td class="rest" data-label="What we know today">Random video chat. Probably not a fit; to confirm</td></tr>
+        <tr><td class="rank">20</td><td class="site">Flirt4Free</td><td class="rest" data-label="Visits a month"><span class="num">4.4M</span></td><td class="rest" data-label="What we know today">In build, ready Mon 7 Dec; streaming elsewhere allowed</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section id="accounts">
+  <h2>Accounts</h2>
+  <div class="two">
+    <div class="panel">
+      <h3>Made <span class="count">7</span></h3>
+      <ul>
+        <li>Stripchat</li><li>Chaturbate</li><li>LiveJasmin</li><li>xHamsterLive</li><li>Cam4</li><li>CamSoda</li>
+        <li>BongaCams <span class="sub">(the site is still reviewing it)</span></li>
+      </ul>
+    </div>
+    <div class="panel">
+      <h3>To make, in order of traffic</h3>
+      <ol>
+        <li>Jerkmate</li><li>MyFreeCams</li><li>AdultWork</li>
+        <li>Then sites 12 to 20 as each gets its yes</li>
+      </ol>
+      <p class="sub" style="margin-top:10px">SuperChatLive only if it needs its own account.</p>
+    </div>
+  </div>
+  <p class="after">Only the creator can make an account. Each site checks her own photo ID before she can broadcast.</p>
+</section>
+
+<section id="pace">
+  <h2>What sets the pace</h2>
+  <ol class="pace">
+    <li><b>The site's approval.</b><span>Every site checks the creator's own ID before her first show. HALO cannot do this for her and cannot speed the site up.</span></li>
+    <li><b>No test shows on real sites.</b><span>A cam site may close an account that shows anything but the creator herself. So HALO proves each release on its own private stand-in, and a site's last check is her first real show there.</span></li>
+    <li><b>Each site's rules.</b><span>Some sites limit streaming elsewhere at the same time. The rules for all 53 sites we track are on the <a href="../cam-site-links/">site list</a>.</span></li>
+  </ol>
+</section>
+
+<section id="dates">
+  <h2>Dates in one place</h2>
+  <ol class="tl">
+    <li><time>Thu 3 Dec</time><span>BongaCams code lands.</span></li>
+    <li><time>Fri 4 Dec</time><span>Answers on SuperChatLive, Jerkmate and AdultWork.</span></li>
+    <li><time>Mon 7 Dec</time><span>Yes or no for each of sites 12 to 20. Flirt4Free ready.</span></li>
+    <li class="key"><time>Fri 11 Dec</time><span>HALO's side ready for all of the top eleven. LiveJasmin chat and tips in HALO's screen.</span></li>
+    <li class="key"><time>Fri 18 Dec</time><span>HALO's side ready for every site in 12 to 20 that takes a stream from outside.</span></li>
+  </ol>
+</section>
+
+<footer>
+  <p>Traffic: Similarweb estimated visits for October 2026, from HALO's <a href="../cam-site-links/">site list</a>. Dates are for HALO's side of the work. This page is updated when a date is met or moves.</p>
+</footer>
+
+</main>
+</body>
+</html>
