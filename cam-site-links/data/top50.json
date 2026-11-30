@@ -1,0 +1,4185 @@
+[
+ {
+  "site": "Stripchat",
+  "domain": "stripchat.com",
+  "network": "Stripchat.com; operator not named in the pages read. Models sign up on stripchat.com directly (studio signup is a separate path, stripchat.com/signup/studio).",
+  "model_signup_url": "https://stripchat.com/become-a-model",
+  "signup": {
+   "id_required": "yes",
+   "id_detail": "Terms s.4: ID with photo plus a photo of you holding the ID next to your face, mandatory before uploading content. Community Guidelines: everyone on camera must pass KYC on the account they broadcast from. Age check by video selfie or ID document (help article). Verifier not named.",
+   "age_min": "18",
+   "uk_accepted": "unknown",
+   "uk_quote": "",
+   "uk_url": "",
+   "co_performer": "Every person in the broadcast must be registered and verified on that same account: \"only individuals who are registered and verified on the specific account may appear in that account's broadcasts and content.\"",
+   "steps": [
+    "1. Step 1, email verification: \"Start off by creating a new model account.\" Then confirm the email link.",
+    "2. Step 2, profile settings: name, age, country, body type, avatar or photo.",
+    "3. Identification: verify your documents; \"write your full name exactly as it appears on your ID.\"",
+    "4. Sign the model agreement."
+   ],
+   "quote": "All users must have their identity verified if they want to upload any content to our website.",
+   "url": "https://stripchat.com/terms"
+  },
+  "payout": {
+   "share": "$0.05 per token to the model (1 tk = $0.05). No percentage split stated in the pages read.",
+   "min_payout": "unknown",
+   "methods": "Paxum, Cryptos, Yoursafe, international wire transfer, ACH, SEPA, Pandablue, card (payout help articles)",
+   "quote": "1 tk = $0.05 It means that 20 tk = $1 and 100 tk = $5",
+   "url": "https://support.stripchat.com/hc/en-us/articles/5790317503889-How-much-do-Stripchat-models-make-earnings-per-hour"
+  },
+  "broadcast": {
+   "method": "both",
+   "detail": "OBS Studio is supported, plus browser broadcasting. The Plasma Streaming mobile app is external software similar to OBS. No RTMP server details in the pages read.",
+   "quote": "You can broadcast using OBS Studio.",
+   "url": "https://support.stripchat.com/hc/en-us/articles/15436960188817-Basic-Tour-for-Models"
+  },
+  "multistream": {
+   "answer": "limits",
+   "quote": "Private and Exclusive Private shows can run on other platforms only if they are private or behind a paywall there as well.",
+   "url": "https://support.stripchat.com/hc/en-us/articles/4410728008977-Stripchat-Community-Guidelines",
+   "label": "public yes; paid shows never free elsewhere"
+  },
+  "funnel": {
+   "onlyfans": {
+    "answer": "no",
+    "quote": "You cannot advertise other cam platforms, payment services, or subscription sites.",
+    "url": "https://support.stripchat.com/hc/en-us/articles/4410728008977-Stripchat-Community-Guidelines",
+    "label": "no: subscription sites banned, never named"
+   },
+   "social": {
+    "answer": "yes",
+    "quote": "You can share your own social media accounts, messaging platforms, and your link-in-bio page.",
+    "url": "https://support.stripchat.com/hc/en-us/articles/4410728008977-Stripchat-Community-Guidelines",
+    "label": "yes: socials and messengers, not spammed"
+   },
+   "linkPage": {
+    "answer": "yes",
+    "quote": "You can share your own social media accounts, messaging platforms, and your link-in-bio page.",
+    "url": "https://support.stripchat.com/hc/en-us/articles/4410728008977-Stripchat-Community-Guidelines",
+    "label": "yes: link-in-bio page allowed by name"
+   },
+   "ownSite": {
+    "answer": "silent",
+    "quote": "",
+    "url": "",
+    "label": "not on pages; staff say allowed"
+   }
+  },
+  "practice": [],
+  "pages_read": [
+   "https://stripchat.com/become-a-model (curl, browser headers)",
+   "https://stripchat.com/terms (curl; Terms of Use sections 4 and 8)",
+   "https://support.stripchat.com/hc/en-us/articles/15436960188817-Basic-Tour-for-Models",
+   "https://support.stripchat.com/hc/en-us/articles/4410728008977-Stripchat-Community-Guidelines",
+   "https://support.stripchat.com/hc/en-us/articles/22536961950097-Rules-Penalties",
+   "https://support.stripchat.com/hc/en-us/articles/52485210391185-How-to-complete-age-verification",
+   "https://support.stripchat.com/hc/en-us/articles/5790317503889-How-much-do-Stripchat-models-make-earnings-per-hour",
+   "https://support.stripchat.com/hc/en-us/articles/5091868937361-Setting-up-money-transfers-as-your-payout-method",
+   "https://support.stripchat.com/hc/en-us/articles/40676988167313-Common-payout-withdrawal-issues",
+   "https://support.stripchat.com/hc/en-us/articles/37851042194833-How-to-set-up-Plasma-Streaming",
+   "https://support.stripchat.com/hc/en-us/articles/5842626354449-How-can-I-get-the-best-stream-quality"
+  ],
+  "note": "Help centre read through the public Zendesk help-center API (support.stripchat.com/api/v2/help_center/en-us/articles.json), which is the same content as the HTML site. Age 18 quote from Community Guidelines: \"All models and users must be at least 18 years of age.\" Payout is per-token, not a percentage; a third-party Sirency snippet (not used) puts min payouts at $50 to $500 and models near 55%; not verified. Methods quote: \"If you choose international wire transfers, ACH, Sepa or Pandablue as your payout method, pay attention to the 'Beneficiary Name' field.\" Model UK acceptance not stated; the Guidelines UK section covers UK viewers only. Multistream and funnel cells skipped per brief.",
+  "verified": null,
+  "on_page_already": true,
+  "anchor": "stripchat",
+  "verdict": "Not directly: OnlyFans can never be named, linked or shown on Stripchat or xHamsterLive, but she can link her own socials and a link-in-bio page, and that page can carry the OnlyFans link.",
+  "rank": 1,
+  "traffic": {
+   "monthly_visits": 768000000,
+   "metric_month": "Oct 2026",
+   "source_url": "https://www.similarweb.com/website/stripchat.com/",
+   "source_kind": "page"
+  }
+ },
+ {
+  "site": "Chaturbate",
+  "domain": "chaturbate.com",
+  "network": "Operated by Multi Media, LLC, per its Terms: \"binding agreement between you (\"you\") and Multi Media, LLC (the \"Company\")\". Models sign up on chaturbate.com itself; no feeder network named in the pages read.",
+  "model_signup_url": "unknown",
+  "signup": {
+   "id_required": "yes",
+   "id_detail": "Live selfie video plus a live video of an unexpired government-issued photo ID, per the Terms (Member Account and Password section). Verifier not named in the Terms.",
+   "age_min": "18",
+   "uk_accepted": "unknown",
+   "uk_quote": "",
+   "uk_url": "",
+   "co_performer": "unknown (Terms silent on a second person on cam)",
+   "steps": [
+    "1. Broadcaster signup page not readable: chaturbate.com pages return the age-gate homepage to curl and WebFetch refused.",
+    "2. Per the Terms, to become an Independent Broadcaster you submit a live selfie video and a live video of an unexpired government-issued photo ID."
+   ],
+   "quote": "if you wish to become an Independent Broadcaster, you will be required to submit certain personally identifiable information including a live selfie video as well as a live video of your unexpired government issued photo identification",
+   "url": "https://toolongdidnotread.it/companies/chaturbate/terms/v/20260830_rev01"
+  },
+  "payout": {
+   "share": "unknown",
+   "min_payout": "unknown",
+   "methods": "unknown (Terms say only that payouts go to 'the payment information on file for your Account')",
+   "quote": "will be disbursed to the payment information on file for your Account on our next payout date",
+   "url": "https://toolongdidnotread.it/companies/chaturbate/terms/v/20260830_rev01"
+  },
+  "broadcast": {
+   "method": "unknown",
+   "detail": "Terms say only that the platform allows streaming with webcams; no OBS, RTMP or encoder named in the pages read. Chaturbate help returned 403 to curl.",
+   "quote": "The Platform provides functionality allowing Community Members to stream/broadcast using their webcams.",
+   "url": "https://toolongdidnotread.it/companies/chaturbate/terms/v/20260830_rev01"
+  },
+  "multistream": {
+   "answer": "yes",
+   "quote": "Community Members are also free to use other video streaming platforms either at different times or at the same time as such Community Members use our Platform",
+   "url": "https://chaturbate.com/terms/",
+   "label": "yes, even at the same time"
+  },
+  "funnel": {
+   "onlyfans": {
+    "answer": "limits",
+    "quote": "Unlike other sites, we do not prohibit the promotion of third-party sites. However, we ask that you limit such promotions to the ‘Social Media’ section of your bio.",
+    "url": "https://chaturcommunity.com/community-guidelines-and-platform-safety",
+    "label": "bio Social Media section only"
+   },
+   "social": {
+    "answer": "limits",
+    "quote": "To add social accounts, head to your “Bio” and click “Add new social media.”",
+    "url": "https://support.chaturbate.com/hc/en-us/articles/360048893591-Sell-Access-to-Your-Social-Media",
+    "label": "bio Social Media list; can sell access"
+   },
+   "linkPage": {
+    "answer": "limits",
+    "quote": "Unlike other sites, we do not prohibit the promotion of third-party sites. However, we ask that you limit such promotions to the ‘Social Media’ section of your bio.",
+    "url": "https://chaturcommunity.com/community-guidelines-and-platform-safety",
+    "label": "same as any site: bio only"
+   },
+   "ownSite": {
+    "answer": "limits",
+    "quote": "You will not advertise commercial websites that offer live webcam streams, under any circumstances; but Community Members are allowed to mention their own personal profiles, homepages and wish lists.",
+    "url": "https://chaturbate.com/terms/appendix-c/",
+    "label": "yes, if it's not a cam site"
+   }
+  },
+  "practice": [],
+  "pages_read": [
+   "https://chaturbate.com/terms-of-service/ (curl; returned only the visitor age gate, 'YOU MUST BE OVER 18 AND AGREE TO THE TERMS BELOW BEFORE CONTINUING')",
+   "https://toolongdidnotread.it/companies/chaturbate/terms/v/20260830_rev01 (third-party mirror of Chaturbate Terms rev 20260830; raw text checked with curl)"
+  ],
+  "note": "Official model pages are behind the UK age gate and no camofox read was done (gate needs a click; brief limits camofox to model terms). Terms quoted from a third-party mirror, not chaturbate.com; re-check against the official Terms before publishing. Payout rate, min payout, methods, OBS/RTMP and UK acceptance are not in any page read: unknown. Third-party blog arunatalent.com (an agency) says every on-camera person must be verified; advice only, not used as a quote. Age 18 comes from the age-gate text on chaturbate.com/terms-of-service/.",
+  "verified": null,
+  "on_page_already": true,
+  "anchor": "chaturbate",
+  "verdict": "Yes: she can link her OnlyFans from the Social Media section of her bio, but she must keep it out of the room subject, the bio location field, her stream and any sales pitch in chat or private messages.",
+  "rank": 2,
+  "traffic": {
+   "monthly_visits": 402700000,
+   "metric_month": "Oct 2026",
+   "source_url": "https://www.similarweb.com/website/chaturbate.com/",
+   "source_kind": "page"
+  }
+ },
+ {
+  "site": "LiveJasmin",
+  "domain": "livejasmin.com",
+  "network": "LiveJasmin (livejasmin.com). Model side is modelcenter.livejasmin.com, which redirects to new.modelcenter.livejasmin.com/en/. Operator not named in pages read.",
+  "model_signup_url": "https://new.modelcenter.livejasmin.com/en/",
+  "signup": {
+   "id_required": "unknown",
+   "id_detail": "Model Center pages returned JavaScript shells with no text (about 10KB each). Not read from the site. Third-party search snippet only (not verified): passport or ID photo plus a selfie holding the document.",
+   "age_min": "unknown",
+   "uk_accepted": "unknown",
+   "uk_quote": "",
+   "uk_url": "",
+   "co_performer": "unknown",
+   "steps": [
+    "1. Model Center pages could not be read (JavaScript only); a headless browser or WebFetch on new.modelcenter.livejasmin.com is needed."
+   ],
+   "quote": "",
+   "url": "https://new.modelcenter.livejasmin.com/en/faq"
+  },
+  "payout": {
+   "share": "unknown",
+   "min_payout": "unknown",
+   "methods": "unknown",
+   "quote": "",
+   "url": "https://new.modelcenter.livejasmin.com/en/faq"
+  },
+  "broadcast": {
+   "method": "unknown",
+   "detail": "Not read from the site.",
+   "quote": "",
+   "url": "https://new.modelcenter.livejasmin.com/en/faq"
+  },
+  "multistream": {
+   "answer": "limits",
+   "quote": "Yes, you can be online on more sites at the same time, but you need to be aware of the site rules of LiveJasmin not to be sanctioned.",
+   "url": "https://livejasminwiki.com/visitor-handling-and-chat-behavior/",
+   "label": "yes, but no Exclusive status"
+  },
+  "funnel": {
+   "onlyfans": {
+    "answer": "no",
+    "quote": "Can I send my Onlyfans to my fans? No, sharing Onlyfans links and promoting competitor sites on LiveJasmin is strictly prohibited and it can lead to different sanctions.",
+    "url": "https://livejasminwiki.com/penalty-system/",
+    "label": "no, banned by name"
+   },
+   "social": {
+    "answer": "no",
+    "quote": "Exchanging, giving out, asking for, or accepting personal and contact information is prohibited on our site.",
+    "url": "https://livejasminwiki.com/penalty-system/",
+    "label": "no, not even a handle"
+   },
+   "linkPage": {
+    "answer": "limits",
+    "quote": "-BeMyFan link: After you set up your profile on BeMyFan , you may share your link anywhere on social media and your Notes.",
+    "url": "https://livejasminwiki.com/model-center/",
+    "label": "only its own BeMyFan"
+   },
+   "ownSite": {
+    "answer": "no",
+    "quote": "Advertising or promoting third party services or other websites during your time on LiveJasmin is strictly forbidden.",
+    "url": "https://livejasminwiki.com/penalty-system/",
+    "label": "no, only via BeMyFan"
+   }
+  },
+  "practice": [],
+  "pages_read": [
+   "https://modelcenter.livejasmin.com/ (curl; redirects to new.modelcenter, JS shell, 11KB, no text)",
+   "https://new.modelcenter.livejasmin.com/en/faq (curl; JS shell, 10KB, no text)",
+   "https://www.livejasmin.com/ (curl; redirects to /en/girls, not parsed)"
+  ],
+  "note": "Official model rules not read. WebSearch snippets only, unverified and not quoted: Wikipedia LiveJasmin page says the model share runs 30% to 80%; a cam-site directory says joining is free but needs 18+ and ID verification; a Russian overview describes passport or ID plus a selfie; one guide puts the minimum payout at $100. Those figures need checking on the Model Center itself. Multistream and funnel cells skipped per brief.",
+  "verified": null,
+  "on_page_already": true,
+  "anchor": "livejasmin",
+  "verdict": "Not directly: OnlyFans is banned by name, and the only opening is LiveJasmin's own BeMyFan link page posted in her Notes, which can carry her Instagram, whose bio can then lead to OnlyFans, with real risk.",
+  "rank": 3,
+  "traffic": {
+   "monthly_visits": 212300000,
+   "metric_month": "Oct 2026",
+   "source_url": "https://www.similarweb.com/website/livejasmin.com/",
+   "source_kind": "page"
+  }
+ },
+ {
+  "site": "SuperChatLive",
+  "domain": "superchatlive.com",
+  "network": "unknown. A web search for SuperChatLive returned nothing about it. Search results were generic white-label webcam software (for example Scrile Stream) and not this site, so I did not confirm white-label status.",
+  "model_signup_url": "https://stripchat.com/become-a-model",
+  "signup": {
+   "id_required": "yes",
+   "id_detail": "Terms s.4: ID with photo plus a photo of you holding the ID next to your face, mandatory before uploading content. Community Guidelines: everyone on camera must pass KYC on the account they broadcast from. Age check by video selfie or ID document (help article). Verifier not named.",
+   "age_min": "18",
+   "uk_accepted": "unknown",
+   "uk_quote": "",
+   "uk_url": "",
+   "co_performer": "Every person in the broadcast must be registered and verified on that same account: \"only individuals who are registered and verified on the specific account may appear in that account's broadcasts and content.\"",
+   "steps": [
+    "1. Step 1, email verification: \"Start off by creating a new model account.\" Then confirm the email link.",
+    "2. Step 2, profile settings: name, age, country, body type, avatar or photo.",
+    "3. Identification: verify your documents; \"write your full name exactly as it appears on your ID.\"",
+    "4. Sign the model agreement."
+   ],
+   "quote": "All users must have their identity verified if they want to upload any content to our website.",
+   "url": "https://stripchat.com/terms"
+  },
+  "payout": {
+   "share": "$0.05 per token to the model (1 tk = $0.05). No percentage split stated in the pages read.",
+   "min_payout": "unknown",
+   "methods": "Paxum, Cryptos, Yoursafe, international wire transfer, ACH, SEPA, Pandablue, card (payout help articles)",
+   "quote": "1 tk = $0.05 It means that 20 tk = $1 and 100 tk = $5",
+   "url": "https://support.stripchat.com/hc/en-us/articles/5790317503889-How-much-do-Stripchat-models-make-earnings-per-hour"
+  },
+  "broadcast": {
+   "method": "both",
+   "detail": "OBS Studio is supported, plus browser broadcasting. The Plasma Streaming mobile app is external software similar to OBS. No RTMP server details in the pages read.",
+   "quote": "You can broadcast using OBS Studio.",
+   "url": "https://support.stripchat.com/hc/en-us/articles/15436960188817-Basic-Tour-for-Models"
+  },
+  "multistream": {
+   "answer": "limits",
+   "quote": "Private and Exclusive Private shows can run on other platforms only if they are private or behind a paywall there as well.",
+   "url": "https://support.stripchat.com/hc/en-us/articles/4410728008977-Stripchat-Community-Guidelines",
+   "label": "public yes; paid shows never free elsewhere"
+  },
+  "funnel": {
+   "onlyfans": {
+    "answer": "no",
+    "quote": "You cannot advertise other cam platforms, payment services, or subscription sites.",
+    "url": "https://support.stripchat.com/hc/en-us/articles/4410728008977-Stripchat-Community-Guidelines",
+    "label": "no: subscription sites banned, never named"
+   },
+   "social": {
+    "answer": "yes",
+    "quote": "You can share your own social media accounts, messaging platforms, and your link-in-bio page.",
+    "url": "https://support.stripchat.com/hc/en-us/articles/4410728008977-Stripchat-Community-Guidelines",
+    "label": "yes: socials and messengers, not spammed"
+   },
+   "linkPage": {
+    "answer": "yes",
+    "quote": "You can share your own social media accounts, messaging platforms, and your link-in-bio page.",
+    "url": "https://support.stripchat.com/hc/en-us/articles/4410728008977-Stripchat-Community-Guidelines",
+    "label": "yes: link-in-bio page allowed by name"
+   },
+   "ownSite": {
+    "answer": "silent",
+    "quote": "",
+    "url": "",
+    "label": "not on pages; staff say allowed"
+   }
+  },
+  "practice": [],
+  "pages_read": [],
+  "note": "Models go live here through a Stripchat account, so Stripchat's rules apply. Nothing read. Curl returned 406, and I did not try camofox on the homepage because the brief limits camofox to model-terms pages and I did not know that URL. Identity still needs checking on the live site.",
+  "verified": null,
+  "rank": 4,
+  "traffic": {
+   "monthly_visits": 189700000,
+   "metric_month": "Oct 2026",
+   "source_url": "https://www.similarweb.com/website/superchatlive.com/",
+   "source_kind": "page"
+  },
+  "on_page_already": false,
+  "via": "Stripchat",
+  "anchor": "stripchat",
+  "researched": true
+ },
+ {
+  "site": "xHamsterLive",
+  "domain": "xhamsterlive.com",
+  "multistream": {
+   "answer": "limits",
+   "quote": "Private and Exclusive Private shows can run on other platforms only if they are private or behind a paywall there as well.",
+   "url": "https://support.stripchat.com/hc/en-us/articles/4410728008977-Stripchat-Community-Guidelines",
+   "label": "public yes; paid shows never free elsewhere"
+  },
+  "funnel": {
+   "onlyfans": {
+    "answer": "no",
+    "quote": "You cannot advertise other cam platforms, payment services, or subscription sites.",
+    "url": "https://support.stripchat.com/hc/en-us/articles/4410728008977-Stripchat-Community-Guidelines",
+    "label": "no: subscription sites banned, never named"
+   },
+   "social": {
+    "answer": "yes",
+    "quote": "You can share your own social media accounts, messaging platforms, and your link-in-bio page.",
+    "url": "https://support.stripchat.com/hc/en-us/articles/4410728008977-Stripchat-Community-Guidelines",
+    "label": "yes: socials and messengers, not spammed"
+   },
+   "linkPage": {
+    "answer": "yes",
+    "quote": "You can share your own social media accounts, messaging platforms, and your link-in-bio page.",
+    "url": "https://support.stripchat.com/hc/en-us/articles/4410728008977-Stripchat-Community-Guidelines",
+    "label": "yes: link-in-bio page allowed by name"
+   },
+   "ownSite": {
+    "answer": "silent",
+    "quote": "",
+    "url": "",
+    "label": "not on pages; staff say allowed"
+   }
+  },
+  "on_page_already": true,
+  "anchor": "stripchat",
+  "verdict": "Not directly: OnlyFans can never be named, linked or shown on Stripchat or xHamsterLive, but she can link her own socials and a link-in-bio page, and that page can carry the OnlyFans link.",
+  "rank": 5,
+  "traffic": {
+   "monthly_visits": 145000000,
+   "metric_month": "Oct 2026",
+   "source_url": "https://www.similarweb.com/website/xhamsterlive.com/",
+   "source_kind": "page"
+  },
+  "network": "xHamster group (own platform; owner from general knowledge)",
+  "broadcast": {
+   "method": "both",
+   "detail": "OBS Studio is supported, plus browser broadcasting. The Plasma Streaming mobile app is external software similar to OBS. No RTMP server details in the pages read.",
+   "quote": "You can broadcast using OBS Studio.",
+   "url": "https://support.stripchat.com/hc/en-us/articles/15436960188817-Basic-Tour-for-Models"
+  },
+  "payout": {
+   "share": "$0.05 per token to the model (1 tk = $0.05). No percentage split stated in the pages read.",
+   "min_payout": "unknown",
+   "methods": "Paxum, Cryptos, Yoursafe, international wire transfer, ACH, SEPA, Pandablue, card (payout help articles)",
+   "quote": "1 tk = $0.05 It means that 20 tk = $1 and 100 tk = $5",
+   "url": "https://support.stripchat.com/hc/en-us/articles/5790317503889-How-much-do-Stripchat-models-make-earnings-per-hour"
+  },
+  "signup": {
+   "id_required": "yes",
+   "id_detail": "Terms s.4: ID with photo plus a photo of you holding the ID next to your face, mandatory before uploading content. Community Guidelines: everyone on camera must pass KYC on the account they broadcast from. Age check by video selfie or ID document (help article). Verifier not named.",
+   "age_min": "18",
+   "uk_accepted": "unknown",
+   "uk_quote": "",
+   "uk_url": "",
+   "co_performer": "Every person in the broadcast must be registered and verified on that same account: \"only individuals who are registered and verified on the specific account may appear in that account's broadcasts and content.\"",
+   "steps": [
+    "1. Step 1, email verification: \"Start off by creating a new model account.\" Then confirm the email link.",
+    "2. Step 2, profile settings: name, age, country, body type, avatar or photo.",
+    "3. Identification: verify your documents; \"write your full name exactly as it appears on your ID.\"",
+    "4. Sign the model agreement."
+   ],
+   "quote": "All users must have their identity verified if they want to upload any content to our website.",
+   "url": "https://stripchat.com/terms"
+  },
+  "model_signup_url": "https://stripchat.com/become-a-model",
+  "via": "Stripchat",
+  "researched": true,
+  "note": "Models go live here through a Stripchat account, so Stripchat's rules apply. "
+ },
+ {
+  "site": "BongaCams",
+  "domain": "bongacams.com",
+  "network": "BongaCams.com; operator not named in the Terms text read. Models sign up on bongacams.com directly.",
+  "model_signup_url": "https://bongacams.com/become-a-model",
+  "signup": {
+   "id_required": "yes",
+   "id_detail": "Terms 3.4: scanned copy of photo ID, plus a photo of the ASP holding photo ID next to the face. Terms 4.4: BongaCams may request an identity card and payment-method documents at any time. Verifier not named.",
+   "age_min": "unknown",
+   "uk_accepted": "unknown",
+   "uk_quote": "",
+   "uk_url": "",
+   "co_performer": "unknown (Terms have a 'Couples' category but no filing rule was read)",
+   "steps": [
+    "1. Sign an agreement declaring the genuineness of your personal data and age (Terms 3.4.1).",
+    "2. Provide a scanned copy of your photo ID (Terms 3.4.2).",
+    "3. Provide a photo of yourself holding your photo ID next to your face (Terms 3.4.3)."
+   ],
+   "quote": "3.4. All Adult Service Providers (ASP) must fulfill three major requirements:",
+   "url": "https://bongacams.com/terms"
+  },
+  "payout": {
+   "share": "unknown",
+   "min_payout": "unknown",
+   "methods": "unknown",
+   "quote": "",
+   "url": "https://bongacams.com/terms"
+  },
+  "broadcast": {
+   "method": "unknown",
+   "detail": "Terms name no broadcast software. Site navigation lists 'Broadcast Yourself' and 'BongaCams App'. OBS/RTMP not verified.",
+   "quote": "",
+   "url": "https://bongacams.com/"
+  },
+  "multistream": {
+   "answer": "yes",
+   "quote": "Click “Add new cam site”, and an additional window will open.",
+   "url": "https://en.bongamodels.com/faq",
+   "label": "yes, help pages explain multi-streaming"
+  },
+  "funnel": {
+   "onlyfans": {
+    "answer": "limits",
+    "quote": "On the site, you can provide links to the following social media accounts: Instagram, X (Twitter), Snapchat, TikTok, OnlyFans, Fansly, and Reddit.",
+    "url": "https://en.bongamodels.com/faq",
+    "label": "profile only, after $100 withdrawn"
+   },
+   "social": {
+    "answer": "limits",
+    "quote": "You can add links to allowed social networks to your profile in the “Profile, photo, video” > “Social Networks” section.",
+    "url": "https://en.bongamodels.com/faq",
+    "label": "profile only, after $100 withdrawn"
+   },
+   "linkPage": {
+    "answer": "no",
+    "quote": "Advertising other websites or services is strictly prohibited, unless expressly allowed by the Website Operator in this Agreement.",
+    "url": "https://en.bongamodels.com/terms",
+    "label": "no: not on either allowed list"
+   },
+   "ownSite": {
+    "answer": "limits",
+    "quote": "In addition, you can give a link to your personal site.",
+    "url": "https://en.bongamodels.com/faq",
+    "label": "profile only, next to her socials"
+   }
+  },
+  "practice": [],
+  "pages_read": [
+   "https://bongacams.com/terms (curl, 66KB text; Terms last updated 24.07.2026)",
+   "https://bongacams.com/ (curl; nav links only)",
+   "https://bongacams.com/become-a-model (curl; JS shell, about 550 chars of text, no requirements)",
+   "https://bongacams.com/model-signup (curl; JS shell)"
+  ],
+  "note": "Payout share, minimum payout, methods and OBS/RTMP are not in any page read: unknown. The Terms cover token refunds and ASP ID only. Camofox not used: the model Terms were readable by curl. Terms say models must be 'over the Age of Majority' (3.2, 3.3); no fixed 18 figure was read, so age_min is unknown. Multistream and funnel cells skipped per brief.",
+  "verified": null,
+  "on_page_already": true,
+  "anchor": "bongacams",
+  "verdict": "Yes, from her profile only: once she has withdrawn at least $100, the model help pages let her link OnlyFans in her profile's Social Networks section, though the newer performer agreement lists only Instagram, X, Snapchat, Reddit and her own website.",
+  "rank": 6,
+  "traffic": {
+   "monthly_visits": 67000000,
+   "metric_month": "Oct 2026",
+   "source_url": "https://www.similarweb.com/website/bongacams.com/",
+   "source_kind": "page"
+  }
+ },
+ {
+  "site": "Jerkmate",
+  "domain": "jerkmate.com",
+  "network": "Streamate feed (per brief example, not verified)",
+  "rank": 7,
+  "traffic": {
+   "monthly_visits": 31600000,
+   "metric_month": "Oct 2026",
+   "source_url": "https://www.similarweb.com/website/jerkmate.com/",
+   "source_kind": "page"
+  },
+  "researched": true,
+  "note": "Models go live here through a Streamate account, so Streamate's rules apply. ranked only; Similarweb est. 31.6M. Global rank 2294; Adult #56 in US. Network taken from the brief's example, not checked on the site.",
+  "on_page_already": false,
+  "funnel": {
+   "onlyfans": {
+    "answer": "no",
+    "quote": "Promotion by you of any websites not related to our websites to any member is strictly prohibited. This includes but is not limited to by chat, by text, or by any other means.",
+    "url": "https://icflegal.com/streamate-models"
+   },
+   "social": {
+    "answer": "no",
+    "quote": "Promotion by you of any websites not related to our websites to any member is strictly prohibited. This includes but is not limited to by chat, by text, or by any other means.",
+    "url": "https://icflegal.com/streamate-models"
+   },
+   "linkPage": {
+    "answer": "no",
+    "quote": "Promotion by you of any websites not related to our websites to any member is strictly prohibited. This includes but is not limited to by chat, by text, or by any other means.",
+    "url": "https://icflegal.com/streamate-models"
+   },
+   "ownSite": {
+    "answer": "limits",
+    "quote": "Streamate agrees that Performer will be allowed to own and operate a personal website. Provided, that Performer agrees not to solicit customers and/or other Performers through his/her personal website that is or may be in direct or indirect competition with Streamate.",
+    "url": "https://icflegal.com/streamate-models"
+   },
+   "elsewhere": {
+    "answer": "no",
+    "quote": "Promotion by you of any websites not related to our websites to any member is strictly prohibited. This includes but is not limited to by chat, by text, or by any other means.",
+    "url": "https://icflegal.com/streamate-models"
+   }
+  },
+  "multistream": {
+   "answer": "unknown",
+   "quote": "",
+   "url": "https://icflegal.com/streamate-models"
+  },
+  "broadcast": {
+   "method": "unknown",
+   "detail": "Not stated on any page I could read. The privacy policy describes live face checks 'when you start to stream' and 'during streaming', but not the encoder. Performer help pages are behind a login.",
+   "quote": "",
+   "url": ""
+  },
+  "payout": {
+   "share": "unknown",
+   "min_payout": "unknown",
+   "methods": "unknown",
+   "quote": "",
+   "url": ""
+  },
+  "signup": {
+   "id_required": "yes",
+   "id_detail": "Government-issued photo ID (front and back) plus a photo of her holding it next to her face, a live facial capture at onboarding, and a live face check at the start of and periodically during each broadcast. Verifier vendor not named: the policy says 'identity and age verification vendors'.",
+   "age_min": "18",
+   "uk_accepted": "unknown",
+   "uk_quote": "",
+   "uk_url": "https://icflegal.com/streamate-models",
+   "co_performer": "Only performers approved by Streamate may appear: 'Other than Performers approved by us to be on your account, you shall not have any other person appear in any of your performances.' The form for a second person was not read.",
+   "steps": [
+    "1. Go to streamatemodels.com/signup and enter an email address.",
+    "2. Tick 'I am at least 18 years of age'.",
+    "3. Tick 'I agree to the Code of Conduct'.",
+    "4. Click 'Create Account'.",
+    "5. Later onboarding (from the privacy policy; post-login, not read step by step): ID front and back, photo holding ID, live face capture."
+   ],
+   "quote": "Create your Streamate account and start making money today!",
+   "url": "https://www.streamatemodels.com/signup"
+  },
+  "model_signup_url": "https://www.streamatemodels.com/signup",
+  "via": "Streamate"
+ },
+ {
+  "site": "Cam4",
+  "domain": "cam4.com",
+  "network": "Cam4 (cam4.com). A separate model-side homepage exists at cam4models.com (fetched, not parsed).",
+  "model_signup_url": "unknown",
+  "signup": {
+   "id_required": "unknown",
+   "id_detail": "Signup flow not read.",
+   "age_min": "unknown",
+   "uk_accepted": "unknown",
+   "uk_quote": "",
+   "uk_url": "",
+   "co_performer": "unknown",
+   "steps": [
+    "1. Not read: the signup flow was not reached in the pages fetched."
+   ],
+   "quote": "",
+   "url": "https://www.cam4.com/faq/category/broadcasting"
+  },
+  "payout": {
+   "share": "unknown",
+   "min_payout": "unknown",
+   "methods": "unknown",
+   "quote": "",
+   "url": "https://www.cam4.com/faq/category/broadcasting"
+  },
+  "broadcast": {
+   "method": "both",
+   "detail": "Cam4 broadcasting FAQ lists an OBS Guide and C4 Broadcaster as an external encoder (since v6.5.0, Feb 2022), plus the C4 Broadcaster mobile app. Cam4 is a browser and app platform as well.",
+   "quote": "As of version 6.5.0 (released February 2022), we have added the ability to use C4 Broadcaster as an External Encoder.",
+   "url": "https://www.cam4.com/faq/category/broadcasting"
+  },
+  "multistream": {
+   "answer": "limits",
+   "quote": "Content Providers may use other platforms, but may not divert CAM4-originated transactions in violation of Article 18(D).",
+   "url": "https://www.cam4.com/legal/termsofuse",
+   "label": "yes, but not Cam4 fans or deals"
+  },
+  "funnel": {
+   "onlyfans": {
+    "answer": "no",
+    "quote": "Which platforms are NOT allowed? The following types of platforms cannot be linked or mentioned on your profile, bio, or during streams:",
+    "url": "https://www.cam4.com/faq/cam4-policy-third-party-apps-links",
+    "label": "no, banned by name"
+   },
+   "social": {
+    "answer": "limits",
+    "quote": "Which platforms am I allowed to link on my CAM4 profile? You may only link the following social media platforms:",
+    "url": "https://www.cam4.com/faq/cam4-policy-third-party-apps-links",
+    "label": "profile only, must not lead to OnlyFans"
+   },
+   "linkPage": {
+    "answer": "no",
+    "quote": "Link-in-bio or link-collection tools (e.g., Linktree, Beacons, AllMyLinks)",
+    "url": "https://www.cam4.com/faq/cam4-policy-third-party-apps-links",
+    "label": "no, banned by name"
+   },
+   "ownSite": {
+    "answer": "limits",
+    "quote": "Personal websites are allowed only if they do not host cam shows, content for sale, or outside payments.",
+    "url": "https://www.cam4.com/faq/cam4-content-policy",
+    "label": "only if it sells nothing"
+   }
+  },
+  "practice": [],
+  "pages_read": [
+   "https://www.cam4.com/faq/category/broadcasting (curl; article titles and summaries only, not the linked article bodies)",
+   "https://www.cam4.com/ (curl; links only)",
+   "https://www.cam4.com/legal/termsofuse (curl; returned error-no-profile redirect, not usable)"
+  ],
+  "note": "Only the broadcasting FAQ index was read; the OBS Guide body and the model Terms were not opened, so payout, ID and UK rules are unknown. cam4models.com/en (homepage fetched 200) was not parsed for a signup link. Multistream and funnel cells skipped per brief.",
+  "verified": null,
+  "on_page_already": true,
+  "anchor": "cam4",
+  "verdict": "No: Cam4 bans OnlyFans by name and every path to it, so the only clean way is a Cam4-only Instagram or X in her profile's social links that points back to Cam4, with fans finding her OnlyFans by her stage name on their own.",
+  "rank": 8,
+  "traffic": {
+   "monthly_visits": 31400000,
+   "metric_month": "Oct 2026",
+   "source_url": "https://www.similarweb.com/website/cam4.com/",
+   "source_kind": "page"
+  }
+ },
+ {
+  "site": "MyFreeCams",
+  "domain": "myfreecams.com",
+  "network": "MyFreeCams own platform; model wiki at wiki.myfreecams.com; no partner platform found on pages read",
+  "model_signup_url": "https://www.myfreecams.com/models/",
+  "signup": {
+   "id_required": "yes",
+   "id_detail": "Government-issued photo ID showing face, name and birth date (all three on the same side, or linked), uploaded in Model Admin Documents section (JPG preferred; PDF/TIF/BMP accepted); Becoming page also lists 'Photo of you holding your ID' and '1-3 photos of yourself'; application asks for photos 'only used for account approval'; snapshots during broadcasting are compared with the photo ID; ID reviewed by MFC specialists then 'double-checked by independent third-party analysis' (no named vendor such as Yoti or Veriff on pages read); model contract signed digitally in Model Admin",
+   "age_min": "18",
+   "uk_accepted": "unknown",
+   "uk_quote": "We are currently offering local currency EFT transfers for the following countries: United Kingdom in GBP",
+   "uk_url": "https://wiki.myfreecams.com/wiki/Payment_Information_for_Models",
+   "co_performer": "Only other active registered MyFreeCams.com models may appear on cam with you. Put her MFC username in your Room Topic. Unregistered persons (people who have not submitted their ID to us) on camera are a zero-tolerance violation. No separate co-performer form found on pages read.",
+   "steps": [
+    "1. Read the public model pages: Becoming a Webcam Model, Rules for Models, Payment Information (wiki.myfreecams.com).",
+    "2. Submit the application at https://www.myfreecams.com/models/: legal first name, legal last name, email, 'Please tell us about yourself', 'Are you at least 18 years old?' (Yes/No), CAPTCHA, optional X/Instagram/OnlyFans/TikTok/Bluesky usernames, upload photos of herself, tick that her content 'will be used and displayed publicly on the website'.",
+    "3. Wait for the application e-mail (usually reviewed within 24 hours). It contains a link to Account Creation. Questions go to models@myfreecamsmail.com.",
+    "4. Account Creation: review Information for Models and Rules for Models, learn about payment, complete account info, choose a Username (Screen Name).",
+    "5. Wait for the account e-mail (usually within 24 hours) that tells her to log in at the Model Login Page.",
+    "6. Log in to Model Admin and fill the profile, including the Profile Headline.",
+    "7. Upload an avatar: a real-life photo showing her face; no nudity, text, watermarks or official-looking overlays (Upload Photos > Avatar).",
+    "8. Documents: enter her full legal name exactly as on the ID, any aliases ever used, and date of birth.",
+    "9. Upload a government-issued ID that shows name, photo and date of birth (passport or driving licence type). Also upload a photo of herself holding the ID.",
+    "10. Read the Model Contract (button at the bottom of the page) and digitally sign it. The wiki calls it 'a legally binding document'.",
+    "11. Tax: MFC says 'models from the US, Europe, and some other countries are required to provide their Tax ID before receiving payment'. UK is not named and W-8BEN is not mentioned on pages read. Check in Model Admin what it asks for (unknown until logged in).",
+    "12. Wait for Document Approval (usually within 24 hours). If rejected, the reason is shown and she re-uploads (for example a clearer ID photo).",
+    "13. Payment: in Model Admin choose a method (Account Information / Change Payment Information). For the UK the listed option is EFT in GBP. Payment changes are reviewed within 24 hours.",
+    "14. Click 'Start Here' in Model Admin until every status shows OK. The 'Broadcast Your Webcam' link then appears (or go to https://www.myfreecams.com/modelweb).",
+    "15. Go online: Model Web Broadcaster, 'Click to go online'. Choose WebRTC (browser, no software) or External Broadcaster (OBS). With OBS she must still be logged in to ModelWeb.",
+    "16. First broadcast: face on camera for at least part of the time, sound on, no men in the room, and she types her own chat (no operators or AI tools)."
+   ],
+   "quote": "The first step is for a model to submit the initial Application at https://www.myfreecams.com/models/.",
+   "url": "https://wiki.myfreecams.com/wiki/Model_Registration_Process"
+  },
+  "payout": {
+   "share": "Over 60% of gross on average: $0.05 per token to the model. Token-package table shows 50.00% to 63.13% depending on which package the member bought.",
+   "min_payout": "$20 direct deposit (USA) and check; $10 Paxum, CosmoPayment, Finash; $500 international wire; EFT minimum not stated on the page read",
+   "methods": "Direct deposit/ACH (USA only); check in the mail (USA and Canada); international wire ($15 fee, SWIFT/BIC, IBAN); EFT local currency (UK in GBP, Eurozone in EUR); Paxum; CosmoPayment; Finash (Colombia, Mexico, Argentina, Brazil and others). Paid on the 1st and 16th.",
+   "quote": "On average, over 60% of all (gross) money spent on MyFreeCams.com is sent to models.",
+   "url": "https://wiki.myfreecams.com/wiki/Payment_Information_for_Models"
+  },
+  "broadcast": {
+   "method": "both",
+   "detail": "WebRTC from the browser (Model Web Broadcaster, no software needed) or External RTMP Broadcaster (OBS, SplitCam, XSplit, Wirecast, ManyCam). Logging in to ModelWeb is required even with OBS. OBS/RTMP is recommended for WiFi or poor connections. Latency: WebRTC under 1 second; RTMP about 5.5 s HLS.",
+   "quote": "All models must be logged into the ModelWeb in order to broadcast on MyFreeCams, even if using an External Broadcasting application (OBS).",
+   "url": "https://wiki.myfreecams.com/wiki/Model_Web_Broadcaster"
+  },
+  "multistream": {
+   "answer": "yes",
+   "quote": "It is allowed for models to work on multiple sites at the same time. There is no penalty for it. However, it is strongly discouraged for the following reasons:",
+   "url": "https://wiki.myfreecams.com/wiki/Rules_for_Models"
+  },
+  "funnel": {
+   "onlyfans": {
+    "answer": "no",
+    "quote": "Models are not allowed to advertise competing websites or third-party commercial websites.",
+    "url": "https://wiki.myfreecams.com/wiki/Rules_for_Models",
+    "label": "no: bans third-party commercial sites"
+   },
+   "social": {
+    "answer": "limits",
+    "quote": "As long as it is done in an unobtrusive manner, models are allowed to mention their personal profiles, social media, and wishlists.",
+    "url": "https://wiki.myfreecams.com/wiki/Rules_for_Models",
+    "label": "an unobtrusive mention, not a pitch"
+   },
+   "linkPage": {
+    "answer": "silent",
+    "quote": "",
+    "url": "",
+    "label": "not addressed"
+   },
+   "ownSite": {
+    "answer": "no",
+    "quote": "Models are not allowed to advertise competing websites or third-party commercial websites.",
+    "url": "https://wiki.myfreecams.com/wiki/Rules_for_Models",
+    "label": "no: caught by the commercial-site ban"
+   }
+  },
+  "practice": [
+   {
+    "point": "Documents usually reviewed within 24 hours (ID approval)",
+    "quote": "Documents are usually reviewed within 24 hours, and then either approved or rejected.",
+    "url": "https://wiki.myfreecams.com/wiki/Model_Registration_Process",
+    "date": "2023-09-21",
+    "kind": "staff"
+   },
+   {
+    "point": "Tax ID required before payment for models from the US, Europe and some other countries (UK not named)",
+    "quote": "Based on current laws, models from the US, Europe, and some other countries are required to provide their Tax ID before receiving payment.",
+    "url": "https://wiki.myfreecams.com/wiki/Employment_and_Tax_Information",
+    "date": "2024-02-18",
+    "kind": "staff"
+   },
+   {
+    "point": "Models are independent contractors, not employees",
+    "quote": "Models are independent contractors.",
+    "url": "https://wiki.myfreecams.com/wiki/Employment_and_Tax_Information",
+    "date": "2024-02-18",
+    "kind": "staff"
+   },
+   {
+    "point": "Guest-model co-performing is meant to be occasional",
+    "quote": "Camming with a guest model is intended to be an occasional event, not a regular occurrence.",
+    "url": "https://wiki.myfreecams.com/wiki/Rules_for_Models",
+    "date": "2026-09-24",
+    "kind": "staff"
+   }
+  ],
+  "pages_read": [
+   "https://www.myfreecams.com/php/prospective_accounts.php",
+   "https://wiki.myfreecams.com/wiki/Becoming_a_Webcam_Model_at_MyFreeCams",
+   "https://wiki.myfreecams.com/wiki/Model_Registration_Process",
+   "https://wiki.myfreecams.com/wiki/Payment_Information_for_Models",
+   "https://wiki.myfreecams.com/wiki/Employment_and_Tax_Information",
+   "https://wiki.myfreecams.com/wiki/Online_Safety_and_Age_Verification",
+   "https://wiki.myfreecams.com/wiki/Rules_for_Models",
+   "https://wiki.myfreecams.com/wiki/Broadcasting_Methods",
+   "https://wiki.myfreecams.com/wiki/Model_Web_Broadcaster",
+   "https://wiki.myfreecams.com/wiki/Instructions_and_Features_for_Models",
+   "https://wiki.myfreecams.com/wiki/Terms_and_Conditions"
+  ],
+  "note": "WebFetch refused the myfreecams.com and wiki.myfreecams.com domains, so these were read with curl -sL (plain HTML, converted to text). Funnel cells skipped per brief. uk_accepted is unknown: no model page excludes a country and the application form has no country field, but the only UK mention is the GBP EFT payout line. EFT minimum payout and EFT fees are not on the page. Model Contract text and Choosing a Model Username are only inside Model Admin (not read). Tax form for non-US models (W-8BEN or other) is not named anywhere on pages read. Rules page advertising line (for the funnel owner, not a funnel cell): 'Models are not allowed to advertise competing websites or third-party commercial websites.' Terms and Conditions page is the member-facing agreement; no model-specific clause found. Early payment list omits EFT. verified: null.",
+  "verified": null,
+  "on_page_already": true,
+  "anchor": "myfreecams",
+  "verdict": "Not directly by the written rules, which ban advertising other commercial sites, so she mentions her X or Instagram quietly on MyFreeCams and lets those accounts lead to OnlyFans, even though models report MyFreeCams has let OnlyFans links slide because the two sites shared an owner.",
+  "rank": 9,
+  "traffic": {
+   "monthly_visits": 24300000,
+   "metric_month": "Oct 2026",
+   "source_url": "https://www.similarweb.com/website/myfreecams.com/",
+   "source_kind": "page"
+  }
+ },
+ {
+  "site": "AdultWork",
+  "domain": "adultwork.com",
+  "network": "AdultWork's own site. Its webcam section is branded 'DirectCam' (HomeWC.asp: 'Webcam Providers ... Click here to webcam now using DirectCam!'). Owner not read.",
+  "model_signup_url": "unknown",
+  "signup": {
+   "id_required": "unknown",
+   "id_detail": "unknown. The homepage links 'Age Verification' (AgeVerification.asp), not read. Webcam signup link on HomeWC.asp is javascript:void(0), target not found.",
+   "age_min": "unknown",
+   "uk_accepted": "unknown",
+   "uk_quote": "",
+   "uk_url": "",
+   "co_performer": "unknown",
+   "steps": [],
+   "quote": "If you're interested in making money by offering webcam services, click here",
+   "url": "https://www.adultwork.com/HomeWC.asp"
+  },
+  "payout": {
+   "share": "unknown",
+   "min_payout": "unknown",
+   "methods": "unknown",
+   "quote": "",
+   "url": ""
+  },
+  "broadcast": {
+   "method": "unknown",
+   "detail": "DirectCam is described as webcam-based 'Online Now' listing; the encoder method was not found on any page read.",
+   "quote": "",
+   "url": ""
+  },
+  "multistream": {
+   "answer": "unknown",
+   "quote": "",
+   "url": ""
+  },
+  "funnel": {
+   "onlyfans": {
+    "answer": "unknown",
+    "quote": "",
+    "url": ""
+   },
+   "social": {
+    "answer": "unknown",
+    "quote": "",
+    "url": ""
+   },
+   "linkPage": {
+    "answer": "unknown",
+    "quote": "",
+    "url": ""
+   },
+   "ownSite": {
+    "answer": "unknown",
+    "quote": "",
+    "url": ""
+   },
+   "elsewhere": {
+    "answer": "unknown",
+    "quote": "",
+    "url": ""
+   }
+  },
+  "practice": [],
+  "pages_read": [
+   "https://www.adultwork.com/ (curl: homepage, no terms text, links only)",
+   "https://www.adultwork.com/HomeWC.asp (curl: DirectCam webcam section wording)",
+   "https://www.adultwork.com/Legal.asp (curl: legal index only, no terms body)",
+   "https://www.adultwork.com/SCPage.asp?SN=TermsOfService (curl: returns the landing-page warning, not the terms; the same body is served for SN=Terms and SN=TermsV7)"
+  ],
+  "note": "AdultWork is a general adult directory (escorts, phone, webcam, movies); its webcam side is DirectCam. The Terms-of-Service link is a javascript:void(0) link, and the SCPage.asp terms URLs returned the landing-page warning, so no model terms were read. The homepage notes it is 'committed to providing a safe and anonymous environment where individuals can distribute and market their own adult products, services and content' but that is not a model rule. Camofox attempt is in the run log for this row. Every model-rule cell is unknown.",
+  "verified": null,
+  "rank": 10,
+  "traffic": {
+   "monthly_visits": 22900000,
+   "metric_month": "Oct 2026",
+   "source_url": "https://www.similarweb.com/website/adultwork.com/",
+   "source_kind": "page"
+  },
+  "on_page_already": false
+ },
+ {
+  "site": "CamSoda",
+  "domain": "camsoda.com",
+  "network": "CamSoda (camsoda.com); operator not named in the pages read. Models sign up on the site directly.",
+  "model_signup_url": "https://www.camsoda.com/models",
+  "signup": {
+   "id_required": "yes",
+   "id_detail": "Terms: an Independent Performer 'must provide certain age verification documentation'. Homepage: 'Verify your age to unlock 18+ content. Required by state law.' Verifier and document type not named.",
+   "age_min": "18",
+   "uk_accepted": "unknown",
+   "uk_quote": "",
+   "uk_url": "",
+   "co_performer": "unknown (Terms and models page silent)",
+   "steps": [
+    "1. Click 'Model Signup' on camsoda.com/models (page read; form not opened).",
+    "2. Provide the age verification documentation an Independent Performer must supply (Terms)."
+   ],
+   "quote": "In order to become a Independent Performer, a user must provide certain age verification documentation.",
+   "url": "https://www.camsoda.com/support/terms"
+  },
+  "payout": {
+   "share": "55% or more revenue share",
+   "min_payout": "unknown",
+   "methods": "unknown",
+   "quote": "Weekly payout + 55% or more revenue share",
+   "url": "https://www.camsoda.com/models"
+  },
+  "broadcast": {
+   "method": "unknown",
+   "detail": "No OBS, RTMP or encoder named in the pages read.",
+   "quote": "",
+   "url": "https://www.camsoda.com/models"
+  },
+  "multistream": {
+   "answer": "limits",
+   "quote": "You may broadcast on other platforms when you are not in a private show.",
+   "url": "https://www.camsoda.com/support/faq/general-rules-for-broadcasting",
+   "label": "yes, except during a private show"
+  },
+  "funnel": {
+   "onlyfans": {
+    "answer": "limits",
+    "quote": "You will not use the Platform to solicit funds from any other user nor to advertise or solicit for any goods or services, including, by way of example only and not a limitation, in-person meetings.",
+    "url": "https://www.camsoda.com/support/terms",
+    "label": "grey: training yes, terms no"
+   },
+   "social": {
+    "answer": "yes",
+    "quote": "You have the options to add your Amazon Wishlist link, your Instagram, Bluesky, and your Twitter / X account.",
+    "url": "https://www.camsoda.com/support/faq/linking-your-social-media-accounts",
+    "label": "yes: Instagram, X, Bluesky profile fields"
+   },
+   "linkPage": {
+    "answer": "silent",
+    "quote": "",
+    "url": "",
+    "label": "not addressed for her profile"
+   },
+   "ownSite": {
+    "answer": "silent",
+    "quote": "",
+    "url": "",
+    "label": "not addressed"
+   }
+  },
+  "practice": [],
+  "pages_read": [
+   "https://www.camsoda.com/models (curl; models page)",
+   "https://www.camsoda.com/support/terms (curl; Terms, about 38KB text)"
+  ],
+  "note": "Age 18 comes from the Terms 'Minimum Age Requirement' section, but my grep cut the sentence at 'eighteen yea': re-check the full wording before publishing. Terms do not show a payout minimum or a broadcast method. Multistream and funnel cells skipped per brief.",
+  "verified": null,
+  "on_page_already": true,
+  "anchor": "camsoda",
+  "verdict": "Yes, but only by a side door: CamSoda's training pages tell her to send cam fans to OnlyFans while its terms ban advertising on the site, so she lists Instagram, X or Bluesky on her profile and lets those accounts lead to OnlyFans.",
+  "rank": 11,
+  "traffic": {
+   "monthly_visits": 21200000,
+   "metric_month": "Oct 2026",
+   "source_url": "https://www.similarweb.com/website/camsoda.com/",
+   "source_kind": "page"
+  }
+ },
+ {
+  "site": "ManyVids (MV Live)",
+  "domain": "manyvids.com",
+  "network": "ManyVids (own platform; MV Live is its live-stream product). No other-platform signup seen.",
+  "model_signup_url": "unknown",
+  "signup": {
+   "id_required": "unknown",
+   "id_detail": "unknown: creator terms and verification pages not read",
+   "age_min": "unknown",
+   "uk_accepted": "unknown",
+   "uk_quote": "",
+   "uk_url": "",
+   "co_performer": "unknown",
+   "steps": [],
+   "quote": "",
+   "url": ""
+  },
+  "payout": {
+   "share": "unknown",
+   "min_payout": "unknown",
+   "methods": "unknown",
+   "quote": "",
+   "url": ""
+  },
+  "broadcast": {
+   "method": "unknown",
+   "detail": "unknown; OBS-on-Live help articles seen only in a search summary (snippet, not fetched)",
+   "quote": "",
+   "url": ""
+  },
+  "multistream": {
+   "answer": "unknown",
+   "quote": "",
+   "url": ""
+  },
+  "funnel": {
+   "onlyfans": {
+    "answer": "unknown",
+    "quote": "",
+    "url": ""
+   },
+   "social": {
+    "answer": "unknown",
+    "quote": "",
+    "url": ""
+   },
+   "linkPage": {
+    "answer": "unknown",
+    "quote": "",
+    "url": ""
+   },
+   "ownSite": {
+    "answer": "unknown",
+    "quote": "",
+    "url": ""
+   },
+   "elsewhere": {
+    "answer": "unknown",
+    "quote": "",
+    "url": ""
+   }
+  },
+  "practice": [],
+  "pages_read": [
+   "https://www.manyvids.com/ (homepage; no model terms)",
+   "https://www.manyvids.com/creators (creators hub; no model terms)",
+   "https://www.manyvids.com/Help/ (viewer age gate only)"
+  ],
+  "note": "Search snippet only (WebSearch, not fetched, paraphrased): ManyVids support says MV Live pays 80%, with a footnote calling $0.08 per token a promo rate. Not verified: the support pages returned HTTP 503 during this run. Retry the three URLs above; payout, OBS and terms cells stay unknown until then. Homepage 'JOIN FREE' links to https://www.manyvids.com/Create-Free-Account?restricted=true (not opened).",
+  "verified": null,
+  "rank": 12,
+  "traffic": {
+   "monthly_visits": 16900000,
+   "metric_month": "Oct 2026",
+   "source_url": "https://www.similarweb.com/website/manyvids.com/",
+   "source_kind": "page"
+  },
+  "on_page_already": false
+ },
+ {
+  "site": "Amateur.tv",
+  "domain": "amateur.tv",
+  "network": "Operated by Tech 555, Inc. (Nevada). Footer on www.amateur.tv/web/2257: '© 2026 Amateur.tv | Tech 555, Inc., a Nevada Corporation, USA | Manage Payments: Tech 555 Inc - VirtuoPay OOD & VTS Networks Ltd'. Model side is models.amateur.tv.",
+  "model_signup_url": "https://models.amateur.tv/",
+  "signup": {
+   "id_required": "yes",
+   "id_detail": "Type not named; no selfie, liveness or verifier named on any page read. 2257 page: 'In all cases where payment must be made, we require verification of the age of majority of the models and maintain records of requirements established by 18 USC § 2257.' Terms (deep-2): an Independent Creator must 'enter certain personal information which will identify you.'",
+   "age_min": "18",
+   "uk_accepted": "unknown",
+   "uk_quote": "",
+   "uk_url": "",
+   "co_performer": "No co-performer form named. 2257 page: 'Each individual model using the services of amateur.tv is its own producer and is required to maintain its own documentation of age verification and of any other individual or individuals that appear on the cam with that model.' Terms (deep-2): 'In the case of Accounts with more than one age-verified user, the person solely responsible for the Account will deemed to be the one whose email address is associated with the Account'.",
+   "steps": [
+    "1. Open https://models.amateur.tv/ and click 'Sign up' (opens a modal; the link is '#').",
+    "2. the model creates the model account (NOT submitted in this run): Username (4-15 characters, letters, numbers, _ and -), Email (optional, not public), Password (min. 6 letters and/or numbers), optional newsletter box, 'Create free account'.",
+    "3. Age and ID verification: required before any payment per the 2257 page. Upload route, ID type, selfie and verifier are not visible on any page read: unknown.",
+    "4. Payout: pick one method from the models page list (Paxum, Yoursafe, Cosmo Payment, SEPA Transfer, International Transfer, Cryptocurrencies). Each needs an account with that provider in her name. 'Daily payouts' is stated.",
+    "5. Tax form, agreement acceptance and approval wait: not visible on pages read: unknown.",
+    "6. Broadcast: deep-2 reported 'Stream using your browser, OBS or mobile' but it did not reproduce in this run (see note). OBS/RTMP details and first-broadcast steps: unknown."
+   ],
+   "quote": "In all cases where payment must be made, we require verification of the age of majority of the models",
+   "url": "https://www.amateur.tv/web/2257"
+  },
+  "payout": {
+   "share": "Headline 'over 90%' conflicts with the graphic, which shows '81%' beside 'Your share' after 'Management fees and taxes'. Treat as unverified.",
+   "min_payout": "unknown",
+   "methods": "Paxum, Yoursafe, Cosmo Payment, SEPA Transfer, International Transfer, Cryptocurrencies (models page list); 'Daily payouts'",
+   "quote": "Over 90% of the revenue is yours.",
+   "url": "https://models.amateur.tv/"
+  },
+  "broadcast": {
+   "method": "unknown",
+   "detail": "deep-2 quoted 'Stream using your browser, OBS or mobile' from models.amateur.tv. In this run the page text had no 'OBS' and no 'browser' word (checked twice), so that line could not be reproduced; treat as unverified. No OBS/RTMP server or stream-key details found.",
+   "quote": "",
+   "url": "https://models.amateur.tv/"
+  },
+  "multistream": {
+   "answer": "limits",
+   "quote": "Community Members are also free to use other broadcasting platforms, both at the same time or when they are not using ours, provided that they do not, through our platform, promote and publicise any other entity, product, service or website offering live-streaming services.",
+   "url": "https://amateur.tv/web/conditions"
+  },
+  "funnel": {
+   "onlyfans": {
+    "answer": "no",
+    "quote": "Involve any commercial activities not specifically authorized by the Platform, such as promoting or advertising third-party products, sites or services similar or entirely different to ours",
+    "url": "https://amateur.tv/web/conditions",
+    "judged": "Opus judgement 30 Nov: the conditions ban 'promoting or advertising third-party products, sites or services' unless the platform authorises it, and the only authorisation named is wishlist links, so OnlyFans is out."
+   },
+   "social": {
+    "answer": "no",
+    "quote": "Only the Company has the right, from time to time and at its sole discretion, to allow Independent Creators to post links to authorized wishlists.",
+    "url": "https://amateur.tv/web/conditions",
+    "judged": "Opus judgement 30 Nov: links are limited to Company-authorised wishlists, so social links are not allowed on the site; her socials can still point to Amateur.tv."
+   },
+   "linkPage": {
+    "answer": "no",
+    "quote": "Only the Company has the right, from time to time and at its sole discretion, to allow Independent Creators to post links to authorized wishlists.",
+    "url": "https://amateur.tv/web/conditions",
+    "judged": "Opus judgement 30 Nov: only the Company may allow links, and only to authorised wishlists; a link page is neither."
+   },
+   "ownSite": {
+    "answer": "no",
+    "quote": "Involve any commercial activities not specifically authorized by the Platform, such as promoting or advertising third-party products, sites or services similar or entirely different to ours",
+    "url": "https://amateur.tv/web/conditions",
+    "judged": "Opus judgement 30 Nov: same ban on advertising third-party sites; her own site is not an authorised wishlist."
+   },
+   "elsewhere": {
+    "answer": "limits",
+    "quote": "provided that they do not, through our platform, promote and publicise any other entity, product, service or website offering live-streaming services.",
+    "url": "https://amateur.tv/web/conditions"
+   }
+  },
+  "practice": [
+   {
+    "point": "Daily payouts (models page claim)",
+    "quote": "Daily payouts",
+    "url": "https://models.amateur.tv/",
+    "date": "undated",
+    "kind": "staff"
+   },
+   {
+    "point": "Age-of-majority verification before any payment (2257 page)",
+    "quote": "In all cases where payment must be made, we require verification of the age of majority of the models",
+    "url": "https://www.amateur.tv/web/2257",
+    "date": "undated",
+    "kind": "staff"
+   }
+  ],
+  "pages_read": [
+   "https://models.amateur.tv/ (camofox, deep-2 and deep-3; keyword pass; no model FAQ link on the page)",
+   "https://www.amateur.tv/web/2257 (camofox, deep-3; amateur.tv/web/2257 redirects here, WebFetch 403)",
+   "https://amateur.tv/web/conditions (camofox, read by deep-2; funnel and multistream quotes are from deep-2's read, not re-read in this run)",
+   "https://www.amateur.tv/ (camofox, links only, deep-2)"
+  ],
+  "note": "Amateur.tv's model FAQ was not found: models.amateur.tv links point only to the terms, Log in and Sign up. The 2257 page is the only model-side compliance page reached. 'Stream using your browser, OBS or mobile' (deep-2) did not reproduce in this run, so broadcast is unknown. The payout graphic is ambiguous (over 90% headline versus 81% 'Your share'); min payout unknown. 2257 age quote used for age_min: 'All individuals were over 18 years of age at the time the audiovisual content is generated in amateur.tv'. Nothing was typed or submitted.",
+  "verified": null,
+  "rank": 13,
+  "traffic": {
+   "monthly_visits": 11000000,
+   "metric_month": "Oct 2026",
+   "source_url": "https://www.similarweb.com/website/amateur.tv/",
+   "source_kind": "page"
+  },
+  "on_page_already": false
+ },
+ {
+  "site": "Flingster",
+  "domain": "flingster.com",
+  "network": "unknown",
+  "model_signup_url": "unknown",
+  "signup": {
+   "id_required": "unknown",
+   "id_detail": "unknown",
+   "age_min": "unknown",
+   "uk_accepted": "unknown",
+   "uk_quote": "",
+   "uk_url": "",
+   "co_performer": "unknown",
+   "steps": [],
+   "quote": "",
+   "url": ""
+  },
+  "payout": {
+   "share": "unknown",
+   "min_payout": "unknown",
+   "methods": "unknown",
+   "quote": "",
+   "url": ""
+  },
+  "broadcast": {
+   "method": "unknown",
+   "detail": "unknown",
+   "quote": "",
+   "url": ""
+  },
+  "multistream": {
+   "answer": "unknown",
+   "quote": "",
+   "url": ""
+  },
+  "funnel": {
+   "onlyfans": {
+    "answer": "unknown",
+    "quote": "",
+    "url": ""
+   },
+   "social": {
+    "answer": "unknown",
+    "quote": "",
+    "url": ""
+   },
+   "linkPage": {
+    "answer": "unknown",
+    "quote": "",
+    "url": ""
+   },
+   "ownSite": {
+    "answer": "unknown",
+    "quote": "",
+    "url": ""
+   },
+   "elsewhere": {
+    "answer": "unknown",
+    "quote": "",
+    "url": ""
+   }
+  },
+  "practice": [],
+  "pages_read": [],
+  "note": "Not answered: homepage blocked, so the paid-model question and the supplying platform are unknown. No model-terms URL known, so camofox was not used. Next: find a model-terms URL, then camofox one tab.",
+  "verified": null,
+  "rank": 14,
+  "traffic": {
+   "monthly_visits": 8200000,
+   "metric_month": "Oct 2026",
+   "source_url": "https://www.similarweb.com/website/flingster.com/",
+   "source_kind": "page"
+  },
+  "on_page_already": false
+ },
+ {
+  "site": "ShowUp.tv",
+  "domain": "showup.tv",
+  "network": "Own platform; operator terms cite Gibraltar law. Models are paid through a payment partner (Lista Partnerów Showup). No feed from another platform seen.",
+  "model_signup_url": "unknown",
+  "signup": {
+   "id_required": "yes",
+   "id_detail": "Models must verify age and identity. Bank account verified by a partner (Partner weryfikujący rachunek bankowy). Withdrawals need identity and tax information. Named age/ID verifier not seen in the text read.",
+   "age_min": "18",
+   "uk_accepted": "unknown",
+   "uk_quote": "",
+   "uk_url": "",
+   "co_performer": "unknown",
+   "steps": [
+    "1. Open a user account, then preliminary verification and switch to a model account (section title only: 'Weryfikacja Wstępna, zmiana Konta na Konto Modela')",
+    "2. Verify age before going live ('zespół czynności dokonywanych w celu weryfikacji pełnoletności Modela przed umożliwieniem mu uruchomienia Transmisji')",
+    "3. Bank account checked by the payment partner"
+   ],
+   "quote": "Model zobowiązany jest do zweryfikowania swojej pełnoletności i tożsamości",
+   "url": "https://showup.tv/regulations"
+  },
+  "payout": {
+   "share": "unknown (fee table not captured); flat fee of 500 tokens on withdrawals under 5,000 tokens, none above 5,000",
+   "min_payout": "unknown",
+   "methods": "Payment to a bank account the model opens with the payment partner",
+   "quote": "Przy Wypłacie Żetonów w liczbie mniejszej niż 5000, Serwis pobiera prowizję w wysokości 500 Żetonów",
+   "url": "https://showup.tv/regulations"
+  },
+  "broadcast": {
+   "method": "both",
+   "detail": "Models buy their own webcam and streaming software. Tech section lists 'Oprogramowanie do streamowania (do wyboru)' (streaming software of your choice) and browser WebRTC. OBS or RTMP not named in text read, so 'both' is provisional.",
+   "quote": "Oprogramowanie do streamowania (do wyboru):",
+   "url": "https://showup.tv/regulations"
+  },
+  "multistream": {
+   "answer": "unknown",
+   "quote": "",
+   "url": "https://showup.tv/regulations"
+  },
+  "funnel": {
+   "onlyfans": {
+    "answer": "unknown",
+    "quote": "",
+    "url": "https://showup.tv/regulations"
+   },
+   "social": {
+    "answer": "unknown",
+    "quote": "",
+    "url": "https://showup.tv/regulations"
+   },
+   "linkPage": {
+    "answer": "unknown",
+    "quote": "",
+    "url": "https://showup.tv/regulations"
+   },
+   "ownSite": {
+    "answer": "unknown",
+    "quote": "",
+    "url": "https://showup.tv/regulations"
+   },
+   "elsewhere": {
+    "answer": "unknown",
+    "quote": "",
+    "url": "https://showup.tv/regulations"
+   }
+  },
+  "practice": [
+   {
+    "point": "Models may run public, private and group shows (section 4)",
+    "quote": "Model może prowadzić Transmisje Publiczne, Prywatne Grupowe i Prywatne.",
+    "url": "https://showup.tv/regulations",
+    "date": "undated",
+    "kind": "staff"
+   }
+  ],
+  "pages_read": [
+   "https://showup.tv/regulations (camofox, accessibility snapshot, keyword-filtered)"
+  ],
+  "note": "Read via camofox, one tab at a time, closed after each. Keyword search (OnlyFans, social, link, exclusive, simultaneous, other platforms) found no hit in the snapshot, but section 4 onward was not read in full, so funnel and multistream stay unknown. Fee table ('tabela prowizji') not in snapshot. Models: 'Dla Modeli korzystanie z Serwisu jest nieodpłatne' (free to use, subject to withdrawal fees). Quotes are Polish from the snapshot; spot-check.",
+  "verified": null,
+  "rank": 15,
+  "traffic": {
+   "monthly_visits": 7100000,
+   "metric_month": "Oct 2026",
+   "source_url": "https://www.similarweb.com/website/showup.tv/",
+   "source_kind": "page"
+  },
+  "on_page_already": false
+ },
+ {
+  "site": "SinParty",
+  "domain": "sinparty.com",
+  "network": "Own platform (SinParty). Legal pages on spmedialegal.com. Creators sign up via sinparty.com/creator-registration ('Become a Creator') or dashboard.sinparty.com/signup. Subscriptions, pay-per-view and live shows on one site; no feed into another platform seen in pages read.",
+  "model_signup_url": "https://sinparty.com/creator-registration",
+  "signup": {
+   "id_required": "yes",
+   "id_detail": "Creator Terms: 'You will need to upload a valid form of ID.' Age check: 'complete age verification using facial recognition, proving you are over the age of 18.' Named verifier not seen (Age Validation and Verification Policy linked, text not read). Creator-registration page text not readable.",
+   "age_min": "18",
+   "uk_accepted": "unknown",
+   "uk_quote": "",
+   "uk_url": "",
+   "co_performer": "Creator Rules: 'Only approved models registered under the same account can be in a broadcast. No unapproved persons can be in a broadcast.' No separate co-performer form found.",
+   "steps": [],
+   "quote": "All models must be at least 18 years of age.",
+   "url": "https://sinparty.com/creator-rules"
+  },
+  "payout": {
+   "share": "5c per token when streaming; 80% of content sales",
+   "min_payout": "unknown",
+   "methods": "Bank account or payment method chosen in account; full list not read",
+   "quote": "You keep 5c per token when streaming and keep 80% of all content sales.",
+   "url": "https://sinparty.com/faqs",
+   "judged": "Checker A 30 Nov: the quote says 80% of all content sales, not of subscription fees."
+  },
+  "broadcast": {
+   "method": "unknown",
+   "detail": "Creator rules: 'All broadcasts must be live.' OBS, RTMP and encoder rules not mentioned in pages read; browser vs own app not stated.",
+   "quote": "All broadcasts must be live.",
+   "url": "https://sinparty.com/creator-rules"
+  },
+  "multistream": {
+   "answer": "silent",
+   "quote": "Models can only broadcast from one account at a time.",
+   "url": "https://sinparty.com/creator-rules"
+  },
+  "funnel": {
+   "onlyfans": {
+    "answer": "limits",
+    "quote": "Websites that offer alternative means of payment—personal bank or any payment links/apps.",
+    "url": "https://sinparty.com/creator-rules"
+   },
+   "social": {
+    "answer": "silent",
+    "quote": "",
+    "url": "https://sinparty.com/creator-rules"
+   },
+   "linkPage": {
+    "answer": "silent",
+    "quote": "",
+    "url": "https://sinparty.com/creator-rules"
+   },
+   "ownSite": {
+    "answer": "limits",
+    "quote": "Websites that offer alternative means of payment—personal bank or any payment links/apps.",
+    "url": "https://sinparty.com/creator-rules"
+   },
+   "elsewhere": {
+    "answer": "limits",
+    "quote": "Other streaming platforms (adult webcam sites, streaming sites with a donation system).",
+    "url": "https://sinparty.com/creator-rules"
+   }
+  },
+  "practice": [
+   {
+    "point": "Streaming in public places only if nobody who is not a registered model can appear on camera",
+    "quote": "Streaming in public places is allowed only if there is no risk of anyone who is not a model appearing on camera.",
+    "url": "https://sinparty.com/creator-rules",
+    "date": "undated",
+    "kind": "staff"
+   }
+  ],
+  "pages_read": [
+   "https://sinparty.com/",
+   "https://sinparty.com/creator-terms",
+   "https://sinparty.com/creator-rules",
+   "https://sinparty.com/faqs"
+  ],
+  "note": "Funnel 'limits' rows come from the list that opens 'Advertising the following:' in creator-rules (a restriction list, with a fundraising exception). The payment-links line is ambiguous: it may or may not cover an OnlyFans link; OnlyFans is not named. Creator Fee 20%: 'The Company charges a Creator Fee, being 20% (twenty percent) deducted from the Subscription Fees.' (creator-terms). Minimum payout not stated in creator-terms or faqs. Quotes came via WebFetch extraction and should be spot-checked. Creator Sign Up at dashboard.sinparty.com/signup not opened.",
+  "verified": null,
+  "rank": 16,
+  "traffic": {
+   "monthly_visits": 6200000,
+   "metric_month": "Oct 2026",
+   "source_url": "https://www.similarweb.com/website/sinparty.com/",
+   "source_kind": "page"
+  },
+  "on_page_already": false
+ },
+ {
+  "site": "FC2 Live",
+  "domain": "live.fc2.com",
+  "network": "FC2, Inc. (Japan); own platform. FC2's manual documents multi-site relay via Restream/XSplit (see multistream).",
+  "model_signup_url": "unknown",
+  "signup": {
+   "id_required": "unknown",
+   "id_detail": "unknown: registration and ID steps not read (manual group43/1294 not fetched). FC2 Live Cast desktop app needs a camera; microphone alone is not enough.",
+   "age_min": "unknown",
+   "uk_accepted": "unknown",
+   "uk_quote": "",
+   "uk_url": "",
+   "co_performer": "unknown",
+   "steps": [],
+   "quote": "登録、ならびに配信はいっさい無料です。",
+   "url": "https://help.fc2.com/livechat/qa/group252/968",
+   "note": "Registration and broadcasting are free (FC2 Q&A); ID steps not read.",
+   "judged": "Checker B 30 Nov."
+  },
+  "payout": {
+   "share": "unknown",
+   "min_payout": "100.00 USD equivalent of live-chat reward points (cash-out threshold, per FC2 manual)",
+   "methods": "International transfer (国際送金) or wallet service (ウォレットサービス), from the FC2 ID page",
+   "quote": "ライブチャット報酬ポイントが100USD相当のポイントが貯まると、換金できます。",
+   "url": "https://help.fc2.com/livechat/manual/group159/906"
+  },
+  "broadcast": {
+   "method": "both",
+   "detail": "FC2 Live Cast desktop app ('配信ソフトから配信') or browser stream; FC2 also has an OBS Studio manual (https://help.fc2.com/livechat/manual/group158/3969?nc=1)",
+   "quote": "FC2ライブキャスト上から映像配信し、 配信開始などの操作もFC2ライブキャスト上で行う方式です。",
+   "url": "https://help.fc2.com/livechat/manual/group158/1518"
+  },
+  "multistream": {
+   "answer": "yes",
+   "quote": "Restream と Xsplit を利用して、 マルチキャスト放送（他サイトとの複数同時配信 ）を行う事が出来ます。",
+   "url": "https://help.fc2.com/livechat/manual/group158/3545?nc=1"
+  },
+  "funnel": {
+   "onlyfans": {
+    "answer": "unknown",
+    "quote": "",
+    "url": ""
+   },
+   "social": {
+    "answer": "unknown",
+    "quote": "",
+    "url": ""
+   },
+   "linkPage": {
+    "answer": "unknown",
+    "quote": "",
+    "url": ""
+   },
+   "ownSite": {
+    "answer": "unknown",
+    "quote": "",
+    "url": ""
+   },
+   "elsewhere": {
+    "answer": "unknown",
+    "quote": "",
+    "url": ""
+   }
+  },
+  "practice": [],
+  "pages_read": [
+   "https://help.fc2.com/livechat/ (help index)",
+   "https://help.fc2.com/livechat/qa/group252/968 (Q&A: free to register and broadcast; what is needed to broadcast)",
+   "https://help.fc2.com/livechat/manual/group159/906 (cash-out)",
+   "https://help.fc2.com/livechat/manual/group158/1518 (Live Cast broadcast)",
+   "https://help.fc2.com/livechat/manual/group158/3545?nc=1 (multicast via Restream/XSplit)",
+   "https://help.fc2.com/livechat/manual/group158/3969?nc=1 (OBS Studio)"
+  ],
+  "note": "Help is Japanese only; English not checked. Shares not found in pages read. FC2 Q&A says the Live Cast app does not support 2-shot ('FC2ライブキャストは2ショットには対応しておりません'). Terms (https://help.fc2.com/livechat/tos/ja#service_livechat) linked but not read, so funnel and exclusivity rules are unknown. Whether non-Japanese or UK models can register is not stated in pages read.",
+  "verified": null,
+  "rank": 17,
+  "traffic": {
+   "monthly_visits": 6100000,
+   "metric_month": "Oct 2026",
+   "source_url": "https://www.similarweb.com/website/live.fc2.com/",
+   "source_kind": "page"
+  },
+  "on_page_already": false
+ },
+ {
+  "site": "MyDirtyHobby",
+  "domain": "mydirtyhobby.com",
+  "network": "Standalone German adult platform (MDH). User payments run through Centrobill (Cyprus) Ltd per the ToU. Performer onboarding is not in the pages read. No feed from another platform seen.",
+  "model_signup_url": "unknown",
+  "signup": {
+   "id_required": "unknown",
+   "id_detail": "ToU §4: 'We reserve the right to request proper and satisfactory documents to verify your age and/or identity.' Performer-specific ID steps not found. No named verifier in the ToU.",
+   "age_min": "unknown",
+   "uk_accepted": "unknown",
+   "uk_quote": "",
+   "uk_url": "",
+   "co_performer": "unknown",
+   "steps": [],
+   "quote": "We reserve the right to request proper and satisfactory documents to verify your age and/or identity.",
+   "url": "https://www.mydirtyhobby.com/terms/tou"
+  },
+  "payout": {
+   "share": "unknown",
+   "min_payout": "unknown",
+   "methods": "unknown (the ToU lists payment methods for users buying DirtyCents only)",
+   "quote": "Restricting, suspending, or withholding earnings and payouts.",
+   "url": "https://www.mydirtyhobby.com/terms/tou"
+  },
+  "broadcast": {
+   "method": "unknown",
+   "detail": "ToU describes live interaction as 'private chats via webcam between Users and Performers via our Site.' No OBS, RTMP or encoder rule in the ToU. The performer live-cam help page was not found.",
+   "quote": "private chats via webcam between Users and Performers via our Site.",
+   "url": "https://www.mydirtyhobby.com/terms/tou"
+  },
+  "multistream": {
+   "answer": "silent",
+   "quote": "",
+   "url": "https://www.mydirtyhobby.com/terms/tou"
+  },
+  "funnel": {
+   "onlyfans": {
+    "answer": "silent",
+    "quote": "",
+    "url": "https://www.mydirtyhobby.com/terms/tou"
+   },
+   "social": {
+    "answer": "silent",
+    "quote": "",
+    "url": "https://www.mydirtyhobby.com/terms/tou"
+   },
+   "linkPage": {
+    "answer": "silent",
+    "quote": "",
+    "url": "https://www.mydirtyhobby.com/terms/tou"
+   },
+   "ownSite": {
+    "answer": "silent",
+    "quote": "",
+    "url": "https://www.mydirtyhobby.com/terms/tou"
+   },
+   "elsewhere": {
+    "answer": "silent",
+    "quote": "",
+    "url": "https://www.mydirtyhobby.com/terms/tou"
+   }
+  },
+  "practice": [
+   {
+    "point": "Live interaction can be run by the performer or a human representative acting for the performer",
+    "quote": "may be done so, on the Performer’s end, by the Performer or a human representative",
+    "url": "https://www.mydirtyhobby.com/terms/tou",
+    "date": "undated",
+    "kind": "staff"
+   }
+  ],
+  "pages_read": [
+   "https://www.mydirtyhobby.com/",
+   "https://www.mydirtyhobby.com/terms/tou"
+  ],
+  "note": "Homepage returned only relative links (/terms/tou, /terms/csam, /terms/ncc-policy); base domain assumed to be mydirtyhobby.com. The ToU is written for users and performers in general. The 'unauthorized advertising' clause (§8.2/8.3) is general and names no cam sites, so elsewhere is 'silent'. Performer agreement and model FAQ not located. Quotes came via WebFetch extraction and should be spot-checked.",
+  "verified": null,
+  "rank": 18,
+  "traffic": {
+   "monthly_visits": 5100000,
+   "metric_month": "Oct 2026",
+   "source_url": "https://www.similarweb.com/website/mydirtyhobby.com/",
+   "source_kind": "page"
+  },
+  "on_page_already": false
+ },
+ {
+  "site": "DirtyRoulette",
+  "domain": "dirtyroulette.com",
+  "network": "Random video-chat site. Terms say activity may be 'visible across' sites 'operated by us or our partners that use the same proprietary chat platform'. Model sign-up not seen; the product is random users, not booked models.",
+  "model_signup_url": "unknown",
+  "signup": {
+   "id_required": "unknown",
+   "id_detail": "No performer onboarding in the terms read. Terms: 'We may use age verification tools or request proof of age where required by law or where necessary to protect users.'",
+   "age_min": "18",
+   "uk_accepted": "unknown",
+   "uk_quote": "",
+   "uk_url": "",
+   "co_performer": "unknown",
+   "steps": [],
+   "quote": "You must be at least 18 years old (or the age of majority in your jurisdiction) to use the Services.",
+   "url": "https://dirtyroulette.com/terms/"
+  },
+  "payout": {
+   "share": "unknown (terms say tokens have no monetary value outside the Services)",
+   "min_payout": "unknown",
+   "methods": "unknown",
+   "quote": "Tokens and Gifts are digital items with no monetary value outside the Services",
+   "url": "https://dirtyroulette.com/terms/"
+  },
+  "broadcast": {
+   "method": "unknown",
+   "detail": "Terms describe real-time video and text chat with other users; no OBS, RTMP or encoder rule found in the keyword pass. FAQ not read (WebFetch refused; camofox not tried).",
+   "quote": "",
+   "url": "https://dirtyroulette.com/terms/"
+  },
+  "multistream": {
+   "answer": "unknown",
+   "quote": "",
+   "url": "https://dirtyroulette.com/terms/"
+  },
+  "funnel": {
+   "onlyfans": {
+    "answer": "unknown",
+    "quote": "",
+    "url": "https://dirtyroulette.com/terms/"
+   },
+   "social": {
+    "answer": "unknown",
+    "quote": "",
+    "url": "https://dirtyroulette.com/terms/"
+   },
+   "linkPage": {
+    "answer": "unknown",
+    "quote": "",
+    "url": "https://dirtyroulette.com/terms/"
+   },
+   "ownSite": {
+    "answer": "unknown",
+    "quote": "",
+    "url": "https://dirtyroulette.com/terms/"
+   },
+   "elsewhere": {
+    "answer": "unknown",
+    "quote": "",
+    "url": "https://dirtyroulette.com/terms/"
+   }
+  },
+  "practice": [],
+  "pages_read": [
+   "https://dirtyroulette.com/terms/ (camofox, accessibility snapshot, keyword-filtered)"
+  ],
+  "note": "Consumer terms only; no performer rules. The funnel cells stay unknown because the performer rules (if any) are on pages not read. Quotes via camofox snapshot; spot-check.",
+  "verified": null,
+  "rank": 19,
+  "traffic": {
+   "monthly_visits": 4500000,
+   "metric_month": "Oct 2026",
+   "source_url": "https://www.similarweb.com/website/dirtyroulette.com/",
+   "source_kind": "page"
+  },
+  "on_page_already": false
+ },
+ {
+  "site": "Flirt4Free",
+  "domain": "flirt4free.com",
+  "network": "Flirt4Free (flirt4free.com). Model and studio signup runs on studios.flirt4free.com; operator not named in the pages read.",
+  "model_signup_url": "https://studios.flirt4free.com/modelsignup/",
+  "signup": {
+   "id_required": "yes",
+   "id_detail": "Signup form asks for a photo of the front of your ID, a photo of the back, and a photo of you holding your ID. Accepted ID types: State ID, Driver's License, Passport. Terms: the individual(s) on stream must match government-issued identification on the creator account. Verifier not named.",
+   "age_min": "unknown",
+   "uk_accepted": "unknown",
+   "uk_quote": "",
+   "uk_url": "",
+   "co_performer": "unknown (Terms require any person on stream to match ID on the account; no second-person filing rule read)",
+   "steps": [
+    "1. Open the model signup form at studios.flirt4free.com/modelsignup/ (read only; not submitted).",
+    "2. Upload a photo of the front of your ID; the form says 'All info must be visible.'",
+    "3. Upload a photo of the back of your ID, then a photo of you holding your ID."
+   ],
+   "quote": "photo of you holding your ID. All info must be visible.",
+   "url": "https://studios.flirt4free.com/modelsignup/"
+  },
+  "payout": {
+   "share": "unknown",
+   "min_payout": "unknown",
+   "methods": "unknown",
+   "quote": "",
+   "url": "https://www.flirt4free.com/terms.php"
+  },
+  "broadcast": {
+   "method": "unknown",
+   "detail": "No OBS, RTMP or encoder named in the pages read.",
+   "quote": "",
+   "url": "https://www.flirt4free.com/terms.php"
+  },
+  "multistream": {
+   "answer": "yes",
+   "quote": "Technically, yes. We do not stop cam guys and girls from broadcasting with other sites, and don't believe in inhibiting a models' career by binding them to an exclusivity contract.",
+   "url": "https://webcam4money.com/faq.php",
+   "label": "yes, no exclusivity contract"
+  },
+  "funnel": {
+   "onlyfans": {
+    "answer": "no",
+    "quote": "Promoting any non-VS Media related website by Broadcaster or any Broadcaster-designated studios or streamers is prohibited. This includes, but is not limited to, by chat, by text, or by any other means.",
+    "url": "https://studios.flirt4free.com/modelsignup/",
+    "label": "no, no outside site at all"
+   },
+   "social": {
+    "answer": "no",
+    "quote": "This includes using the Website or the Services to: (1) exchange any personal contact information with any Website user or have any type of face-to-face meeting involving one or more Website users;",
+    "url": "https://studios.flirt4free.com/modelsignup/",
+    "label": "no, not even a handle"
+   },
+   "linkPage": {
+    "answer": "no",
+    "quote": "Promoting any non-VS Media related website by Broadcaster or any Broadcaster-designated studios or streamers is prohibited. This includes, but is not limited to, by chat, by text, or by any other means.",
+    "url": "https://studios.flirt4free.com/modelsignup/",
+    "label": "no, it's another website"
+   },
+   "ownSite": {
+    "answer": "no",
+    "quote": "Promoting any non-VS Media related website by Broadcaster or any Broadcaster-designated studios or streamers is prohibited. This includes, but is not limited to, by chat, by text, or by any other means.",
+    "url": "https://studios.flirt4free.com/modelsignup/",
+    "label": "no, unless it feeds VS Media"
+   }
+  },
+  "practice": [],
+  "pages_read": [
+   "https://studios.flirt4free.com/modelsignup/ (curl; form labels and upload rules; not submitted)",
+   "https://www.flirt4free.com/terms.php (curl; Terms, 635KB raw)",
+   "https://www.flirt4free.com/support.php (curl; support and member pages, no model payout terms)"
+  ],
+  "note": "Terms quote used in id_detail: 'The individual(s) appearing on stream match government-issued identification associated with the creator account;' (Terms, Moderators section). The model signup page lists the United Kingdom only as a country dropdown option, not as an acceptance rule, so uk_accepted is unknown. Payout share, min payout and methods are not in any page read. Multistream and funnel cells skipped per brief.",
+  "verified": null,
+  "on_page_already": true,
+  "anchor": "flirt4free",
+  "verdict": "No: Flirt4Free bans promoting any website VS Media doesn't run, so nothing on it may point to OnlyFans, socials or a link page; the only flow is the reverse, from her socials and OnlyFans into her Flirt4Free room, which earns her a referral bonus.",
+  "rank": 20,
+  "traffic": {
+   "monthly_visits": 4400000,
+   "metric_month": "Oct 2026",
+   "source_url": "https://www.similarweb.com/website/flirt4free.com/",
+   "source_kind": "page"
+  }
+ },
+ {
+  "site": "Streamate",
+  "domain": "streamate.com",
+  "network": "Operated by ICF Technology, Inc. dba Streamate (per Streamate privacy policy at icflegal.com). Models sign up at streamatemodels.com. The brief says Streamate feeds Jerkmate, Pornhub Live, Camster, Naked.com, Sexier: that is the brief's claim and I did not verify it on a page.",
+  "model_signup_url": "https://www.streamatemodels.com/signup",
+  "signup": {
+   "id_required": "yes",
+   "id_detail": "Government-issued photo ID (front and back) plus a photo of her holding it next to her face, a live facial capture at onboarding, and a live face check at the start of and periodically during each broadcast. Verifier vendor not named: the policy says 'identity and age verification vendors'.",
+   "age_min": "18",
+   "uk_accepted": "unknown",
+   "uk_quote": "",
+   "uk_url": "https://icflegal.com/streamate-models",
+   "co_performer": "Only performers approved by Streamate may appear: 'Other than Performers approved by us to be on your account, you shall not have any other person appear in any of your performances.' The form for a second person was not read.",
+   "steps": [
+    "1. Go to streamatemodels.com/signup and enter an email address.",
+    "2. Tick 'I am at least 18 years of age'.",
+    "3. Tick 'I agree to the Code of Conduct'.",
+    "4. Click 'Create Account'.",
+    "5. Later onboarding (from the privacy policy; post-login, not read step by step): ID front and back, photo holding ID, live face capture."
+   ],
+   "quote": "Create your Streamate account and start making money today!",
+   "url": "https://www.streamatemodels.com/signup"
+  },
+  "payout": {
+   "share": "unknown",
+   "min_payout": "unknown",
+   "methods": "unknown",
+   "quote": "",
+   "url": ""
+  },
+  "broadcast": {
+   "method": "unknown",
+   "detail": "Not stated on any page I could read. The privacy policy describes live face checks 'when you start to stream' and 'during streaming', but not the encoder. Performer help pages are behind a login.",
+   "quote": "",
+   "url": ""
+  },
+  "multistream": {
+   "answer": "unknown",
+   "quote": "",
+   "url": "https://icflegal.com/streamate-models"
+  },
+  "funnel": {
+   "onlyfans": {
+    "answer": "no",
+    "quote": "Promotion by you of any websites not related to our websites to any member is strictly prohibited. This includes but is not limited to by chat, by text, or by any other means.",
+    "url": "https://icflegal.com/streamate-models"
+   },
+   "social": {
+    "answer": "no",
+    "quote": "Promotion by you of any websites not related to our websites to any member is strictly prohibited. This includes but is not limited to by chat, by text, or by any other means.",
+    "url": "https://icflegal.com/streamate-models"
+   },
+   "linkPage": {
+    "answer": "no",
+    "quote": "Promotion by you of any websites not related to our websites to any member is strictly prohibited. This includes but is not limited to by chat, by text, or by any other means.",
+    "url": "https://icflegal.com/streamate-models"
+   },
+   "ownSite": {
+    "answer": "limits",
+    "quote": "Streamate agrees that Performer will be allowed to own and operate a personal website. Provided, that Performer agrees not to solicit customers and/or other Performers through his/her personal website that is or may be in direct or indirect competition with Streamate.",
+    "url": "https://icflegal.com/streamate-models"
+   },
+   "elsewhere": {
+    "answer": "no",
+    "quote": "Promotion by you of any websites not related to our websites to any member is strictly prohibited. This includes but is not limited to by chat, by text, or by any other means.",
+    "url": "https://icflegal.com/streamate-models"
+   }
+  },
+  "practice": [
+   {
+    "point": "Code of Conduct is marked 'Last Updated on April 2024'",
+    "quote": "[Last Updated on April 2024]",
+    "url": "https://icflegal.com/streamate-models",
+    "date": "undated",
+    "kind": "staff"
+   },
+   {
+    "point": "Rule 5 covers chat and text, so promotion of unrelated sites to members is barred. The page does not name OnlyFans or social sites; that reading comes from the general clause.",
+    "quote": "Promotion by you of any websites not related to our websites to any member is strictly prohibited.",
+    "url": "https://icflegal.com/streamate-models",
+    "date": "undated",
+    "kind": "staff"
+   }
+  ],
+  "pages_read": [
+   "https://www.streamatemodels.com/ (curl: Next.js shell, no links in static HTML)",
+   "https://www.streamatemodels.com/signup (curl and camofox: form fields and checkboxes)",
+   "https://icflegal.com/streamate-models (camofox: Performer Code of Conduct, Privacy Policy, Biometric Data policy)"
+  ],
+  "note": "Core rules are public on icflegal.com (Performer Code of Conduct). Payout, min payout, broadcast method, and the Performer/Studio Agreement (exclusivity, co-performer forms) sit behind the help-centre login; not read, no login attempted. Multistream is unknown, not silent: the public Code of Conduct never mentions simultaneous streaming elsewhere, but Section 11 (Non-Competition) only restricts soliciting through a personal website, and the exclusivity terms sit in the unread Performer/Studio Agreement. The biometric policy lists 'United Kingdom' as a consent jurisdiction ('select each jurisdiction box that applies to you (United States; European Union/EEA; United Kingdom; or all other jurisdictions)'). That is a UK consent path, not a statement that UK models are accepted, so uk_accepted stays unknown. SNIPPET (search, third-party, not Streamate's page, not verified): adultcamreview.herokuapp.com puts Streamate's model share at roughly 30 to 55 percent and payouts twice weekly with $20 to $50 minimums; a second snippet suggests Streamate is a per-minute premium platform. Neither is in the payout field because neither is from Streamate's own pages.",
+  "verified": null,
+  "rank": 21,
+  "traffic": {
+   "monthly_visits": 4000000,
+   "metric_month": "Oct 2026",
+   "source_url": "https://www.similarweb.com/website/streamate.com/",
+   "source_kind": "page"
+  },
+  "on_page_already": false
+ },
+ {
+  "site": "Camster",
+  "domain": "camster.com",
+  "network": "Naked-cluster lead, unconfirmed: naked.com homepage JS lists 'naked.com / bangbroschat / camster' as one key set",
+  "rank": 22,
+  "traffic": {
+   "monthly_visits": 3800000,
+   "metric_month": "Oct 2026",
+   "source_url": "https://www.similarweb.com/website/camster.com/",
+   "source_kind": "page"
+  },
+  "researched": false,
+  "note": "ranked only; Title 'Camster - Free Live Cam Girls & Live Sex Chats'. SW says visits fell from the prior month; US 62.15% of traffic. Sign-up not checked.",
+  "on_page_already": false
+ },
+ {
+  "site": "DXLive",
+  "domain": "dxlive.com",
+  "network": "Japan (per brief). Operator and sign-up route not confirmed; no page read.",
+  "model_signup_url": "unknown",
+  "signup": {
+   "id_required": "unknown",
+   "id_detail": "dxlive.com returned HTTP 403 to WebFetch and to camofox.",
+   "age_min": "unknown",
+   "uk_accepted": "unknown",
+   "uk_quote": "",
+   "uk_url": "",
+   "co_performer": "unknown",
+   "steps": [],
+   "quote": "",
+   "url": ""
+  },
+  "payout": {
+   "share": "unknown",
+   "min_payout": "unknown",
+   "methods": "unknown",
+   "quote": "",
+   "url": ""
+  },
+  "broadcast": {
+   "method": "unknown",
+   "detail": "No page read.",
+   "quote": "",
+   "url": ""
+  },
+  "multistream": {
+   "answer": "unknown",
+   "quote": "",
+   "url": ""
+  },
+  "funnel": {
+   "onlyfans": {
+    "answer": "unknown",
+    "quote": "",
+    "url": ""
+   },
+   "social": {
+    "answer": "unknown",
+    "quote": "",
+    "url": ""
+   },
+   "linkPage": {
+    "answer": "unknown",
+    "quote": "",
+    "url": ""
+   },
+   "ownSite": {
+    "answer": "unknown",
+    "quote": "",
+    "url": ""
+   },
+   "elsewhere": {
+    "answer": "unknown",
+    "quote": "",
+    "url": ""
+   }
+  },
+  "practice": [],
+  "pages_read": [],
+  "note": "Nothing readable. The WebSearch for DXLive payout and OBS returned only trading-firm help centres (noise). Needs a route that can load dxlive.com (a seat with a normal browser, or a Japanese-language help page found by search) before any answer is given.",
+  "verified": null,
+  "rank": 23,
+  "traffic": {
+   "monthly_visits": 3500000,
+   "metric_month": "Oct 2026",
+   "source_url": "https://www.similarweb.com/website/dxlive.com/",
+   "source_kind": "page"
+  },
+  "on_page_already": false
+ },
+ {
+  "site": "XLoveCam",
+  "domain": "xlovecam.com",
+  "network": "XLoveCam (own platform). Performer sign-up is on performer.xlovecam.com; studio sign-up is on model.xlovecam.com ('Cam-girl & Model Studios').",
+  "model_signup_url": "https://performer.xlovecam.com/?p=ins_anim",
+  "signup": {
+   "id_required": "unknown",
+   "id_detail": "The form says the name must match the identity document. No upload, selfie or verifier is shown. Age dropdown offers 18 to 69.",
+   "age_min": "unknown",
+   "uk_accepted": "unknown",
+   "uk_quote": "",
+   "uk_url": "",
+   "co_performer": "unknown",
+   "steps": [
+    "1. 'Create your model account': nickname, category, email, spoken languages, accept the terms",
+    "2. 'Fill in your personal information': name as on ID, birth details, age, sex, home address, phone",
+    "3. 'Means of payment': bank transfer, WebMoney or DebitCard, or 'I will choose one later'",
+    "4. After submitting, an email gives next steps and a model account manager"
+   ],
+   "quote": "The last and first name must be filled in as they appear on your identity document.",
+   "url": "https://performer.xlovecam.com/?p=ins_anim"
+  },
+  "payout": {
+   "share": "95% Payout (page title as read; the basis is not explained)",
+   "min_payout": "unknown",
+   "methods": "bank transfer, WebMoney, DebitCard, or 'I will choose one later' (form options)",
+   "quote": "95% Payout",
+   "url": "https://performer.xlovecam.com/?p=ins_anim"
+  },
+  "broadcast": {
+   "method": "unknown",
+   "detail": "Not on the sign-up or terms pages read. The viewer page has a 'Share your webcam' button with no detail.",
+   "quote": "",
+   "url": ""
+  },
+  "multistream": {
+   "answer": "unknown",
+   "quote": "",
+   "url": ""
+  },
+  "funnel": {
+   "onlyfans": {
+    "answer": "unknown",
+    "quote": "",
+    "url": ""
+   },
+   "social": {
+    "answer": "unknown",
+    "quote": "",
+    "url": ""
+   },
+   "linkPage": {
+    "answer": "unknown",
+    "quote": "",
+    "url": ""
+   },
+   "ownSite": {
+    "answer": "unknown",
+    "quote": "",
+    "url": ""
+   },
+   "elsewhere": {
+    "answer": "unknown",
+    "quote": "",
+    "url": ""
+   }
+  },
+  "practice": [
+   {
+    "point": "The Just Chatting category bars nude or erotic content",
+    "quote": "If you select \"Just Chatting\", you agree not to offer nude or erotic content.",
+    "url": "https://performer.xlovecam.com/terms",
+    "date": "undated",
+    "kind": "staff"
+   }
+  ],
+  "pages_read": [
+   "https://www.xlovecam.com/",
+   "https://performer.xlovecam.com/?p=ins_anim",
+   "https://performer.xlovecam.com/terms (served the sign-up form, not the terms text)"
+  ],
+  "note": "Performer terms not reached. 'Great Britain' appears in the birth-country and residence-country dropdowns on the sign-up form, but UK acceptance is not stated, so uk_accepted stays unknown. Viewer terms at https://www.xlovecam.com/en/support/terms/ (curl 200) not read. Viewer age check runs through go.cam.",
+  "verified": null,
+  "rank": 24,
+  "traffic": {
+   "monthly_visits": 2700000,
+   "metric_month": "Oct 2026",
+   "source_url": "https://www.similarweb.com/website/xlovecam.com/",
+   "source_kind": "page"
+  },
+  "on_page_already": false
+ },
+ {
+  "site": "LuckyCrush",
+  "domain": "luckycrush.com",
+  "network": "Unknown operator. Homepage links are 'alternative' comparison pages (camzey-alternative, instacams-alternative), so it may sit in a listing network; not confirmed.",
+  "model_signup_url": "unknown",
+  "signup": {
+   "id_required": "unknown",
+   "id_detail": "No model page found on the homepage.",
+   "age_min": "unknown",
+   "uk_accepted": "unknown",
+   "uk_quote": "",
+   "uk_url": "",
+   "co_performer": "unknown",
+   "steps": [],
+   "quote": "",
+   "url": ""
+  },
+  "payout": {
+   "share": "unknown",
+   "min_payout": "unknown",
+   "methods": "unknown",
+   "quote": "",
+   "url": ""
+  },
+  "broadcast": {
+   "method": "unknown",
+   "detail": "No page read.",
+   "quote": "",
+   "url": ""
+  },
+  "multistream": {
+   "answer": "unknown",
+   "quote": "",
+   "url": ""
+  },
+  "funnel": {
+   "onlyfans": {
+    "answer": "unknown",
+    "quote": "",
+    "url": ""
+   },
+   "social": {
+    "answer": "unknown",
+    "quote": "",
+    "url": ""
+   },
+   "linkPage": {
+    "answer": "unknown",
+    "quote": "",
+    "url": ""
+   },
+   "ownSite": {
+    "answer": "unknown",
+    "quote": "",
+    "url": ""
+   },
+   "elsewhere": {
+    "answer": "unknown",
+    "quote": "",
+    "url": ""
+   }
+  },
+  "practice": [],
+  "pages_read": [
+   "https://www.luckycrush.com/ (camofox, links only)"
+  ],
+  "note": "Only the homepage link list was read. No terms, FAQ or model page found; the next step is a model or terms link from the site's own footer. WebSearch returned nothing on LuckyCrush.",
+  "verified": null,
+  "rank": 25,
+  "traffic": {
+   "monthly_visits": 1700000,
+   "metric_month": "Oct 2026",
+   "source_url": "https://www.similarweb.com/website/luckycrush.com/",
+   "source_kind": "page"
+  },
+  "on_page_already": false
+ },
+ {
+  "site": "Big7",
+  "domain": "big7.com",
+  "network": "German adult video and livecam portal (Big7). Terms say the contract is with the provider, not the amateur: 'Vertragspartner des Nutzers ist nicht der Amateur, sondern der Anbieter.' Amateur role chosen on the contact form ('Ich nutze Big7 als: Benutzer / Amateur'). No white-label feed seen.",
+  "model_signup_url": "unknown",
+  "signup": {
+   "id_required": "unknown",
+   "id_detail": "AGB: age verification is run by the provider and is free for the user. Listed methods (AGB §4.3) include SOFORT Ident, Selfie-Ident (Nect and Yoti), giropay ID, POSTIDENT, SCHUFA; written for users, not confirmed for amateurs. Amateur registration page not found.",
+   "age_min": "18",
+   "uk_accepted": "unknown",
+   "uk_quote": "",
+   "uk_url": "",
+   "co_performer": "unknown",
+   "steps": [],
+   "quote": "Die Registrierung ist natürlichen Personen vorbehalten, die das 18. Lebensjahr vollendet haben.",
+   "url": "https://www.big7.com/agb.html"
+  },
+  "payout": {
+   "share": "unknown",
+   "min_payout": "unknown",
+   "methods": "unknown",
+   "quote": "",
+   "url": "https://www.big7.com/agb.html"
+  },
+  "broadcast": {
+   "method": "unknown",
+   "detail": "No OBS, RTMP or encoder rule for amateurs in AGB or FAQ. Only the user-facing line that videos are delivered 'ausschließlich im Streaming-Verfahren'.",
+   "quote": "",
+   "url": "https://www.big7.com/agb.html"
+  },
+  "multistream": {
+   "answer": "silent",
+   "quote": "",
+   "url": "https://www.big7.com/agb.html"
+  },
+  "funnel": {
+   "onlyfans": {
+    "answer": "silent",
+    "quote": "",
+    "url": "https://www.big7.com/agb.html"
+   },
+   "social": {
+    "answer": "silent",
+    "quote": "",
+    "url": "https://www.big7.com/kontakt-faq.html"
+   },
+   "linkPage": {
+    "answer": "silent",
+    "quote": "",
+    "url": "https://www.big7.com/agb.html"
+   },
+   "ownSite": {
+    "answer": "silent",
+    "quote": "",
+    "url": "https://www.big7.com/agb.html"
+   },
+   "elsewhere": {
+    "answer": "limits",
+    "quote": "sonstige Internetseiten mit erotischen/pornografischen Inhalten zu verweisen",
+    "url": "https://www.big7.com/agb.html"
+   }
+  },
+  "practice": [
+   {
+    "point": "Amateurs are not the contract partner; the provider is (so the platform, not the performer, is the seller)",
+    "quote": "Vertragspartner des Nutzers ist nicht der Amateur, sondern der Anbieter.",
+    "url": "https://www.big7.com/agb.html",
+    "date": "undated",
+    "kind": "staff"
+   }
+  ],
+  "pages_read": [
+   "https://www.big7.com/",
+   "https://www.big7.com/kontakt-faq.html",
+   "https://www.big7.com/agb.html"
+  ],
+  "note": "Translation of quotes: 'Vertragspartner des Nutzers ist nicht der Amateur, sondern der Anbieter' = the user's contract partner is the provider, not the amateur. 'Die Registrierung ist natürlichen Personen vorbehalten, die das 18. Lebensjahr vollendet haben' = registration is limited to natural persons aged 18+. 'sonstige Internetseiten mit erotischen/pornografischen Inhalten zu verweisen' = referring to other websites with erotic or pornographic content (AGB §8.2, written for users; unclear whether it binds amateurs). Terms use 'Amateure', not 'Darsteller'. Payout ('Vergütung', 'Auszahlung') not mentioned. Not read: top_amateure.html (linked from homepage, a performer showcase). Quotes came via WebFetch extraction and should be spot-checked.",
+  "verified": null,
+  "rank": 26,
+  "traffic": {
+   "monthly_visits": 1500000,
+   "metric_month": "Oct 2026",
+   "source_url": "https://www.similarweb.com/website/big7.com/",
+   "source_kind": "page"
+  },
+  "on_page_already": false
+ },
+ {
+  "site": "VISIT-X",
+  "domain": "visit-x.net",
+  "network": "German adult video and live-sex portal; operator not identified in the pages read. Not confirmed as the same operator as Big7.",
+  "model_signup_url": "unknown",
+  "signup": {
+   "id_required": "unknown",
+   "id_detail": "Homepage gave a banner only; no performer sign-up page or verifier found.",
+   "age_min": "unknown",
+   "uk_accepted": "unknown",
+   "uk_quote": "",
+   "uk_url": "",
+   "co_performer": "unknown",
+   "steps": [],
+   "quote": "",
+   "url": ""
+  },
+  "payout": {
+   "share": "unknown",
+   "min_payout": "unknown",
+   "methods": "unknown",
+   "quote": "",
+   "url": ""
+  },
+  "broadcast": {
+   "method": "unknown",
+   "detail": "No broadcast rules read.",
+   "quote": "",
+   "url": ""
+  },
+  "multistream": {
+   "answer": "unknown",
+   "quote": "",
+   "url": ""
+  },
+  "funnel": {
+   "onlyfans": {
+    "answer": "unknown",
+    "quote": "",
+    "url": ""
+   },
+   "social": {
+    "answer": "unknown",
+    "quote": "",
+    "url": ""
+   },
+   "linkPage": {
+    "answer": "unknown",
+    "quote": "",
+    "url": ""
+   },
+   "ownSite": {
+    "answer": "unknown",
+    "quote": "",
+    "url": ""
+   },
+   "elsewhere": {
+    "answer": "unknown",
+    "quote": "",
+    "url": ""
+   }
+  },
+  "practice": [],
+  "pages_read": [
+   "https://visit-x.net/ (banner and no links)"
+  ],
+  "note": "Homepage had no model link. WebSearch returned only review sites (Trustpilot, erfahrungenscout) and payout-dispute comments; these are snippets only and not used as facts. Next: find the performer page (for example /agb, /faq) from a page that loads.",
+  "verified": null,
+  "rank": 27,
+  "traffic": {
+   "monthly_visits": 1400000,
+   "metric_month": "Oct 2026",
+   "source_url": "https://www.similarweb.com/website/visit-x.net/",
+   "source_kind": "page"
+  },
+  "on_page_already": false
+ },
+ {
+  "site": "Cams.com",
+  "domain": "cams.com",
+  "network": "Streamray Inc. runs Cams.com and the model side at models.streamray.com. Footer on models.streamray.com: '© 1999-2026 Streamray Inc. All Rights Reserved.' Model page: 'It’s Streamray.com.' Deep-1's FriendFinder Networks claim is not supported by any page read in this run.",
+  "model_signup_url": "https://models.streamray.com/p/cams/model_register.cgi?signup=1&geonames_reg=1",
+  "signup": {
+   "id_required": "yes",
+   "id_detail": "Models page 'Send us' list: 'a form of identification' and 'a signed contract'. ID type not named; no selfie, liveness check or named verifier found. Terms of Use: KYC/AML checks may require 'providing government-issued identification, proof of address, tax identification numbers, banking information'. Broadcast rule: 'The broadcast must show the performer’s face for a minimum of two minutes so that the person’s identity can be established.'",
+   "age_min": "18",
+   "uk_accepted": "yes",
+   "uk_quote": "United Kingdom",
+   "uk_url": "https://models.streamray.com/p/cams/model_register.cgi?signup=1&geonames_reg=1",
+   "co_performer": "No co-performer form on pages read. Terms of Use: 'All participants in live or recorded content are at least 18 years old and the legal age in the applicable country or jurisdiction and have provided verifiable consent to participate'.",
+   "steps": [
+    "1. Read the public rules first: Terms of Use (https://models.streamray.com/p/page.cgi?p=terms_of_use&stream=1), Consent & Content Policy, and Broadcasting Rules (https://help.streamray.com/models/knowledgebase/broadcasting-rules-and-penalties/).",
+    "2. Open https://models.streamray.com/ and click 'Become a model now!' or 'Get Started' to reach the registration form (model_register.cgi).",
+    "3. the model fills the form (NOT submitted in this run): Model Username (availability check), Gender, Date of Birth, Country (dropdown; 'United Kingdom' is listed), Email, Model Phone Number, Password (5 or more characters), Retype Password, optional Referral Code.",
+    "4. the model submits. The form says 'Your login information will be sent to your email.' What follows (verification, approval wait) is not on the pages read: unknown.",
+    "5. the model logs into the Model Center (help article 'Log into your Model Center', not read).",
+    "6. Send ID and signed contract: the models page asks for 'a form of identification' and 'a signed contract'. Upload route and ID type are inside the Model Center (not read): unknown.",
+    "7. Payout: choose a method under 'My Payment Options' (help article; the excerpt lists Direct Deposit, full article not opened): unknown detail.",
+    "8. Install OBS from the OBS Support page (https://models.streamray.com/p/page.cgi?p=obs_support&stream=1) and help articles 'Installing OBS (step by step instructions)' and 'Configuring OBS for Broadcasting in HD'. First broadcast: face visible for at least two minutes."
+   ],
+   "quote": "a form of identification / a signed contract",
+   "url": "https://models.streamray.com/"
+  },
+  "payout": {
+   "share": "Tiered by member spend per 2-week pay period: 32% (0 - $5,000), 50% ($5,001 - $6,000), 60% ($6,001 - $10,000), 70% ($10,001 and up). 80% on members the model refers.",
+   "min_payout": "unknown (not on pages read)",
+   "methods": "'Streamray Inc offers a diverse range of payment methods'; Direct Deposit is named in the help excerpt; full list not opened",
+   "quote": "Just sign up and start broadcasting -- you'll get up to 70% of what members give you for your performances.",
+   "url": "https://models.streamray.com/p/page.cgi?p=models_referral_lander&stream=1"
+  },
+  "broadcast": {
+   "method": "obs-rtmp",
+   "detail": "OBS supported through Streamray's own broadcaster ('Once you are finished setting up OBS, follow these instructions on how to use the Streamray broadcaster with OBS'). RTMP server and stream key not read. A browser broadcaster is implied by the help menu but not confirmed.",
+   "quote": "OBS Broadcaster allows you to broadcast HD quality video with high frame rate.",
+   "url": "https://models.streamray.com/p/page.cgi?p=obs_support&stream=1"
+  },
+  "multistream": {
+   "answer": "silent",
+   "quote": "The Services are made available for your personal, noncommercial use (except to the extent a model broadcasts in a manner consistent with these terms and the Model/Studio Agreement and any other applicable Website code of conduct).",
+   "url": "https://models.streamray.com/p/page.cgi?p=terms_of_use&stream=1"
+  },
+  "funnel": {
+   "onlyfans": {
+    "answer": "no",
+    "quote": "For your safety and the safety of other members, you should not share personal information or advertise other websites on the site.",
+    "url": "https://help.streamray.com/models/knowledgebase/broadcasting-rules-and-penalties/",
+    "judged": "Opus judgement 30 Nov: 'you should not ... advertise other websites on the site' bars an OnlyFans plug on Cams.com, the same reading the page gives MyFreeCams' commercial-site ban."
+   },
+   "social": {
+    "answer": "limits",
+    "quote": "On screen or scrolling text is allowed as long as it does not contain any of the following: off-site offers, personal contact info, social media info, website links.",
+    "url": "https://help.streamray.com/models/knowledgebase/broadcasting-rules-and-penalties/"
+   },
+   "linkPage": {
+    "answer": "no",
+    "quote": "On screen or scrolling text is allowed as long as it does not contain any of the following: off-site offers, personal contact info, social media info, website links.",
+    "url": "https://help.streamray.com/models/knowledgebase/broadcasting-rules-and-penalties/",
+    "judged": "Opus judgement 30 Nov: the same broadcasting rules ban website links in on-screen text and advertising other websites on the site; a link page is a website link."
+   },
+   "ownSite": {
+    "answer": "no",
+    "quote": "On screen or scrolling text is allowed as long as it does not contain any of the following: off-site offers, personal contact info, social media info, website links.",
+    "url": "https://help.streamray.com/models/knowledgebase/broadcasting-rules-and-penalties/",
+    "judged": "Opus judgement 30 Nov: 'advertise other websites on the site' covers her own website too."
+   },
+   "elsewhere": {
+    "answer": "limits",
+    "quote": "Also, on-screen displays including watermarks that advertise other websites or software programs such as webcam splitting software are not permitted.",
+    "url": "https://help.streamray.com/models/knowledgebase/broadcasting-rules-and-penalties/"
+   }
+  },
+  "practice": [
+   {
+    "point": "Referral link can be posted on Twitter, Instagram (referral program, not a funnel rule)",
+    "quote": "You get 80% of what is spent on you by new members who join through a referral link you can post on Twitter, Instagram, etc.",
+    "url": "https://models.streamray.com/p/page.cgi?p=models_referral_lander&stream=1",
+    "date": "undated",
+    "kind": "staff"
+   },
+   {
+    "point": "Face must be on camera for two minutes (identity check)",
+    "quote": "The broadcast must show the performer’s face for a minimum of two minutes so that the person’s identity can be established.",
+    "url": "https://help.streamray.com/models/knowledgebase/broadcasting-rules-and-penalties/",
+    "date": "undated",
+    "kind": "staff"
+   },
+   {
+    "point": "Payment methods article (listing date shown; body not opened)",
+    "quote": "Streamray Inc offers a diverse range of payment methods to cater to your preferences.",
+    "url": "https://help.streamray.com/models/kb/earnings-payouts/",
+    "date": "2023-12-07",
+    "kind": "staff"
+   }
+  ],
+  "pages_read": [
+   "https://www.cams.com/ (camofox; cookie banner set to Necessary Only, nothing else touched)",
+   "https://models.streamray.com/ (camofox)",
+   "https://models.streamray.com/p/cams/model_register.cgi?signup=1&geonames_reg=1 (camofox; form read only, nothing typed or submitted; the who= session token was dropped from the URL)",
+   "https://models.streamray.com/p/page.cgi?p=terms_of_use&stream=1 (camofox, 60k chars, keyword pass)",
+   "https://models.streamray.com/p/page.cgi?p=consent_policy&stream=1 (camofox)",
+   "https://models.streamray.com/p/page.cgi?p=obs_support&stream=1 (camofox)",
+   "https://models.streamray.com/p/page.cgi?p=models_referral_lander&stream=1 (camofox)",
+   "https://help.streamray.com/models/ (camofox)",
+   "https://help.streamray.com/models/kb/registration/ (camofox, excerpt only)",
+   "https://help.streamray.com/models/kb/guide/ (camofox, excerpt only)",
+   "https://help.streamray.com/models/knowledgebase/broadcasting-rules-and-penalties/ (camofox)",
+   "https://help.streamray.com/models/kb/earnings-payouts/ (camofox)"
+  ],
+  "note": "Age: Terms of Use say 'YOU MUST BE AT LEAST 18 YEARS OLD AND THE AGE OF MAJORITY AND LEGAL CONSENT IN THE JURISDICTION IN WHICH YOU LIVE OR RESIDE TO AGREE TO THESE TERMS.' UK: 'United Kingdom' is a selectable Country on the model form, and no page read excludes it. uk_accepted is 'yes' at form level only; no written UK rule was found, so confirm with Streamray model support before relying on it. Multistream: no exclusivity clause in the public Terms or help pages; the Model/Studio Agreement, which may hold one, is not public (so 'silent' on what was readable). Funnel: the Terms also bar 'unsolicited or unauthorized advertising, promotional materials, affiliate marketing codes, link referral code' (Terms, user conduct list). Help article 'How to Share Your Live Broadcast Link on X (Twitter)' exists (title only, not opened). The who= tokens were dropped from the URLs in this row; the p= pages loaded without them in camofox, the register page was read with its token. Cams.com's cams.com/models pages are client-rendered; the redirect to home is the only result.",
+  "verified": null,
+  "rank": 28,
+  "traffic": {
+   "monthly_visits": 1400000,
+   "metric_month": "Oct 2026",
+   "source_url": "https://www.similarweb.com/website/cams.com/",
+   "source_kind": "page"
+  },
+  "on_page_already": false
+ },
+ {
+  "site": "XCams",
+  "domain": "xcams.com",
+  "network": "Unknown; the homepage is a live-cam directory (girls, couples, trans, teen filters) and a 'Sign up FREE' link to /payment2018/. Operator not confirmed.",
+  "model_signup_url": "unknown",
+  "signup": {
+   "id_required": "unknown",
+   "id_detail": "Model sign-up page not located from the homepage; /payment2018/ not opened.",
+   "age_min": "unknown",
+   "uk_accepted": "unknown",
+   "uk_quote": "",
+   "uk_url": "",
+   "co_performer": "unknown",
+   "steps": [],
+   "quote": "",
+   "url": ""
+  },
+  "payout": {
+   "share": "unknown",
+   "min_payout": "unknown",
+   "methods": "unknown",
+   "quote": "",
+   "url": ""
+  },
+  "broadcast": {
+   "method": "unknown",
+   "detail": "No page read.",
+   "quote": "",
+   "url": ""
+  },
+  "multistream": {
+   "answer": "unknown",
+   "quote": "",
+   "url": ""
+  },
+  "funnel": {
+   "onlyfans": {
+    "answer": "unknown",
+    "quote": "",
+    "url": ""
+   },
+   "social": {
+    "answer": "unknown",
+    "quote": "",
+    "url": ""
+   },
+   "linkPage": {
+    "answer": "unknown",
+    "quote": "",
+    "url": ""
+   },
+   "ownSite": {
+    "answer": "unknown",
+    "quote": "",
+    "url": ""
+   },
+   "elsewhere": {
+    "answer": "unknown",
+    "quote": "",
+    "url": ""
+   }
+  },
+  "practice": [],
+  "pages_read": [
+   "https://www.xcams.com/ (camofox, links only)"
+  ],
+  "note": "Homepage links only. WebSearch found no XCams payout or OBS rules; one reseller guide (not official) calls it revenue share; not used. Next: the model page from the site footer, then its terms, via camofox.",
+  "verified": null,
+  "rank": 29,
+  "traffic": {
+   "monthly_visits": 986100,
+   "metric_month": "Oct 2026",
+   "source_url": "https://www.similarweb.com/website/xcams.com/",
+   "source_kind": "page"
+  },
+  "on_page_already": false
+ },
+ {
+  "site": "SuperChat.live",
+  "domain": "superchat.live",
+  "network": "Stripchat white-label: nav 'About Stripchat', press@stripchat.com, 'Become a Model' -> go.superchat.live/signup/model?targetDomain=stripchat.com; footer '© 2026 superchat.live'",
+  "rank": 30,
+  "traffic": {
+   "monthly_visits": 941800,
+   "metric_month": "Oct 2026",
+   "source_url": "https://www.similarweb.com/website/superchat.live/",
+   "source_kind": "page"
+  },
+  "researched": true,
+  "note": "Models go live here through a Stripchat account, so Stripchat's rules apply. ranked only; Similarweb est. 941.8K. Global rank 35368; Adult #1430 in India. Separate domain from superchatlive.com; relationship not checked.",
+  "on_page_already": false,
+  "funnel": {
+   "onlyfans": {
+    "answer": "no",
+    "quote": "You cannot advertise other cam platforms, payment services, or subscription sites.",
+    "url": "https://support.stripchat.com/hc/en-us/articles/4410728008977-Stripchat-Community-Guidelines",
+    "label": "no: subscription sites banned, never named"
+   },
+   "social": {
+    "answer": "yes",
+    "quote": "You can share your own social media accounts, messaging platforms, and your link-in-bio page.",
+    "url": "https://support.stripchat.com/hc/en-us/articles/4410728008977-Stripchat-Community-Guidelines",
+    "label": "yes: socials and messengers, not spammed"
+   },
+   "linkPage": {
+    "answer": "yes",
+    "quote": "You can share your own social media accounts, messaging platforms, and your link-in-bio page.",
+    "url": "https://support.stripchat.com/hc/en-us/articles/4410728008977-Stripchat-Community-Guidelines",
+    "label": "yes: link-in-bio page allowed by name"
+   },
+   "ownSite": {
+    "answer": "silent",
+    "quote": "",
+    "url": "",
+    "label": "not on pages; staff say allowed"
+   }
+  },
+  "multistream": {
+   "answer": "limits",
+   "quote": "Private and Exclusive Private shows can run on other platforms only if they are private or behind a paywall there as well.",
+   "url": "https://support.stripchat.com/hc/en-us/articles/4410728008977-Stripchat-Community-Guidelines",
+   "label": "public yes; paid shows never free elsewhere"
+  },
+  "broadcast": {
+   "method": "both",
+   "detail": "OBS Studio is supported, plus browser broadcasting. The Plasma Streaming mobile app is external software similar to OBS. No RTMP server details in the pages read.",
+   "quote": "You can broadcast using OBS Studio.",
+   "url": "https://support.stripchat.com/hc/en-us/articles/15436960188817-Basic-Tour-for-Models"
+  },
+  "payout": {
+   "share": "$0.05 per token to the model (1 tk = $0.05). No percentage split stated in the pages read.",
+   "min_payout": "unknown",
+   "methods": "Paxum, Cryptos, Yoursafe, international wire transfer, ACH, SEPA, Pandablue, card (payout help articles)",
+   "quote": "1 tk = $0.05 It means that 20 tk = $1 and 100 tk = $5",
+   "url": "https://support.stripchat.com/hc/en-us/articles/5790317503889-How-much-do-Stripchat-models-make-earnings-per-hour"
+  },
+  "signup": {
+   "id_required": "yes",
+   "id_detail": "Terms s.4: ID with photo plus a photo of you holding the ID next to your face, mandatory before uploading content. Community Guidelines: everyone on camera must pass KYC on the account they broadcast from. Age check by video selfie or ID document (help article). Verifier not named.",
+   "age_min": "18",
+   "uk_accepted": "unknown",
+   "uk_quote": "",
+   "uk_url": "",
+   "co_performer": "Every person in the broadcast must be registered and verified on that same account: \"only individuals who are registered and verified on the specific account may appear in that account's broadcasts and content.\"",
+   "steps": [
+    "1. Step 1, email verification: \"Start off by creating a new model account.\" Then confirm the email link.",
+    "2. Step 2, profile settings: name, age, country, body type, avatar or photo.",
+    "3. Identification: verify your documents; \"write your full name exactly as it appears on your ID.\"",
+    "4. Sign the model agreement."
+   ],
+   "quote": "All users must have their identity verified if they want to upload any content to our website.",
+   "url": "https://stripchat.com/terms"
+  },
+  "model_signup_url": "https://stripchat.com/become-a-model",
+  "via": "Stripchat",
+  "anchor": "stripchat"
+ },
+ {
+  "site": "SkyPrivate",
+  "domain": "skyprivate.com",
+  "network": "SkyPrivate (own marketplace). Entity-only: 'operate through a legal entity (company)'. Support centre at support.skyprivate.com.",
+  "model_signup_url": "https://accounts.skyprivate.com/register/provider",
+  "signup": {
+   "id_required": "yes",
+   "id_detail": "Homepage banner: models 'have verified their identity'. Terms 3.8 covers onboarding and verification 'including collecting and reviewing KYC/KYB and business information'. Verifier not named.",
+   "age_min": "18",
+   "uk_accepted": "unknown",
+   "uk_quote": "",
+   "uk_url": "",
+   "co_performer": "unknown",
+   "steps": [
+    "1. 'Become a model' button (accounts.skyprivate.com/register/provider); no numbered steps on the page",
+    "2. Complete 'the applicable onboarding and verification requirements' (terms preamble)",
+    "3. Entity rule in the footer: 'can be used only by service providers that operate through a legal entity (company)'"
+   ],
+   "quote": "All models are at least 18 years old and have verified their identity.",
+   "url": "https://www.skyprivate.com/"
+  },
+  "payout": {
+   "share": "90% payout rate (banner); comparison table reads '90- 70%'",
+   "min_payout": "'Low and flexible' (no dollar amount)",
+   "methods": "BTC, ETH, USDC, USDT (banner); 'crypto & traditional options'",
+   "quote": "90% payout rate",
+   "url": "https://www.skyprivate.com/"
+  },
+  "broadcast": {
+   "method": "unknown",
+   "detail": "Not on the pages read.",
+   "quote": "",
+   "url": ""
+  },
+  "multistream": {
+   "answer": "silent",
+   "quote": "",
+   "url": "https://www.skyprivate.com/terms-and-conditions/"
+  },
+  "funnel": {
+   "onlyfans": {
+    "answer": "silent",
+    "quote": "",
+    "url": "https://www.skyprivate.com/terms-and-conditions/"
+   },
+   "social": {
+    "answer": "silent",
+    "quote": "",
+    "url": "https://www.skyprivate.com/terms-and-conditions/"
+   },
+   "linkPage": {
+    "answer": "silent",
+    "quote": "",
+    "url": "https://www.skyprivate.com/terms-and-conditions/"
+   },
+   "ownSite": {
+    "answer": "silent",
+    "quote": "",
+    "url": "https://www.skyprivate.com/terms-and-conditions/"
+   },
+   "elsewhere": {
+    "answer": "silent",
+    "quote": "",
+    "url": "https://www.skyprivate.com/terms-and-conditions/"
+   }
+  },
+  "practice": [
+   {
+    "point": "Entity rule: not available to a freelancer",
+    "quote": "it is not available to a natural person as a freelancer",
+    "url": "https://www.skyprivate.com/terms-and-conditions/",
+    "date": "undated",
+    "kind": "staff"
+   },
+   {
+    "point": "Payments can be held on suspected non-compliance",
+    "quote": "withhold, delay, reverse or adjust payments, payouts, Credits, balances or other payment-related amounts",
+    "url": "https://www.skyprivate.com/terms-and-conditions/",
+    "date": "undated",
+    "kind": "staff"
+   }
+  ],
+  "pages_read": [
+   "https://www.skyprivate.com/",
+   "https://www.skyprivate.com/terms-and-conditions/"
+  ],
+  "note": "Not read: the Code of Conduct (https://www.skyprivate.com/code-of-conduct-and-ethics/) and the support centre (https://support.skyprivate.com/en/, curl 200), which may hold payout and broadcast detail. The footer entity rule matters for a solo model: check it with SkyPrivate before any sign-up. Silent answers carry no quote because no clause exists.",
+  "verified": null,
+  "rank": 31,
+  "traffic": {
+   "monthly_visits": 766500,
+   "metric_month": "Oct 2026",
+   "source_url": "https://www.similarweb.com/website/skyprivate.com/",
+   "source_kind": "page"
+  },
+  "on_page_already": false
+ },
+ {
+  "site": "ImLive",
+  "domain": "imlive.com",
+  "network": "Models sign up on host.imlive.com. The host agreement is with IML S.L.U., Andorra: 'a company organized under the laws of the Principality of Andorra (the 'Company')'.",
+  "model_signup_url": "https://host.imlive.com/signup/signup.aspx",
+  "signup": {
+   "id_required": "yes",
+   "id_detail": "Government photo ID (front and back) plus a live capture of the host's face and of the host holding the ID; verifier not named. Section 14: passport, driver's licence or similar ID plus aliases or stage names. A host verification step also runs at the start of each livestream.",
+   "age_min": "18",
+   "uk_accepted": "unknown",
+   "uk_quote": "unknown (no UK sentence found). General clause in the agreement: 'The Host/Model Services may not be provided in any country or location in which doing so would, or could be deemed a violation of any law, regulation, rule, ordinance, edict or custom.'",
+   "uk_url": "https://host.imlive.com/agreements/imlivehosts.txt",
+   "co_performer": "Host's account must only include approved performers: 'Host’s account with ImLive must only include performers who have properly gone through the application process with ImLive by providing the required age verification information and documentation and whom ImLive has approved to appear on Host’s account.'",
+   "steps": [
+    "1. Open https://host.imlive.com/signup/signup.aspx ('become a webcam host in 3 steps').",
+    "2. Step 1 (the model): Username, Password and Email (NOT submitted in this run). Steps 2 and 3 pages were not viewed in deep-2 or deep-3: unknown.",
+    "3. Accept the 'IMLIVE HOSTS/MODELS - AGENCY AND FACILITATION SERVICES AGREEMENT' (the model clicks 'I Accept').",
+    "4. ID and face check (the model): government photo ID front and back, a live capture of the face, and the host holding the ID. Section 14 also asks for passport or driver's licence, plus aliases or stage names.",
+    "5. Approval: 'Such approval is within the absolute discretion of the Company.' Wait time: unknown.",
+    "6. Payout (the model): 'The Host/Model shall choose a third party payment service to be paid with.' Tax form: unknown ('Host/Models are solely responsible and liable for any taxes chargeable').",
+    "7. Broadcast: web interface; each livestream starts with a host verification step ('including a Host verification step at the beginning of each livestream').",
+    "8. OBS/RTMP: not in the agreement (searched 71k chars); help/FAQ pages not readable (imlive.com/faq_w2.asp returned 404)."
+   ],
+   "quote": "Host holding Host’s government-issued picture identification card.",
+   "url": "https://host.imlive.com/signup/signup.aspx"
+  },
+  "payout": {
+   "share": "27% to the host on standard Live Sex Chat (Company Fee 73%). Hall Of Fame 35%, ImLive Diamond 30%, bonus-credit spend 12%.",
+   "min_payout": "USD $50 per remittance period",
+   "methods": "Host chooses a third-party payment service; remitted twice a month (16th and 1st), 'usually within three to five (3-5) business days'. Method list unknown.",
+   "quote": "The Company Fee is seventy-three percent (73%) of what your Guests/Members pay for every minute in your HGCS and/or MMCS",
+   "url": "https://host.imlive.com/signup/signup.aspx"
+  },
+  "broadcast": {
+   "method": "unknown",
+   "detail": "The host agreement names ImLive's own software and web interface; no page read mentions OBS or RTMP.",
+   "quote": "the related software and proprietary web interface to be used in giving web cam performances on ImLive’s computer systems",
+   "url": "https://host.imlive.com/signup/signup.aspx",
+   "judged": "Checker A 30 Nov: the quote does not establish browser-only."
+  },
+  "multistream": {
+   "answer": "silent",
+   "quote": "",
+   "url": "https://host.imlive.com/agreements/imlivehosts.txt",
+   "judged": "Checker A 30 Nov: the quote is a promotion ban; a grep of the host agreement finds no exclusivity or other-site streaming clause."
+  },
+  "funnel": {
+   "onlyfans": {
+    "answer": "no",
+    "quote": "Host shall not promote any non-ImLive related website, including, but not limited to, by chat, by text, or by any other means.",
+    "url": "https://host.imlive.com/signup/signup.aspx"
+   },
+   "social": {
+    "answer": "no",
+    "quote": "Host shall not promote any non-ImLive related website, including, but not limited to, by chat, by text, or by any other means.",
+    "url": "https://host.imlive.com/signup/signup.aspx"
+   },
+   "linkPage": {
+    "answer": "no",
+    "quote": "Host shall not promote any non-ImLive related website, including, but not limited to, by chat, by text, or by any other means.",
+    "url": "https://host.imlive.com/signup/signup.aspx"
+   },
+   "ownSite": {
+    "answer": "no",
+    "quote": "Host shall not promote any non-ImLive related website, including, but not limited to, by chat, by text, or by any other means.",
+    "url": "https://host.imlive.com/signup/signup.aspx"
+   },
+   "elsewhere": {
+    "answer": "no",
+    "quote": "Host shall not promote any non-ImLive related website, including, but not limited to, by chat, by text, or by any other means.",
+    "url": "https://host.imlive.com/signup/signup.aspx"
+   }
+  },
+  "practice": [
+   {
+    "point": "Age floor in the agreement",
+    "quote": "It is of utmost importance to the Company to ensure that you are (1) at least 18 years of age",
+    "url": "https://host.imlive.com/agreements/imlivehosts.txt",
+    "date": "undated",
+    "kind": "staff"
+   },
+   {
+    "point": "Services may be restricted in any country at the Company's discretion",
+    "quote": "the Company may restrict or deny access to the site to Host/Models in any country or location at any time at its sole discretion",
+    "url": "https://host.imlive.com/agreements/imlivehosts.txt",
+    "date": "undated",
+    "kind": "staff"
+   }
+  ],
+  "pages_read": [
+   "https://host.imlive.com/signup/signup.aspx (camofox, deep-2; step 1 only, nothing submitted)",
+   "https://host.imlive.com/agreements/imlivehosts.txt (camofox, deep-3; full agreement text, keyword passes; AGREEMENT last revised May 2026 per deep-2)",
+   "https://www.imlive.com/ (deep-2, links only)",
+   "https://imlive.com/webcam-girls/ (deep-2, links only)"
+  ],
+  "note": "Steps 2 and 3 of the signup wizard are still unread (the wizard pages were not opened). UK: no sentence names the UK. The general country clause and the Company's discretion to restrict access in any country are quoted in uk_quote and practice; uk_accepted stays unknown. The payout figures for Hall of Fame, Diamond and bonus-credit spend are from deep-2 (Company fee 65%, 70% and 88%; host shares 35%, 30% and 12% are computed from those). ImLive's age floor ('(1) at least 18 years of age') is from the agreement text read this run. Nothing was typed or submitted.",
+  "verified": null,
+  "rank": 32,
+  "traffic": {
+   "monthly_visits": 515100,
+   "metric_month": "Oct 2026",
+   "source_url": "https://www.similarweb.com/website/imlive.com/",
+   "source_kind": "page"
+  },
+  "on_page_already": false
+ },
+ {
+  "site": "SakuraLive",
+  "domain": "sakuralive.com",
+  "network": "Sakuralive, a Japanese-language cam site (homepage: 'Uncensored Japanese Cams'). Operator and any model-network feed not read.",
+  "model_signup_url": "unknown",
+  "signup": {
+   "id_required": "unknown",
+   "id_detail": "unknown: no model signup or verification page was read.",
+   "age_min": "unknown",
+   "uk_accepted": "unknown",
+   "uk_quote": "",
+   "uk_url": "",
+   "co_performer": "unknown",
+   "steps": [],
+   "quote": "",
+   "url": ""
+  },
+  "payout": {
+   "share": "unknown",
+   "min_payout": "unknown",
+   "methods": "unknown",
+   "quote": "",
+   "url": ""
+  },
+  "broadcast": {
+   "method": "own-app",
+   "detail": "Rules grant a licence to use Sakuralive software to transmit a personal video signal. Software may not be modified, reverse-engineered or used outside the Rules. OBS or RTMP not mentioned in the page read.",
+   "quote": "Sakuralive grants to you a non-exclusive, limited license to use Sakuralive software to transmit your personal video signal to Sakuralive from authorized locations in accordance with this agreement.",
+   "url": "https://www.sakuralive.com/conditions/"
+  },
+  "multistream": {
+   "answer": "unknown",
+   "quote": "",
+   "url": "https://www.sakuralive.com/conditions/"
+  },
+  "funnel": {
+   "onlyfans": {
+    "answer": "unknown",
+    "quote": "",
+    "url": ""
+   },
+   "social": {
+    "answer": "unknown",
+    "quote": "",
+    "url": ""
+   },
+   "linkPage": {
+    "answer": "unknown",
+    "quote": "",
+    "url": ""
+   },
+   "ownSite": {
+    "answer": "unknown",
+    "quote": "",
+    "url": ""
+   },
+   "elsewhere": {
+    "answer": "unknown",
+    "quote": "",
+    "url": ""
+   }
+  },
+  "practice": [],
+  "pages_read": [
+   "https://www.sakuralive.com/ (camofox: 18+ gate, 'Terms & Conditions' link to /conditions/)",
+   "https://www.sakuralive.com/conditions/ (camofox snapshot, about 31,860 chars: Terms of Service, licence clause, privacy summary)"
+  ],
+  "note": "The Terms & Conditions page is the member and licence agreement. Its licence clause is the only broadcast detail I found. I did not finish a full read for exclusivity or promotion wording, so multistream and funnel stay unknown. Model signup, payout and the model rules were not located; no model-agreement page was found in the time available.",
+  "verified": null,
+  "rank": 33,
+  "traffic": {
+   "monthly_visits": 310700,
+   "metric_month": "Oct 2026",
+   "source_url": "https://www.similarweb.com/website/sakuralive.com/",
+   "source_kind": "page"
+  },
+  "on_page_already": false
+ },
+ {
+  "site": "Naked.com",
+  "domain": "naked.com",
+  "network": "VS Media, Inc. (Flirt4Free studio platform). The broadcaster agreement on naked.com is VS Media's; naked.com's Terms say naked.com is controlled by HC Media s.r.o. (EU) / HC Multimedia LLC (US).",
+  "model_signup_url": "https://www.naked.com/broadcasters.php",
+  "signup": {
+   "id_required": "yes",
+   "id_detail": "Government photo ID (State ID, Driver's License or Passport) and a live capture of face plus ID; verification is VS Media's own process (no vendor named)",
+   "age_min": "18",
+   "uk_accepted": "unknown",
+   "uk_quote": "",
+   "uk_url": "",
+   "co_performer": "unknown; agreement allows studio/streamer subaccounts on written request, but VS Media may reject any submitted",
+   "steps": [
+    "1. Account details: name, email, and password.",
+    "2. Location & Account Info (country dropdown, phone, email).",
+    "3. Photo upload.",
+    "4. ID details (State ID, Driver's License or Passport).",
+    "5. 2257 form (click to sign PDF).",
+    "6. Broadcaster Agreement."
+   ],
+   "quote": "VS Media has a robust process for verifying the identity and age of every broadcaster.",
+   "url": "https://www.naked.com/broadcasters.php"
+  },
+  "payout": {
+   "share": "unknown",
+   "min_payout": "unknown",
+   "methods": "unknown",
+   "quote": "",
+   "url": ""
+  },
+  "broadcast": {
+   "method": "unknown",
+   "detail": "No OBS/RTMP or encoder wording on broadcasters.php; the agreement grants a licence to livestream and earn revenue",
+   "quote": "upload Broadcaster Content, livestream Broadcaster Content, and generate revenues from the Broadcaster Content",
+   "url": "https://www.naked.com/broadcasters.php"
+  },
+  "multistream": {
+   "answer": "silent",
+   "quote": "VS Media hereby grants Broadcaster a nonexclusive, nontransferable, nonsublicensable",
+   "url": "https://www.naked.com/broadcasters.php"
+  },
+  "funnel": {
+   "onlyfans": {
+    "answer": "no",
+    "quote": "Promoting any non-VS Media related website by Broadcaster or any Broadcaster-designated studios or streamers is prohibited. This includes, but is not limited to, by chat, by text, or by any other means.",
+    "url": "https://www.naked.com/broadcasters.php"
+   },
+   "social": {
+    "answer": "no",
+    "quote": "Promoting any non-VS Media related website by Broadcaster or any Broadcaster-designated studios or streamers is prohibited. This includes, but is not limited to, by chat, by text, or by any other means.",
+    "url": "https://www.naked.com/broadcasters.php"
+   },
+   "linkPage": {
+    "answer": "no",
+    "quote": "Promoting any non-VS Media related website by Broadcaster or any Broadcaster-designated studios or streamers is prohibited. This includes, but is not limited to, by chat, by text, or by any other means.",
+    "url": "https://www.naked.com/broadcasters.php"
+   },
+   "ownSite": {
+    "answer": "no",
+    "quote": "Promoting any non-VS Media related website by Broadcaster or any Broadcaster-designated studios or streamers is prohibited. This includes, but is not limited to, by chat, by text, or by any other means.",
+    "url": "https://www.naked.com/broadcasters.php"
+   },
+   "elsewhere": {
+    "answer": "no",
+    "quote": "(e) No Promotion of Other Sites Promoting any non-VS Media related website by Broadcaster or any Broadcaster-designated studios or streamers is prohibited. This includes, but is not limited to, by chat, by text, or by any other means.",
+    "url": "https://www.naked.com/broadcasters.php"
+   }
+  },
+  "practice": [],
+  "pages_read": [
+   "https://www.naked.com/broadcasters.php (broadcaster agreement and signup steps)",
+   "https://www.naked.com/terms.php (site terms; controlling entities)",
+   "https://www.naked.com/faq.php (no model payout or OBS terms found)",
+   "https://www.naked.com/ (homepage; 'Become a Model' and 'Model Login' links)"
+  ],
+  "note": "Model Login links to https://studios.flirt4free.com/ and the legacy login to https://models.naked.com/login. Payout share, OBS/RTMP and UK acceptance are not on broadcasters.php, faq.php or terms.php. The country dropdown on the signup form lists 'United Kingdom', which is not an acceptance statement, so uk_accepted stays unknown. The funnel 'no' answers are read from the clause, which covers any non-VS Media website; OnlyFans and social sites are not named. studios.flirt4free.com model FAQ not fetched, so its payout and broadcast terms are unread.",
+  "verified": null,
+  "rank": 34,
+  "traffic": {
+   "monthly_visits": 272700,
+   "metric_month": "Oct 2026",
+   "source_url": "https://www.similarweb.com/website/naked.com/",
+   "source_kind": "page"
+  },
+  "on_page_already": false
+ },
+ {
+  "site": "CamContacts",
+  "domain": "camcontacts.com",
+  "network": "CamContacts (own platform, UK-focused).",
+  "model_signup_url": "https://www.camcontacts.com/make-money/become-chathost.html",
+  "signup": {
+   "id_required": "unknown",
+   "id_detail": "The form has account choice, sign-on details, contact details and a terms tick; no ID, selfie or verifier on that page. Terms section 12.1 says the site 'does not screen any Chathosts or any other parties on the Web Site'. Age: 'ONLY ADULTS OVER THE AGE OF EIGHTEEN (OR OLDER IF SO REQUIRED BY YOUR JURISDICTION)' (terms section 1).",
+   "age_min": "18",
+   "uk_accepted": "unknown",
+   "uk_quote": "",
+   "uk_url": "",
+   "co_performer": "Not a separate form: 'A Studio is created by joining two chathost accounts together.' Each person needs a chathost account.",
+   "steps": [
+    "1. Choose 'I would like to create a Chathost account'",
+    "2. Fill in 'Sign-On Details' and 'Your Contact Details'",
+    "3. Tick 'I confirm that I have read and fully accept the Terms and Conditions'",
+    "4. Click 'Create an Account'"
+   ],
+   "quote": "I would like to create a Chathost account",
+   "url": "https://www.camcontacts.com/make-money/become-chathost.html",
+   "note": "A public chathost sign-up form exists; ID steps not read.",
+   "judged": "Checker B 30 Nov."
+  },
+  "payout": {
+   "share": "'Up to 80% commission' (model-facing page; it does not say whose cut)",
+   "min_payout": "unknown",
+   "methods": "unknown",
+   "quote": "Up to 80% commission.",
+   "url": "https://www.camcontacts.com/make-money/become-chathost.html"
+  },
+  "broadcast": {
+   "method": "unknown",
+   "detail": "Not on page. Closest line: 'All you need is a computer, webcam, and internet connection'.",
+   "quote": "",
+   "url": ""
+  },
+  "multistream": {
+   "answer": "silent",
+   "quote": "",
+   "url": "https://www.camcontacts.com/terms.html"
+  },
+  "funnel": {
+   "onlyfans": {
+    "answer": "silent",
+    "quote": "",
+    "url": "https://www.camcontacts.com/terms.html"
+   },
+   "social": {
+    "answer": "silent",
+    "quote": "",
+    "url": "https://www.camcontacts.com/make-money/become-chathost.html"
+   },
+   "linkPage": {
+    "answer": "silent",
+    "quote": "",
+    "url": "https://www.camcontacts.com/terms.html"
+   },
+   "ownSite": {
+    "answer": "silent",
+    "quote": "",
+    "url": "https://www.camcontacts.com/terms.html"
+   },
+   "elsewhere": {
+    "answer": "silent",
+    "quote": "",
+    "url": "https://www.camcontacts.com/terms.html"
+   }
+  },
+  "practice": [],
+  "pages_read": [
+   "https://www.camcontacts.com/",
+   "https://www.camcontacts.com/make-money/become-chathost.html",
+   "https://www.camcontacts.com/terms.html"
+  ],
+  "note": "faq.html not fetched. The terms are general site T&C with a 'Chathosts' definition only; no chathost rulebook found, so the silent answers rest on those terms. Silent answers carry no quote because no clause exists. Payout wording: 'Get paid every two weeks - no delays'. Residence dropdown includes 'United Kingdom', but acceptance is not stated.",
+  "verified": null,
+  "rank": 35,
+  "traffic": {
+   "monthly_visits": 271600,
+   "metric_month": "Oct 2026",
+   "source_url": "https://www.similarweb.com/website/camcontacts.com/",
+   "source_kind": "page"
+  },
+  "on_page_already": false
+ },
+ {
+  "site": "Slutroulette",
+  "domain": "slutroulette.com",
+  "network": "Streamate feed: homepage page data carries performer records with itemId 'streamate_144809536' (Streamate-network IDs)",
+  "rank": 36,
+  "traffic": {
+   "monthly_visits": 143500,
+   "metric_month": "Oct 2026",
+   "source_url": "https://www.similarweb.com/website/slutroulette.com/",
+   "source_kind": "page"
+  },
+  "researched": true,
+  "note": "Models go live here through a Streamate account, so Streamate's rules apply. ranked only; Homepage title 'Slutroulette - Free live sex cam adult chat version of Chatroulette'. Performers appear as Streamate IDs, so models are likely supplied from Streamate rather than signing up here (inferred; sign-up not checked). SW says visits fell (28.84% change); US 37.01%, Norway 20.85%.",
+  "on_page_already": false,
+  "funnel": {
+   "onlyfans": {
+    "answer": "no",
+    "quote": "Promotion by you of any websites not related to our websites to any member is strictly prohibited. This includes but is not limited to by chat, by text, or by any other means.",
+    "url": "https://icflegal.com/streamate-models"
+   },
+   "social": {
+    "answer": "no",
+    "quote": "Promotion by you of any websites not related to our websites to any member is strictly prohibited. This includes but is not limited to by chat, by text, or by any other means.",
+    "url": "https://icflegal.com/streamate-models"
+   },
+   "linkPage": {
+    "answer": "no",
+    "quote": "Promotion by you of any websites not related to our websites to any member is strictly prohibited. This includes but is not limited to by chat, by text, or by any other means.",
+    "url": "https://icflegal.com/streamate-models"
+   },
+   "ownSite": {
+    "answer": "limits",
+    "quote": "Streamate agrees that Performer will be allowed to own and operate a personal website. Provided, that Performer agrees not to solicit customers and/or other Performers through his/her personal website that is or may be in direct or indirect competition with Streamate.",
+    "url": "https://icflegal.com/streamate-models"
+   },
+   "elsewhere": {
+    "answer": "no",
+    "quote": "Promotion by you of any websites not related to our websites to any member is strictly prohibited. This includes but is not limited to by chat, by text, or by any other means.",
+    "url": "https://icflegal.com/streamate-models"
+   }
+  },
+  "multistream": {
+   "answer": "unknown",
+   "quote": "",
+   "url": "https://icflegal.com/streamate-models"
+  },
+  "broadcast": {
+   "method": "unknown",
+   "detail": "Not stated on any page I could read. The privacy policy describes live face checks 'when you start to stream' and 'during streaming', but not the encoder. Performer help pages are behind a login.",
+   "quote": "",
+   "url": ""
+  },
+  "payout": {
+   "share": "unknown",
+   "min_payout": "unknown",
+   "methods": "unknown",
+   "quote": "",
+   "url": ""
+  },
+  "signup": {
+   "id_required": "yes",
+   "id_detail": "Government-issued photo ID (front and back) plus a photo of her holding it next to her face, a live facial capture at onboarding, and a live face check at the start of and periodically during each broadcast. Verifier vendor not named: the policy says 'identity and age verification vendors'.",
+   "age_min": "18",
+   "uk_accepted": "unknown",
+   "uk_quote": "",
+   "uk_url": "https://icflegal.com/streamate-models",
+   "co_performer": "Only performers approved by Streamate may appear: 'Other than Performers approved by us to be on your account, you shall not have any other person appear in any of your performances.' The form for a second person was not read.",
+   "steps": [
+    "1. Go to streamatemodels.com/signup and enter an email address.",
+    "2. Tick 'I am at least 18 years of age'.",
+    "3. Tick 'I agree to the Code of Conduct'.",
+    "4. Click 'Create Account'.",
+    "5. Later onboarding (from the privacy policy; post-login, not read step by step): ID front and back, photo holding ID, live face capture."
+   ],
+   "quote": "Create your Streamate account and start making money today!",
+   "url": "https://www.streamatemodels.com/signup"
+  },
+  "model_signup_url": "https://www.streamatemodels.com/signup",
+  "via": "Streamate"
+ },
+ {
+  "site": "RoyalCams",
+  "domain": "royalcams.com",
+  "network": "unknown",
+  "model_signup_url": "unknown",
+  "signup": {
+   "id_required": "unknown",
+   "id_detail": "unknown",
+   "age_min": "unknown",
+   "uk_accepted": "unknown",
+   "uk_quote": "",
+   "uk_url": "",
+   "co_performer": "unknown",
+   "steps": [],
+   "quote": "",
+   "url": ""
+  },
+  "payout": {
+   "share": "unknown",
+   "min_payout": "unknown",
+   "methods": "unknown",
+   "quote": "",
+   "url": ""
+  },
+  "broadcast": {
+   "method": "unknown",
+   "detail": "unknown",
+   "quote": "",
+   "url": ""
+  },
+  "multistream": {
+   "answer": "unknown",
+   "quote": "",
+   "url": ""
+  },
+  "funnel": {
+   "onlyfans": {
+    "answer": "unknown",
+    "quote": "",
+    "url": ""
+   },
+   "social": {
+    "answer": "unknown",
+    "quote": "",
+    "url": ""
+   },
+   "linkPage": {
+    "answer": "unknown",
+    "quote": "",
+    "url": ""
+   },
+   "ownSite": {
+    "answer": "unknown",
+    "quote": "",
+    "url": ""
+   },
+   "elsewhere": {
+    "answer": "unknown",
+    "quote": "",
+    "url": ""
+   }
+  },
+  "practice": [],
+  "pages_read": [],
+  "note": "Nothing read. Curl was redirected or rate-limited, and the camofox render came back empty. Retry camofox on the model page with a longer wait, or on the sign-up link, in the next pass.",
+  "verified": null,
+  "rank": 37,
+  "traffic": {
+   "monthly_visits": 142400,
+   "metric_month": "Oct 2026",
+   "source_url": "https://www.similarweb.com/website/royalcams.com/",
+   "source_kind": "page"
+  },
+  "on_page_already": false
+ },
+ {
+  "site": "Streamray",
+  "domain": "streamray.com",
+  "network": "Streamray Inc. (page footer). Models page links to classic.cams.com and says 'We're Cams experts'; cams.com network link not confirmed.",
+  "model_signup_url": "https://models.streamray.com/",
+  "signup": {
+   "id_required": "yes",
+   "id_detail": "A form of identification (type not specified), a signed contract, and a unique model name/password; selfie or verifier not seen",
+   "age_min": "unknown",
+   "uk_accepted": "unknown",
+   "uk_quote": "",
+   "uk_url": "",
+   "co_performer": "unknown",
+   "steps": [
+    "1. Send a form of identification.",
+    "2. Send a signed contract.",
+    "3. Choose a unique model name and password."
+   ],
+   "quote": "Send us • a form of identification • a signed contract • a unique model name / password",
+   "url": "https://models.streamray.com/"
+  },
+  "payout": {
+   "share": "unknown",
+   "min_payout": "unknown",
+   "methods": "unknown",
+   "quote": "",
+   "url": ""
+  },
+  "broadcast": {
+   "method": "unknown",
+   "detail": "Models page has an 'OBS Support' link; the support article was not read",
+   "quote": "OBS Support",
+   "url": "https://models.streamray.com/"
+  },
+  "multistream": {
+   "answer": "unknown",
+   "quote": "",
+   "url": ""
+  },
+  "funnel": {
+   "onlyfans": {
+    "answer": "unknown",
+    "quote": "",
+    "url": ""
+   },
+   "social": {
+    "answer": "unknown",
+    "quote": "",
+    "url": ""
+   },
+   "linkPage": {
+    "answer": "unknown",
+    "quote": "",
+    "url": ""
+   },
+   "ownSite": {
+    "answer": "unknown",
+    "quote": "",
+    "url": ""
+   },
+   "elsewhere": {
+    "answer": "unknown",
+    "quote": "",
+    "url": ""
+   }
+  },
+  "practice": [],
+  "pages_read": [
+   "https://models.streamray.com/ (models page: signup steps, OBS Support link, referral offer)",
+   "https://streamray.com/help (help index; viewer-side topics)"
+  ],
+  "note": "'Earn up to 80 %* on your referred fans!' is a referral offer, not the model's payout share. Model terms not read. Footer: '© 1999-2026 Streamray Inc.'",
+  "verified": null,
+  "rank": 38,
+  "traffic": {
+   "monthly_visits": 93700,
+   "metric_month": "Oct 2026",
+   "source_url": "https://www.similarweb.com/website/streamray.com/",
+   "source_kind": "page"
+  },
+  "on_page_already": false
+ },
+ {
+  "site": "EuroLive",
+  "domain": "eurolive.com",
+  "network": "unknown",
+  "rank": 39,
+  "traffic": {
+   "monthly_visits": 92100,
+   "metric_month": "Oct 2026",
+   "source_url": "https://www.similarweb.com/website/eurolive.com/",
+   "source_kind": "page"
+  },
+  "researched": false,
+  "note": "ranked only; UNVERIFIED cam status. Similarweb: 'In October 2026, eurolive.com received an estimated 92.1K visits worldwide' (entered as 92100). Figure from WebFetch read of the Similarweb page; raw HTML shows no figure (JS-rendered), so re-check the page in a browser. WebFetch returned HTTP 403 for both www.eurolive.com and eurolive.com, so no site text was read. Confirm it is a live cam site before use.",
+  "on_page_already": false
+ },
+ {
+  "site": "Babestation Cams",
+  "domain": "babestationcams.com",
+  "network": "Babestation (babestation.tv group). Performers apply through recruitment.babestation.tv.",
+  "model_signup_url": "https://recruitment.babestation.tv/",
+  "signup": {
+   "id_required": "unknown",
+   "id_detail": "Not on the recruitment pages. The site footer links a 'User Age Verification Policy' page, which I did not read.",
+   "age_min": "unknown",
+   "uk_accepted": "unknown",
+   "uk_quote": "",
+   "uk_url": "",
+   "co_performer": "unknown",
+   "steps": [
+    "1. Click the 'Want to be a performer?' banner ('Start Earning') on babestationcams.com/faqs",
+    "2. Click 'APPLY NOW' (links to /apply; babestationcams.com/apply returned 404)"
+   ],
+   "quote": "Want to be a performer?",
+   "url": "https://www.babestationcams.com/faqs"
+  },
+  "payout": {
+   "share": "unknown",
+   "min_payout": "unknown",
+   "methods": "unknown",
+   "quote": "Huge earnings and weekly payouts!",
+   "url": "https://recruitment.babestation.tv/"
+  },
+  "broadcast": {
+   "method": "unknown",
+   "detail": "Not on the pages read. The recruitment page says work is 'from home or in our custom studios', which is about location, not software.",
+   "quote": "",
+   "url": ""
+  },
+  "multistream": {
+   "answer": "unknown",
+   "quote": "",
+   "url": ""
+  },
+  "funnel": {
+   "onlyfans": {
+    "answer": "unknown",
+    "quote": "",
+    "url": ""
+   },
+   "social": {
+    "answer": "unknown",
+    "quote": "",
+    "url": ""
+   },
+   "linkPage": {
+    "answer": "unknown",
+    "quote": "",
+    "url": ""
+   },
+   "ownSite": {
+    "answer": "unknown",
+    "quote": "",
+    "url": ""
+   },
+   "elsewhere": {
+    "answer": "unknown",
+    "quote": "",
+    "url": ""
+   }
+  },
+  "practice": [
+   {
+    "point": "Earnings figures are the company's own marketing, not a contract term",
+    "quote": "Average of £400 per session",
+    "url": "https://recruitment.babestation.tv/",
+    "date": "undated",
+    "kind": "staff"
+   }
+  ],
+  "pages_read": [
+   "https://www.babestationcams.com/",
+   "https://www.babestationcams.com/faqs",
+   "https://recruitment.babestation.tv/",
+   "https://recruitment.babestation.tv/faq",
+   "https://recruitment.babestation.tv/terms (marketing page, no performer terms)"
+  ],
+  "note": "No performer agreement found. The recruitment page calls the brand 'the UK's most established Webcam and Glamour brand' (a description, not an eligibility rule, so uk_accepted stays unknown). Footer social links go to Babestation's own accounts only. Camofox not tried.",
+  "verified": null,
+  "rank": 40,
+  "traffic": {
+   "monthly_visits": 88800,
+   "metric_month": "Oct 2026",
+   "source_url": "https://www.similarweb.com/website/babestationcams.com/",
+   "source_kind": "page"
+  },
+  "on_page_already": false
+ },
+ {
+  "site": "Sexcamly",
+  "domain": "sexcamly.com",
+  "network": "Sexcamly (cams.sexcamly.com). The viewer-page footer says 'Whitelabel powered by Chaturbate.com', so it runs on Chaturbate's platform.",
+  "model_signup_url": "https://cams.sexcamly.com/accounts/model_register/",
+  "signup": {
+   "id_required": "yes",
+   "id_detail": "Terms: she must submit 'a live selfie video' and 'a live video of your unexpired government issued photo identification'. Verifier not named. Homepage says the age check 'is simply to verify that you are over 18' (viewer context).",
+   "age_min": "unknown",
+   "uk_accepted": "unknown",
+   "uk_quote": "",
+   "uk_url": "",
+   "co_performer": "unknown",
+   "steps": [
+    "1. Click '$$ Models Wanted $$' on sexcamly.com",
+    "2. The URL above returned the viewer gate, not the model form, so the form steps are not on page"
+   ],
+   "quote": "you will be required to submit certain personally identifiable information including a live selfie video",
+   "url": "https://cams.sexcamly.com/terms/"
+  },
+  "payout": {
+   "share": "unknown",
+   "min_payout": "unknown",
+   "methods": "unknown",
+   "quote": "on our next payout date",
+   "url": "https://cams.sexcamly.com/terms/"
+  },
+  "broadcast": {
+   "method": "unknown",
+   "detail": "Not on pages read. The viewer site asks visitors to use Chrome, Firefox or Safari, which says nothing about how models broadcast.",
+   "quote": "",
+   "url": ""
+  },
+  "multistream": {
+   "answer": "yes",
+   "quote": "Community Members are also free to use other video streaming platforms either at different times or at the same time",
+   "url": "https://cams.sexcamly.com/terms/"
+  },
+  "funnel": {
+   "onlyfans": {
+    "answer": "limits",
+    "quote": "Community Members may not, through the Platform, promote or advertise any entity, product, service, or website",
+    "url": "https://cams.sexcamly.com/terms/"
+   },
+   "social": {
+    "answer": "limits",
+    "quote": "Community Members may not, through the Platform, promote or advertise any entity, product, service, or website",
+    "url": "https://cams.sexcamly.com/terms/"
+   },
+   "linkPage": {
+    "answer": "no",
+    "quote": "may not post links (or references to links or third party sites generally) in their room subject",
+    "url": "https://cams.sexcamly.com/terms/"
+   },
+   "ownSite": {
+    "answer": "limits",
+    "quote": "Community Members may not, through the Platform, promote or advertise any entity, product, service, or website",
+    "url": "https://cams.sexcamly.com/terms/"
+   },
+   "elsewhere": {
+    "answer": "limits",
+    "quote": "it is prohibited to use the Platform to solicit any Community Member(s) to utilize another product, site, or service",
+    "url": "https://cams.sexcamly.com/terms/"
+   }
+  },
+  "practice": [
+   {
+    "point": "Off-platform payments are banned",
+    "quote": "Independent Broadcasters are prohibited from requesting any type of off-Platform payments",
+    "url": "https://cams.sexcamly.com/terms/",
+    "date": "undated",
+    "kind": "staff"
+   },
+   {
+    "point": "Pay-per-meet solicitation is banned",
+    "quote": "Community Members may not solicit any type of pay-per-meet",
+    "url": "https://cams.sexcamly.com/terms/",
+    "date": "undated",
+    "kind": "staff"
+   },
+   {
+    "point": "Private shows are recorded by default",
+    "quote": "All Independent Broadcasters acknowledge and agree they are aware that all private shows are recorded by default",
+    "url": "https://cams.sexcamly.com/terms/",
+    "date": "undated",
+    "kind": "staff"
+   }
+  ],
+  "pages_read": [
+   "https://cams.sexcamly.com/terms/",
+   "https://www.sexcamly.com/",
+   "https://cams.sexcamly.com/accounts/model_register/ (returned the viewer gate and homepage, not the model form)"
+  ],
+  "note": "Models go live here through a Chaturbate account, so Chaturbate's rules apply. Terms use 'Independent Broadcaster(s)' and 'Community Members'. The linkPage quote is partial: the terms add 'or as their location in their bio pages'. Viewer terms (sexcamly.com/terms/) not read. No payout share found. Because the platform is Chaturbate-powered, Chaturbate's model rules may apply; not checked.",
+  "verified": null,
+  "rank": 41,
+  "traffic": {
+   "monthly_visits": 76700,
+   "metric_month": "Oct 2026",
+   "source_url": "https://www.similarweb.com/website/sexcamly.com/",
+   "source_kind": "page"
+  },
+  "on_page_already": false,
+  "via": "Chaturbate",
+  "anchor": "chaturbate",
+  "researched": true
+ },
+ {
+  "site": "XModels (XCams-Models)",
+  "domain": "xmodels.com",
+  "network": "DNX Network ('Powered by DNX Network' verified on www.xcams-models.com, which xmodels.com 301-redirects to)",
+  "rank": 42,
+  "traffic": {
+   "monthly_visits": 42900,
+   "metric_month": "Oct 2026",
+   "source_url": "https://www.similarweb.com/website/xmodels.com/",
+   "source_kind": "page"
+  },
+  "researched": false,
+  "note": "ranked only; Similarweb: 'In October 2026, xmodels.com received an estimated 42.9K visits worldwide' (entered as 42900). Figure from WebFetch read of the Similarweb page; raw HTML shows no figure (JS-rendered), so re-check the page in a browser. Redirect target is a studio/model recruitment page for a cam network; live rooms not read; 'Register as Model' buttons had no captured target, so signup is unconfirmed. is_cam_site is provisional.",
+  "on_page_already": false
+ },
+ {
+  "site": "DreamCam",
+  "domain": "dreamcam.com",
+  "network": "unknown. Brief says VR; not confirmed on any page read.",
+  "model_signup_url": "unknown",
+  "signup": {
+   "id_required": "unknown",
+   "id_detail": "unknown",
+   "age_min": "unknown",
+   "uk_accepted": "unknown",
+   "uk_quote": "",
+   "uk_url": "",
+   "co_performer": "unknown",
+   "steps": [],
+   "quote": "",
+   "url": ""
+  },
+  "payout": {
+   "share": "unknown",
+   "min_payout": "unknown",
+   "methods": "unknown",
+   "quote": "",
+   "url": ""
+  },
+  "broadcast": {
+   "method": "unknown",
+   "detail": "unknown",
+   "quote": "",
+   "url": ""
+  },
+  "multistream": {
+   "answer": "unknown",
+   "quote": "",
+   "url": ""
+  },
+  "funnel": {
+   "onlyfans": {
+    "answer": "unknown",
+    "quote": "",
+    "url": ""
+   },
+   "social": {
+    "answer": "unknown",
+    "quote": "",
+    "url": ""
+   },
+   "linkPage": {
+    "answer": "unknown",
+    "quote": "",
+    "url": ""
+   },
+   "ownSite": {
+    "answer": "unknown",
+    "quote": "",
+    "url": ""
+   },
+   "elsewhere": {
+    "answer": "unknown",
+    "quote": "",
+    "url": ""
+   }
+  },
+  "practice": [],
+  "pages_read": [
+   "https://www.dreamcam.com/ (curl 200, 142 KB; no model-page links matched my keyword grep)"
+  ],
+  "note": "Homepage read only. The model links did not show up in static HTML, so the page is probably JavaScript-rendered. Model rules not located.",
+  "verified": null,
+  "rank": 43,
+  "traffic": {
+   "monthly_visits": 35800,
+   "metric_month": "Oct 2026",
+   "source_url": "https://www.similarweb.com/website/dreamcam.com/",
+   "source_kind": "page"
+  },
+  "on_page_already": false
+ },
+ {
+  "site": "LivePrivates",
+  "domain": "liveprivates.com",
+  "network": "Operator per the site footer: 'This site is operated by JWS Americas S.à r.l. and JWS International S.à r.l.' Sister site Joyourself has a similar footer.",
+  "model_signup_url": "unknown",
+  "signup": {
+   "id_required": "unknown",
+   "id_detail": "unknown: 'Models Wanted' and 'Model Login' links on the FAQ page were not followed.",
+   "age_min": "18",
+   "uk_accepted": "unknown",
+   "uk_quote": "",
+   "uk_url": "",
+   "co_performer": "unknown",
+   "steps": [],
+   "quote": "All models are at least 18 years old",
+   "url": "https://www.liveprivates.com/faq"
+  },
+  "payout": {
+   "share": "unknown",
+   "min_payout": "unknown",
+   "methods": "unknown",
+   "quote": "",
+   "url": ""
+  },
+  "broadcast": {
+   "method": "unknown",
+   "detail": "Not found on the pages read. The FAQ and homepage are viewer-side listing pages. The footer links 'Chat App' and 'Model Login' were not followed.",
+   "quote": "",
+   "url": ""
+  },
+  "multistream": {
+   "answer": "unknown",
+   "quote": "",
+   "url": ""
+  },
+  "funnel": {
+   "onlyfans": {
+    "answer": "unknown",
+    "quote": "",
+    "url": ""
+   },
+   "social": {
+    "answer": "unknown",
+    "quote": "",
+    "url": ""
+   },
+   "linkPage": {
+    "answer": "unknown",
+    "quote": "",
+    "url": ""
+   },
+   "ownSite": {
+    "answer": "unknown",
+    "quote": "",
+    "url": ""
+   },
+   "elsewhere": {
+    "answer": "unknown",
+    "quote": "",
+    "url": ""
+   }
+  },
+  "practice": [],
+  "pages_read": [
+   "https://www.liveprivates.com/faq (curl: viewer listing template with footer and 'All models are at least 18 years old')",
+   "https://www.liveprivates.com/ (curl: listing template only)",
+   "https://www.liveprivates.com/models (curl: same listing template)",
+   "https://www.liveprivates.com/terms (curl: same listing template, no model clauses)"
+  ],
+  "note": "Every page I read returned the viewer-side listing template, so no model rules were found. The model-side pages ('Models Wanted', 'Model Login', Help, Terms & Conditions) were not followed; I ran out of budget before reaching them. The 18+ quote is a statement about models on the viewer FAQ. It is not a signup rule.",
+  "verified": null,
+  "rank": 44,
+  "traffic": {
+   "monthly_visits": 25300,
+   "metric_month": "Oct 2026",
+   "source_url": "https://www.similarweb.com/website/liveprivates.com/",
+   "source_kind": "page"
+  },
+  "on_page_already": false
+ },
+ {
+  "site": "Cherry.tv",
+  "domain": "cherry.tv",
+  "network": "Cherry.tv (own platform). Affiliate scheme is CherryCash (snippet).",
+  "model_signup_url": "unknown",
+  "signup": {
+   "id_required": "unknown",
+   "id_detail": "Not read.",
+   "age_min": "unknown",
+   "uk_accepted": "unknown",
+   "uk_quote": "",
+   "uk_url": "",
+   "co_performer": "unknown",
+   "steps": [],
+   "quote": "",
+   "url": ""
+  },
+  "payout": {
+   "share": "unknown",
+   "min_payout": "unknown",
+   "methods": "unknown",
+   "quote": "",
+   "url": ""
+  },
+  "broadcast": {
+   "method": "unknown",
+   "detail": "Not read.",
+   "quote": "",
+   "url": ""
+  },
+  "multistream": {
+   "answer": "unknown",
+   "quote": "",
+   "url": ""
+  },
+  "funnel": {
+   "onlyfans": {
+    "answer": "unknown",
+    "quote": "",
+    "url": ""
+   },
+   "social": {
+    "answer": "unknown",
+    "quote": "",
+    "url": ""
+   },
+   "linkPage": {
+    "answer": "unknown",
+    "quote": "",
+    "url": ""
+   },
+   "ownSite": {
+    "answer": "unknown",
+    "quote": "",
+    "url": ""
+   },
+   "elsewhere": {
+    "answer": "unknown",
+    "quote": "",
+    "url": ""
+   }
+  },
+  "practice": [],
+  "pages_read": [],
+  "note": "Every site page is behind a 403 bot wall, so every cell is unknown. Camofox for the model terms is the allowed route (not tried). Snippet only, not verified: a Trustpilot affiliate review (au.trustpilot.com/review/cherry.tv) is summarised as saying the platform appears to be winding down and has not addressed affiliate payments. Treat as a go-live risk to check before any promo.",
+  "verified": null,
+  "rank": 45,
+  "traffic": {
+   "monthly_visits": 20300,
+   "metric_month": "Oct 2026",
+   "source_url": "https://www.similarweb.com/website/cherry.tv/",
+   "source_kind": "page"
+  },
+  "on_page_already": false
+ },
+ {
+  "site": "Joyourself",
+  "domain": "joyourself.com",
+  "network": "Unknown. The FAQ footer reads 'This site is operated by JWS Americas S' (my extract cut at the full stop). The page template matches LivePrivates, which names JWS Americas S.à r.l.",
+  "model_signup_url": "unknown",
+  "signup": {
+   "id_required": "unknown",
+   "id_detail": "unknown: the 'Models Wanted' and 'Model Login' links were not followed.",
+   "age_min": "18",
+   "uk_accepted": "unknown",
+   "uk_quote": "",
+   "uk_url": "",
+   "co_performer": "unknown",
+   "steps": [],
+   "quote": "All models are at least 18 years old",
+   "url": "https://www.joyourself.com/en/faq"
+  },
+  "payout": {
+   "share": "unknown",
+   "min_payout": "unknown",
+   "methods": "unknown",
+   "quote": "",
+   "url": ""
+  },
+  "broadcast": {
+   "method": "unknown",
+   "detail": "Not found on the pages read.",
+   "quote": "",
+   "url": ""
+  },
+  "multistream": {
+   "answer": "unknown",
+   "quote": "",
+   "url": ""
+  },
+  "funnel": {
+   "onlyfans": {
+    "answer": "unknown",
+    "quote": "",
+    "url": ""
+   },
+   "social": {
+    "answer": "unknown",
+    "quote": "",
+    "url": ""
+   },
+   "linkPage": {
+    "answer": "unknown",
+    "quote": "",
+    "url": ""
+   },
+   "ownSite": {
+    "answer": "unknown",
+    "quote": "",
+    "url": ""
+   },
+   "elsewhere": {
+    "answer": "unknown",
+    "quote": "",
+    "url": ""
+   }
+  },
+  "practice": [],
+  "pages_read": [
+   "https://www.joyourself.com/ (curl: homepage links; model-centre redirects listed)",
+   "https://www.joyourself.com/en/faq (curl: viewer listing template with footer)",
+   "https://www.joyourself.com/en/terms-and-conditions (curl: 1,933 chars of extracted text; no model-rule keyword matched, so this may not be the full T&C)"
+  ],
+  "note": "Model centre is linked as /en/redirect/model-center and /en/redirect/model-center-login. I did not follow them. Only the viewer FAQ and a short T&C extract were read. Joyourself's T&C extract matched none of the model-rule keywords, so it is not a reliable silent answer.",
+  "verified": null,
+  "rank": 46,
+  "traffic": {
+   "monthly_visits": 19000,
+   "metric_month": "Oct 2026",
+   "source_url": "https://www.similarweb.com/website/joyourself.com/",
+   "source_kind": "page"
+  },
+  "on_page_already": false
+ },
+ {
+  "site": "LiveSexAsian",
+  "domain": "livesexasian.com",
+  "network": "unknown (not stated on pages read)",
+  "rank": 47,
+  "traffic": {
+   "monthly_visits": 11400,
+   "metric_month": "Oct 2026",
+   "source_url": "https://www.similarweb.com/website/livesexasian.com/",
+   "source_kind": "page"
+  },
+  "researched": false,
+  "note": "ranked only; Similarweb: 'In October 2026, livesexasian.com received an estimated 11.4K visits worldwide' (entered as 11400). Figure from WebFetch read of the Similarweb page; raw HTML shows no figure (JS-rendered), so re-check the page in a browser. Homepage (raw curl verified): 'All models are at least 18 years old'. 'Models Wanted' link goes to /en/redirect/model-center (not followed), so signup is unconfirmed.",
+  "on_page_already": false
+ },
+ {
+  "site": "CAM CRUSH",
+  "domain": "camcrush.com",
+  "network": "unknown",
+  "rank": 48,
+  "traffic": {
+   "monthly_visits": 10100,
+   "metric_month": "Oct 2026",
+   "source_url": "https://www.similarweb.com/website/camcrush.com/",
+   "source_kind": "page"
+  },
+  "researched": false,
+  "note": "ranked only; Similarweb: 'In October 2026, camcrush.com received an estimated 10.1K visits worldwide' (entered as 10100). Figure from WebFetch read of the Similarweb page; raw HTML shows no figure (JS-rendered), so re-check the page in a browser. Homepage title (raw curl verified): 'Live Adult Cams & Private Video Chat'. No model-signup link found.",
+  "on_page_already": false
+ },
+ {
+  "site": "Camversity",
+  "domain": "camversity.com",
+  "network": "Camsoda feed: homepage source carries camsoda.com asset URLs and camsoda.ai references (35+ camsoda.com hits); a 'Powered by' label is present but its target was not captured",
+  "rank": 49,
+  "traffic": {
+   "monthly_visits": 8700,
+   "metric_month": "Oct 2026",
+   "source_url": "https://www.similarweb.com/website/camversity.com/",
+   "source_kind": "page"
+  },
+  "researched": true,
+  "note": "Models go live here through a CamSoda account, so CamSoda's rules apply. ranked only; Live cam site (title 'Free Live Sex Cams, Cam Girls, Adult Chat & Pornstar Cams | Camversity'), not a studio: no studio or agency wording found. WebFetch got HTTP 403, curl got the page. SW: 8.7K, visits fell; France 76.85%. own_model_signup false is inferred from the Camsoda feed.",
+  "on_page_already": false,
+  "funnel": {
+   "onlyfans": {
+    "answer": "limits",
+    "quote": "You will not use the Platform to solicit funds from any other user nor to advertise or solicit for any goods or services, including, by way of example only and not a limitation, in-person meetings.",
+    "url": "https://www.camsoda.com/support/terms",
+    "label": "grey: training yes, terms no"
+   },
+   "social": {
+    "answer": "yes",
+    "quote": "You have the options to add your Amazon Wishlist link, your Instagram, Bluesky, and your Twitter / X account.",
+    "url": "https://www.camsoda.com/support/faq/linking-your-social-media-accounts",
+    "label": "yes: Instagram, X, Bluesky profile fields"
+   },
+   "linkPage": {
+    "answer": "silent",
+    "quote": "",
+    "url": "",
+    "label": "not addressed for her profile"
+   },
+   "ownSite": {
+    "answer": "silent",
+    "quote": "",
+    "url": "",
+    "label": "not addressed"
+   }
+  },
+  "multistream": {
+   "answer": "limits",
+   "quote": "You may broadcast on other platforms when you are not in a private show.",
+   "url": "https://www.camsoda.com/support/faq/general-rules-for-broadcasting",
+   "label": "yes, except during a private show"
+  },
+  "broadcast": {
+   "method": "unknown",
+   "detail": "No OBS, RTMP or encoder named in the pages read.",
+   "quote": "",
+   "url": "https://www.camsoda.com/models"
+  },
+  "payout": {
+   "share": "55% or more revenue share",
+   "min_payout": "unknown",
+   "methods": "unknown",
+   "quote": "Weekly payout + 55% or more revenue share",
+   "url": "https://www.camsoda.com/models"
+  },
+  "signup": {
+   "id_required": "yes",
+   "id_detail": "Terms: an Independent Performer 'must provide certain age verification documentation'. Homepage: 'Verify your age to unlock 18+ content. Required by state law.' Verifier and document type not named.",
+   "age_min": "18",
+   "uk_accepted": "unknown",
+   "uk_quote": "",
+   "uk_url": "",
+   "co_performer": "unknown (Terms and models page silent)",
+   "steps": [
+    "1. Click 'Model Signup' on camsoda.com/models (page read; form not opened).",
+    "2. Provide the age verification documentation an Independent Performer must supply (Terms)."
+   ],
+   "quote": "In order to become a Independent Performer, a user must provide certain age verification documentation.",
+   "url": "https://www.camsoda.com/support/terms"
+  },
+  "model_signup_url": "https://www.camsoda.com/models",
+  "via": "CamSoda",
+  "anchor": "camsoda"
+ },
+ {
+  "site": "CamFuze",
+  "domain": "camfuze.com",
+  "network": "unknown",
+  "model_signup_url": "unknown",
+  "signup": {
+   "id_required": "unknown",
+   "id_detail": "unknown",
+   "age_min": "unknown",
+   "uk_accepted": "unknown",
+   "uk_quote": "",
+   "uk_url": "",
+   "co_performer": "unknown",
+   "steps": [],
+   "quote": "",
+   "url": ""
+  },
+  "payout": {
+   "share": "unknown",
+   "min_payout": "unknown",
+   "methods": "unknown",
+   "quote": "",
+   "url": ""
+  },
+  "broadcast": {
+   "method": "unknown",
+   "detail": "unknown",
+   "quote": "",
+   "url": ""
+  },
+  "multistream": {
+   "answer": "unknown",
+   "quote": "",
+   "url": ""
+  },
+  "funnel": {
+   "onlyfans": {
+    "answer": "unknown",
+    "quote": "",
+    "url": ""
+   },
+   "social": {
+    "answer": "unknown",
+    "quote": "",
+    "url": ""
+   },
+   "linkPage": {
+    "answer": "unknown",
+    "quote": "",
+    "url": ""
+   },
+   "ownSite": {
+    "answer": "unknown",
+    "quote": "",
+    "url": ""
+   },
+   "elsewhere": {
+    "answer": "unknown",
+    "quote": "",
+    "url": ""
+   }
+  },
+  "practice": [],
+  "pages_read": [],
+  "note": "Not answered: homepage blocked and no model-terms URL known, so camofox was not used.",
+  "verified": null,
+  "rank": 50,
+  "traffic": {
+   "monthly_visits": 3800,
+   "metric_month": "Oct 2026",
+   "source_url": "https://www.similarweb.com/website/camfuze.com/",
+   "source_kind": "page"
+  },
+  "on_page_already": false
+ },
+ {
+  "site": "Camplace",
+  "domain": "camplace.com",
+  "network": "Camplace (own platform).",
+  "model_signup_url": "unknown",
+  "signup": {
+   "id_required": "unknown",
+   "id_detail": "Not read: pages returned empty.",
+   "age_min": "unknown",
+   "uk_accepted": "unknown",
+   "uk_quote": "",
+   "uk_url": "",
+   "co_performer": "unknown",
+   "steps": [],
+   "quote": "",
+   "url": ""
+  },
+  "payout": {
+   "share": "unknown",
+   "min_payout": "unknown",
+   "methods": "unknown",
+   "quote": "",
+   "url": ""
+  },
+  "broadcast": {
+   "method": "unknown",
+   "detail": "Not read.",
+   "quote": "",
+   "url": ""
+  },
+  "multistream": {
+   "answer": "unknown",
+   "quote": "",
+   "url": ""
+  },
+  "funnel": {
+   "onlyfans": {
+    "answer": "unknown",
+    "quote": "",
+    "url": ""
+   },
+   "social": {
+    "answer": "unknown",
+    "quote": "",
+    "url": ""
+   },
+   "linkPage": {
+    "answer": "unknown",
+    "quote": "",
+    "url": ""
+   },
+   "ownSite": {
+    "answer": "unknown",
+    "quote": "",
+    "url": ""
+   },
+   "elsewhere": {
+    "answer": "unknown",
+    "quote": "",
+    "url": ""
+   }
+  },
+  "practice": [],
+  "pages_read": [],
+  "note": "Pages return empty to WebFetch and no readable text to curl, so they are probably JavaScript-rendered. Camofox for the model terms page is the allowed route (not tried).",
+  "verified": null,
+  "rank": 51,
+  "traffic": {
+   "monthly_visits": "unknown",
+   "metric_month": "Oct 2026",
+   "source_url": "https://www.similarweb.com/website/camplace.com/",
+   "source_kind": "page"
+  },
+  "on_page_already": false
+ },
+ {
+  "site": "iFriends",
+  "domain": "ifriends.net",
+  "network": "unknown",
+  "model_signup_url": "unknown",
+  "signup": {
+   "id_required": "unknown",
+   "id_detail": "unknown",
+   "age_min": "unknown",
+   "uk_accepted": "unknown",
+   "uk_quote": "",
+   "uk_url": "",
+   "co_performer": "unknown",
+   "steps": [],
+   "quote": "",
+   "url": ""
+  },
+  "payout": {
+   "share": "unknown",
+   "min_payout": "unknown",
+   "methods": "unknown",
+   "quote": "",
+   "url": ""
+  },
+  "broadcast": {
+   "method": "unknown",
+   "detail": "unknown",
+   "quote": "",
+   "url": ""
+  },
+  "multistream": {
+   "answer": "unknown",
+   "quote": "",
+   "url": ""
+  },
+  "funnel": {
+   "onlyfans": {
+    "answer": "unknown",
+    "quote": "",
+    "url": ""
+   },
+   "social": {
+    "answer": "unknown",
+    "quote": "",
+    "url": ""
+   },
+   "linkPage": {
+    "answer": "unknown",
+    "quote": "",
+    "url": ""
+   },
+   "ownSite": {
+    "answer": "unknown",
+    "quote": "",
+    "url": ""
+   },
+   "elsewhere": {
+    "answer": "unknown",
+    "quote": "",
+    "url": ""
+   }
+  },
+  "practice": [],
+  "pages_read": [],
+  "note": "Domain did not resolve from this machine. Cannot say whether it is live or part of the cams.com/FriendFinder performer network; left unanswered rather than guessed.",
+  "verified": null,
+  "rank": 52,
+  "traffic": {
+   "monthly_visits": "unknown",
+   "metric_month": "Oct 2026",
+   "source_url": "https://www.similarweb.com/website/ifriends.net/",
+   "source_kind": "page"
+  },
+  "on_page_already": false
+ },
+ {
+  "site": "BimBim",
+  "domain": "bimbim.com",
+  "network": "unknown; bimbim.com redirects to jm.bimbim.ai (siteId=bai); ownership not confirmed",
+  "model_signup_url": "unknown",
+  "signup": {
+   "id_required": "unknown",
+   "id_detail": "unknown",
+   "age_min": "unknown",
+   "uk_accepted": "unknown",
+   "uk_quote": "",
+   "uk_url": "",
+   "co_performer": "unknown",
+   "steps": [],
+   "quote": "",
+   "url": ""
+  },
+  "payout": {
+   "share": "unknown",
+   "min_payout": "unknown",
+   "methods": "unknown",
+   "quote": "",
+   "url": ""
+  },
+  "broadcast": {
+   "method": "unknown",
+   "detail": "unknown",
+   "quote": "",
+   "url": ""
+  },
+  "multistream": {
+   "answer": "unknown",
+   "quote": "",
+   "url": ""
+  },
+  "funnel": {
+   "onlyfans": {
+    "answer": "unknown",
+    "quote": "",
+    "url": ""
+   },
+   "social": {
+    "answer": "unknown",
+    "quote": "",
+    "url": ""
+   },
+   "linkPage": {
+    "answer": "unknown",
+    "quote": "",
+    "url": ""
+   },
+   "ownSite": {
+    "answer": "unknown",
+    "quote": "",
+    "url": ""
+   },
+   "elsewhere": {
+    "answer": "unknown",
+    "quote": "",
+    "url": ""
+   }
+  },
+  "practice": [],
+  "pages_read": [
+   "https://www.bimbim.com/ (redirects to https://jm.bimbim.ai/; text had no model-signup terms)"
+  ],
+  "note": "Not answered: the redirect target returned very little text (possibly JS-rendered); no model rules found.",
+  "verified": null,
+  "rank": 53,
+  "traffic": {
+   "monthly_visits": "unknown",
+   "metric_month": "Oct 2026",
+   "source_url": "https://www.similarweb.com/website/bimbim.com/",
+   "source_kind": "page"
+  },
+  "on_page_already": false
+ }
+]
