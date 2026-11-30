@@ -5,7 +5,7 @@ Pages HALO shares outside the agency, served by GitHub Pages at https://halo-age
 | Page | What it is |
 |---|---|
 | [multi-streaming/](https://halo-agency.github.io/halo-public/multi-streaming/) | Multi-streaming: where it stands. Which cam sites HALO streams to today, which are built, and the dates for the rest, 30 Nov 2026 |
-| [of-promotion/](https://halo-agency.github.io/halo-public/of-promotion/) | Can a model promote OnlyFans on a cam site? 39 cam sites: which ban it, which allow it and which rules could not be found, each with where the rule is written, 30 Nov 2026 |
+| [of-promotion/](https://halo-agency.github.io/halo-public/of-promotion/) | Can a model promote OnlyFans on a cam site? 65 cam sites: 6 allow it with a catch, 20 do not allow it, on 8 the rules don't say, 31 could not be read. Same words as cam-site-links, each with where the rule is written, 30 Nov 2026 |
 | [cam-site-links/](https://halo-agency.github.io/halo-public/cam-site-links/) | Can a cam model link to OnlyFans? Nine cam sites, read from their own rules and from what models report on the forums, 26 Nov 2026 |
 
 ## cam-site-links
