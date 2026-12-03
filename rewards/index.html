@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>HALO rewards: the longer you stay, the more you get</title>
+<meta name="description" content="Every milestone with HALO unlocks a gift. See what's waiting at 2 weeks, 1 month, 3 months, a year and beyond.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#120e0b">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23120e0b'/%3E%3Ccircle cx='32' cy='32' r='17' fill='none' stroke='%23e8bb5f' stroke-width='5'/%3E%3Ccircle cx='32' cy='32' r='5' fill='%23e8bb5f'/%3E%3C/svg%3E">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="HALO">
+<meta property="og:title" content="The longer you stay, the more you get">
+<meta property="og:description" content="Every milestone with HALO unlocks a gift. See what's waiting at 2 weeks, 1 month, 3 months, a year and beyond.">
+<meta property="og:url" content="https://halo-agency.github.io/halo-public/rewards/">
+<meta property="og:image" content="https://halo-agency.github.io/halo-public/rewards/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="HALO rewards: a timeline of gifts from 2 weeks to multiple years">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="The longer you stay, the more you get">
+<meta name="twitter:description" content="Every milestone with HALO unlocks a gift. See what's waiting at 2 weeks, 1 month, 3 months, a year and beyond.">
+<meta name="twitter:image" content="https://halo-agency.github.io/halo-public/rewards/og.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #120e0b;
+    --bg-2: #1b1511;
+    --card: #1f1813;
+    --line: #3a2e25;
+    --fg: #f5ede2;
+    --muted: #b9a998;
+    --gold: #e8bb5f;
+    --gold-soft: #f3d79a;
+    --clay: #b9785a;
+    --serif: "Fraunces", Georgia, "Times New Roman", serif;
+    --sans: "Instrument Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    color-scheme: dark;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0; min-height: 100vh; color: var(--fg); font: 17px/1.55 var(--sans);
+    background:
+      radial-gradient(900px 520px at 85% -10%, rgba(232,187,95,.16), transparent 60%),
+      radial-gradient(700px 600px at -10% 110%, rgba(185,120,90,.14), transparent 60%),
+      var(--bg);
+  }
+  main { max-width: 1120px; margin: 0 auto; padding: max(28px, env(safe-area-inset-top)) 20px 72px; }
+
+  /* Draft banner: shown while tiers are placeholders */
+  .draft {
+    display: flex; gap: 10px; align-items: flex-start;
+    border: 1px dashed #c9874a; color: #f0c79a; background: rgba(201,135,74,.10);
+    border-radius: 12px; padding: 10px 14px; font-size: 14px; line-height: 1.45; margin: 0 0 28px;
+  }
+  .draft b { color: #ffd9ad; }
+
+  /* Hero: sized to read as the 1200x630 link preview too */
+  .hero { display: grid; gap: 32px; align-items: center; padding: 8px 0 40px; }
+  .brand { display: inline-flex; align-items: center; gap: 10px; font: 600 13px/1 var(--sans); letter-spacing: .24em; text-transform: uppercase; color: var(--gold); margin: 0 0 22px; }
+  .brand svg { width: 26px; height: 26px; }
+  h1 { font: 800 clamp(42px, 11vw, 76px)/.98 var(--serif); letter-spacing: -.025em; margin: 0 0 18px; font-variation-settings: "opsz" 144; }
+  h1 em { font-style: italic; font-weight: 600; color: var(--gold); }
+  .nw { white-space: nowrap; }
+  .lede { font-size: clamp(17px, 2.2vw, 21px); color: var(--muted); max-width: 30ch; margin: 0; }
+
+  /* The ladder: seven bars, rising with time */
+  .ladder { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 8px; align-items: end; height: 220px; }
+  .ladder div {
+    position: relative; border-radius: 10px 10px 4px 4px;
+    background: linear-gradient(180deg, var(--c) 0%, color-mix(in srgb, var(--c) 35%, var(--bg)) 100%);
+    height: var(--h);
+  }
+  .ladder div span { position: absolute; left: 0; right: 0; bottom: calc(100% + 8px); text-align: center; font: 600 11px/1.2 var(--sans); color: var(--muted); white-space: nowrap; }
+  .ladder div:last-child { box-shadow: 0 0 40px rgba(232,187,95,.45); }
+  .ladder div:last-child span { color: var(--gold-soft); }
+
+  /* Timeline */
+  .timeline { list-style: none; margin: 0; padding: 0; position: relative; max-width: 760px; }
+  .timeline::before {
+    content: ""; position: absolute; left: 15px; top: 14px; bottom: 30px; width: 2px; border-radius: 2px;
+    background: linear-gradient(180deg, #5b4637 0%, var(--clay) 45%, var(--gold) 100%);
+  }
+  .stop { position: relative; padding: 0 0 30px 52px; }
+  .stop:last-child { padding-bottom: 0; }
+  .dot {
+    position: absolute; left: 16px; top: 12px; transform: translate(-50%, -50%);
+    width: var(--d, 14px); height: var(--d, 14px); border-radius: 50%;
+    background: var(--bg); border: 2px solid var(--c, #8a6a52);
+  }
+  .stop h2 { margin: 0 0 10px; display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px 10px; }
+  .when { font: 800 30px/1 var(--serif); letter-spacing: -.015em; }
+  .tag { font: 600 12px/1 var(--sans); letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
+  .gifts { list-style: none; margin: 0; padding: 14px 16px; background: var(--card); border: 1px solid var(--line); border-radius: 14px; display: grid; gap: 10px; }
+  .gift { display: grid; grid-template-columns: 22px minmax(0, 1fr); gap: 10px; align-items: start; font-size: 16px; line-height: 1.45; overflow-wrap: anywhere; }
+  .gift svg { width: 20px; height: 20px; margin-top: 1px; color: var(--c, var(--gold)); }
+  .gift.placeholder { color: var(--muted); font-style: italic; }
+  .ph { display: inline-block; font: 600 10.5px/1 var(--sans); font-style: normal; letter-spacing: .1em; text-transform: uppercase; color: #f0c79a; border: 1px dashed #c9874a; border-radius: 999px; padding: 4px 7px; margin-left: 6px; vertical-align: 2px; }
+
+  /* Later stops: each one warmer and brighter than the last */
+  .stop[data-step="1"] { --c: #8a6a52; --d: 14px; }
+  .stop[data-step="2"] { --c: #a0735a; --d: 15px; }
+  .stop[data-step="3"] { --c: #b9785a; --d: 16px; }
+  .stop[data-step="4"] { --c: #cc8f5c; --d: 18px; }
+  .stop[data-step="5"] { --c: #dba35d; --d: 20px; }
+  .stop[data-step="5"] .gifts { border-color: #5a4430; }
+  .stop[data-step="6"] { --c: var(--gold); --d: 22px; }
+  .stop[data-step="6"] .gifts { border-color: rgba(232,187,95,.45); background: linear-gradient(160deg, #2a1f14, var(--card)); }
+  .stop[data-step="6"] .dot, .stop[data-step="7"] .dot { background: var(--c); box-shadow: 0 0 0 6px rgba(232,187,95,.14); }
+  .stop[data-step="7"] { --c: var(--gold-soft); --d: 26px; }
+  .stop[data-step="7"] .when { color: var(--gold-soft); }
+  .stop[data-step="7"] .gifts {
+    border-color: var(--gold); background: linear-gradient(160deg, #3a2a15, #21180f 70%);
+    box-shadow: 0 18px 60px -20px rgba(232,187,95,.45);
+  }
+
+  .stop { opacity: 0; transform: translateY(10px); animation: rise .6s cubic-bezier(.2,.7,.2,1) forwards; animation-delay: calc(var(--i, 0) * 70ms + 120ms); }
+  @keyframes rise { to { opacity: 1; transform: none; } }
+  @media (prefers-reduced-motion: reduce) { .stop { animation: none; opacity: 1; transform: none; } }
+
+  h3.section { font: 600 13px/1 var(--sans); letter-spacing: .24em; text-transform: uppercase; color: var(--gold); margin: 8px 0 22px; }
+  footer { margin-top: 48px; color: var(--muted); font-size: 14px; max-width: 760px; }
+
+  @media (min-width: 860px) {
+    main { padding-top: 40px; }
+    .hero { grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 56px; min-height: 520px; padding-bottom: 56px; }
+    .ladder { height: 330px; gap: 12px; }
+    .ladder div span { font-size: 12.5px; }
+    .timeline { margin-left: 8px; }
+    .stop { padding-left: 64px; }
+    .when { font-size: 36px; }
+    .gifts { padding: 16px 20px; }
+  }
+  @media (max-width: 859px) {
+    .ladder { margin-top: 4px; height: 180px; gap: 6px; }
+    .ladder div span { font-size: 10px; }
+  }
+</style>
+</head>
+<body>
+<main>
+
+<!-- DRAFT: remove this banner once every tier holds Cam's own words -->
+<p class="draft" role="note"><span><b>Draft.</b> Every gift on this page is a placeholder. Cam's own tiers and gifts go in here word for word before it's shared.</span></p>
+
+<header class="hero">
+  <div>
+    <p class="brand"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="22" fill="none" stroke="currentColor" stroke-width="6"/><circle cx="32" cy="32" r="7" fill="currentColor"/></svg>HALO rewards</p>
+    <h1>The longer you stay, the <em class="nw">more you get.</em></h1>
+    <p class="lede">Every milestone with HALO unlocks a gift. Here's what's waiting for you.</p>
+  </div>
+  <div class="ladder" aria-hidden="true">
+    <div style="--h:14%;--c:#8a6a52"><span>2 wks</span></div>
+    <div style="--h:22%;--c:#a0735a"><span>1 mo</span></div>
+    <div style="--h:32%;--c:#b9785a"><span>2 mo</span></div>
+    <div style="--h:44%;--c:#cc8f5c"><span>3 mo</span></div>
+    <div style="--h:58%;--c:#dba35d"><span>6 mo</span></div>
+    <div style="--h:76%;--c:#e8bb5f"><span>1 yr</span></div>
+    <div style="--h:100%;--c:#f3d79a"><span>years +</span></div>
+  </div>
+</header>
+
+<h3 class="section">Your timeline</h3>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="gift" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13M5 12v8a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-8"/><path d="M7.5 8a2.5 2.5 0 0 1 0-5C10 3 12 8 12 8s2-5 4.5-5a2.5 2.5 0 0 1 0 5"/>
+  </symbol>
+</svg>
+
+<!-- Each .stop is one tenure tier. Each .gift is one gift, in Cam's own words.
+     A gift still waiting on Cam's list carries class="placeholder" and the Placeholder tag. -->
+<ol class="timeline">
+  <li class="stop" data-tier="2 weeks" data-step="1" style="--i:0">
+    <span class="dot"></span>
+    <h2><span class="when">2 weeks</span></h2>
+    <ul class="gifts">
+      <li class="gift placeholder"><svg><use href="#gift"/></svg><span>Gift from Cam's list goes here<span class="ph">Placeholder</span></span></li>
+    </ul>
+  </li>
+  <li class="stop" data-tier="1 month" data-step="2" style="--i:1">
+    <span class="dot"></span>
+    <h2><span class="when">1 month</span></h2>
+    <ul class="gifts">
+      <li class="gift placeholder"><svg><use href="#gift"/></svg><span>Gift from Cam's list goes here<span class="ph">Placeholder</span></span></li>
+    </ul>
+  </li>
+  <li class="stop" data-tier="2 months" data-step="3" style="--i:2">
+    <span class="dot"></span>
+    <h2><span class="when">2 months</span></h2>
+    <ul class="gifts">
+      <li class="gift placeholder"><svg><use href="#gift"/></svg><span>Gift from Cam's list goes here<span class="ph">Placeholder</span></span></li>
+    </ul>
+  </li>
+  <li class="stop" data-tier="3 months" data-step="4" style="--i:3">
+    <span class="dot"></span>
+    <h2><span class="when">3 months</span></h2>
+    <ul class="gifts">
+      <li class="gift placeholder"><svg><use href="#gift"/></svg><span>Gift from Cam's list goes here<span class="ph">Placeholder</span></span></li>
+    </ul>
+  </li>
+  <li class="stop" data-tier="6 months" data-step="5" style="--i:4">
+    <span class="dot"></span>
+    <h2><span class="when">6 months</span></h2>
+    <ul class="gifts">
+      <li class="gift placeholder"><svg><use href="#gift"/></svg><span>Gift from Cam's list goes here<span class="ph">Placeholder</span></span></li>
+    </ul>
+  </li>
+  <li class="stop" data-tier="1 year" data-step="6" style="--i:5">
+    <span class="dot"></span>
+    <h2><span class="when">1 year</span><span class="tag">Big one</span></h2>
+    <ul class="gifts">
+      <li class="gift placeholder"><svg><use href="#gift"/></svg><span>Gift from Cam's list goes here<span class="ph">Placeholder</span></span></li>
+    </ul>
+  </li>
+  <li class="stop" data-tier="Multiple years" data-step="7" style="--i:6">
+    <span class="dot"></span>
+    <h2><span class="when">Multiple years</span><span class="tag">The best is last</span></h2>
+    <ul class="gifts">
+      <li class="gift placeholder"><svg><use href="#gift"/></svg><span>Gift from Cam's list goes here<span class="ph">Placeholder</span></span></li>
+    </ul>
+  </li>
+</ol>
+
+<footer>Questions? Ask your HALO manager.</footer>
+</main>
+</body>
+</html>
