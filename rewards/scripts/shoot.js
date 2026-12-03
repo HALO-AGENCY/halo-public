@@ -12,7 +12,7 @@ const dir = process.argv[2];
     const p = await b.newPage({ viewport: { width: s.w, height: s.h }, deviceScaleFactor: s.dpr });
     await p.goto(url, { waitUntil: 'networkidle' });
     await p.evaluate(() => document.fonts.ready);
-    if (s.og) await p.addStyleTag({ content: '.draft,.section,.timeline,footer{display:none!important} main{padding:0 60px!important} .hero{min-height:630px!important;padding:0!important}' });
+    if (s.og) await p.addStyleTag({ content: '.section,.timeline,footer{display:none!important} main{padding:0 60px!important} .hero{min-height:630px!important;padding:0!important}' });
     await p.waitForTimeout(1500);
     const o = await p.evaluate(() => ({ sw: document.documentElement.scrollWidth, cw: document.documentElement.clientWidth,
       wide: [...document.querySelectorAll('body *')].filter(e => { const r = e.getBoundingClientRect(); return r.right > document.documentElement.clientWidth + 1 && r.width > 0; }).map(e => e.className || e.tagName).slice(0,5) }));
