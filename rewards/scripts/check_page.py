@@ -8,6 +8,7 @@ from urllib.parse import urlparse
 
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))  # rewards/
 BASE = "https://halo-agency.github.io/halo-public/rewards/"
+PUBLIC = "https://rewards.haloangels.net/"  # the address people get; a Worker on HALO's Cloudflare proxies BASE
 
 class P(HTMLParser):
     def __init__(s):
@@ -37,7 +38,7 @@ u = urlparse(img)
 if u.scheme != "https" or not u.netloc: fails.append(f"og:image not absolute https: {img!r}")
 elif not img.startswith(BASE): fails.append(f"og:image not under {BASE}: {img!r}")
 elif not os.path.isfile(os.path.join(HERE, img[len(BASE):])): fails.append(f"og:image file missing in rewards/: {img[len(BASE):]}")
-if p.meta.get("og:url") and p.meta["og:url"] != BASE: fails.append(f"og:url is {p.meta['og:url']!r}, want {BASE}")
+if p.meta.get("og:url") and p.meta["og:url"] != PUBLIC: fails.append(f"og:url is {p.meta['og:url']!r}, want {PUBLIC}")
 if p.meta.get("twitter:card") not in (None, "", "summary_large_image"): fails.append("twitter:card is not summary_large_image")
 if not p.tiers: fails.append("no tiers found")
 ph = 0
