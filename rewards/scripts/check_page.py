@@ -8,7 +8,7 @@ from urllib.parse import urlparse
 
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))  # rewards/
 BASE = "https://halo-agency.github.io/halo-public/rewards/"
-PUBLIC = "https://rewards.haloangels.net/"  # the address people get; a Worker on HALO's Cloudflare proxies BASE
+PUBLIC = "https://rewards.haloangels.net/"  # the address people get; it serves BASE
 
 class P(HTMLParser):
     def __init__(s):
