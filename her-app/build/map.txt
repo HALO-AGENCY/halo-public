@@ -157,6 +157,8 @@ staff-watching | Her agency is helping | She always knows when someone is lookin
 ! halo-silent-on-air | HALO not answering | It never says plain "Live" when it can't be sure.
 ! on-other-device | Live from her other device | She can watch here or end it.
 ! studio-mending | The screen crashed | It comes back by itself. Her show stays on.
+! signed-out-live | Signed out in the middle of a show | Her show has stopped and her camera is off. How she gets back on.
+! show-ended | Her show ended without her | Back in HALO, she reads why it ended. She can go live again at once.
 @ ending | Ending | Two presses, then her night at a glance.
 end-confirm | Are you sure? | What she made tonight, then End or Keep going.
 ending | Ending | Her picture is off at once. The rooms close.
