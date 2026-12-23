@@ -1,0 +1,122 @@
+# stage | id | title | line. A line starting with ! is a state where something went wrong.
+@ sign-in | Sign in | Her agency sends her a link. She taps it once and stays signed in.
+room-login | First visit | She opens the link her agency sent, or types her password.
+signed-in | Signed in | A short hello, then her app opens.
+studio-loading | Opening | What she sees on a slow phone or a slow line.
+! signed-out | Signed out | Says so, and how to get back in.
+! sign-in-wrong | Wrong password | Says what didn't match. Nothing she typed is lost.
+! device-spent | Old link | The link expired or was replaced. She asks for a new one.
+! device-cut-short | Half a link | A link copied without its end says so.
+! device-no-connection | No internet | Tells her to check it and open the link again.
+! device-offboarded | Access ended | For a creator who has left.
+! studio-cannot-open | HALO can't open | It keeps trying by itself, so there is nothing for her to do.
+@ first-check | First check | Once, the first time: HALO makes sure it can see and hear her.
+first-run | Say hi | One button to start.
+first-run-passed | It works | Camera and microphone both pass, with one honest line on what blocking a place can't stop.
+! first-run-no-sound | Can't hear her | Says which half failed and what to do.
+! first-run-mic-muted | Microphone muted | Her phone or computer has muted it. Said in three seconds, with where to turn it on.
+@ ready | Getting ready | She sees herself, and one button.
+ready | Ready | Camera on, microphone on, how many rooms. Hold to go live.
+hold | Holding the button | A press and hold, so a show never starts by accident.
+checklist | What isn't ready | One room missing something never stops the others.
+! camera-blocked-iphone | Camera blocked, iPhone | The exact steps for Safari.
+! camera-blocked-iphone-app | Camera blocked, home screen app | Different steps, because the app is different.
+! camera-blocked-iphone-other | Opened inside another app | Sends her to Safari.
+! camera-blocked-android | Camera blocked, Android | The exact steps for Chrome.
+! camera-blocked-laptop | Camera blocked, laptop | The exact steps for her browser.
+! camera-blocked-by-device | Blocked by the phone itself | Points to privacy settings, not the browser.
+! camera-missing | No camera | Check it's connected, then Try again.
+! camera-in-use | Camera busy | Another app has it.
+! camera-failed | Camera won't open | Anything else, with Try again.
+! mic-in-use | Microphone busy | Another app has it. Going live without sound is the quieter button.
+! mic-muted | No sound | Nobody would hear her. One tap checks again; going live silent is her choice.
+! mic-quiet | Too quiet | Fans would hardly hear her. Said before she starts.
+! battery-low-before | Low battery | Plug in before the show, not during it.
+! offline | No internet | Go live waits until it's back.
+! studio-unreachable | HALO not answering | It says so, and keeps trying.
+@ going-live | Going live | All her sites open from one press.
+opening | Rooms opening | One line on how many are open.
+some-rooms | First room open | She is live there while the rest catch up.
+started | You're live | Said once, then it gets out of the way.
+agency-started | Her agency started it | Her agency can start a show for her, and her screen goes live with it.
+! room-held | A room won't open | Her agency is already fixing it. The others are not held up.
+! refused | HALO isn't ready | One card: what happened, and Try again.
+! refused-updating | HALO is updating | Go live again in a minute.
+! refused-not-ready | Room can't open yet | Says who can fix it.
+! refused-no-answer | No answer | Never a button that spins for ever.
+! refused-no-picture | Picture not arriving | Check the internet, then try again.
+! refused-hidden-places | Hidden places not confirmed | HALO won't open a room until the places she blocked are confirmed.
+! refused-site-off | Site switched off | Her agency turned it off.
+! refused-no-rooms | No rooms yet | Her agency adds the first one.
+! refused-not-connected | Setup not finished | Her agency finishes it.
+! refused-login-in-use | Login in use | Her agency is fixing it.
+! refused-suspended | Site paused her | Her agency is on it.
+! refused-other-device | Already live elsewhere | End it there first.
+! refused-not-her-device | Not her sign-in | Go live needs her own link.
+! refused-test-camera | A test camera | HALO never puts one on air.
+! refused-browser | Old browser | Names the browsers that work.
+@ on-air | On air | Her picture, her chat from every site, her goal. Nothing else.
+live | Live | One chat for every site, over her own picture.
+tip | A tip | Who, how much, and what they said.
+goal-reached | Goal reached | A moment, then a new goal in one tap.
+goal | Set a goal | Name it, price it, send it to her room.
+tip-menu | Tip menu | What fans can tip for.
+tip-menu-item | Change an item | Name, price, and its place on the menu.
+person | One fan | What they tipped, what they said, her own note on them.
+person-hide | Hide someone nasty | One press, then again to be sure. She stops seeing what they write.
+fans | Fans in the room | Who is here and who tipped.
+asking-halo | Ask HALO | Her assistant, which only she can see.
+staff-watching | Her agency is helping | She always knows when someone is looking.
+! chat-warning | A risky message | HALO flags it before she answers.
+! goal-not-sent | Goal didn't reach the site | The reason, and Try again.
+! not-heard | Fans can't hear her | Said at once, with what to check.
+! hardly-heard | Fans hardly hear her | Her sound is far too low. Move closer, or turn it up.
+! phone-struggling | Phone working too hard | Plug in, close other apps.
+! slow-line | Slow internet | Move closer to the Wi-Fi.
+! picture-frozen | Picture frozen | What to close and what to unplug.
+! battery-low | Low battery | Before it ends her show.
+@ breaks | When something breaks | Each fault has one message, in one place, with one thing to do.
+! picture-dropped | Picture dropped | HALO reconnects by itself.
+! camera-taken | A call took her camera | It comes back when the call ends.
+! room-reconnecting | One room reconnecting | The others stay on.
+! room-dropped | One room dropped | Bring it back with one button.
+! halo-silent-on-air | HALO not answering | It never says plain "Live" when it can't be sure.
+! on-other-device | Live from her other device | She can watch here or end it.
+! studio-mending | The screen crashed | It comes back by itself. Her show stays on.
+@ ending | Ending | Two presses, then her night at a glance.
+end-confirm | Are you sure? | What she made tonight, then End or Keep going.
+ending | Ending | Her picture is off at once. The rooms close.
+recap | Her night | Tokens, time, best moments.
+! end-not-confirmed | A room is still open | It names the room and offers End again.
+! end-again | Put aside | The button stays until every room is shut.
+@ dashboard | Her dashboard | Her nights, her money, her people.
+dashboard | Home | Streak, tonight's goal, earnings, top fans.
+my-profile | Profile | Her name, photo and what fans see.
+my-setup | Setup | What her agency needs from her, and what is done.
+nights | Nights | Every show, mapped.
+night | One night | How it went, minute by minute.
+night-chat | The chat | What was said, by whom.
+night-tips | The tips | Each tip and what it was for.
+night-timeline | The timeline | When the room was full and when it paid.
+earnings | Earnings | Each site on its own line.
+supporters | Fans | Who comes back, who has gone quiet, who to thank.
+supporter | One fan | Their history and her note.
+achievements | Achievements | Badges for turning up and for good nights.
+badge | One badge | What it was for and what is next.
+notifications | Notifications | New badges, new people, regulars who came back.
+search | Search | Any page, any setting.
+help | Help | Short answers, and how to reach someone.
+help-guide | A guide | How this page works, on the page itself.
+@ settings | Settings | Plain names, saved as she goes.
+set-camera | Go live | Camera, microphone and quality, with a live preview.
+phone-settings | Go live, on a phone | The same, one thumb.
+set-goal | Goal | Steps, and what happens after the last one.
+set-tip-menu | Tip menu | The same menu as on air.
+set-safety | Chat and safety | Who can chat, and who can't.
+set-room-rules | Room rules | What fans see when they arrive.
+set-hidden | Hidden people and words | Off her screen. Nobody is told.
+set-alerts | Alerts | What rings, and how loud.
+set-halo | HALO | Translation, and what it remembers.
+set-password | Password | Change it in one step.
+! set-not-saved | A setting didn't save | She is told. It is never lost quietly.
+! settings-disconnected | HALO not answering | What she sees is the last saved copy.

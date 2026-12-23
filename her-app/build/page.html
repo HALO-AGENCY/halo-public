@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en" data-size="phone" data-mode="dark" data-show="new">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>HALO streaming app: every screen</title>
+<meta name="description" content="How a creator goes live with HALO, from her first tap to her night's recap, on a phone and a laptop.">
+<style>
+@font-face{font-family:Figtree;src:url(fonts/figtree.woff2) format('woff2');font-weight:400 600;font-display:swap}
+@font-face{font-family:Montserrat;src:url(fonts/montserrat.woff2) format('woff2');font-weight:100 900;font-display:swap}
+:root{--bg:#150c10;--card:#24141b;--raised:#321d26;--ink:#f8f2f5;--soft:#cdbac3;--line:rgba(255,226,238,.15);--main:#ff5fa2;--on:#2a0716;--tint:#45202f;--pink:#ff94c1;--amber:#ffc673;color-scheme:dark}
+[data-mode=light]{--bg:#fbf4f6;--card:#fff;--raised:#f6e8ed;--ink:#2a1019;--soft:#6b515c;--line:rgba(42,16,25,.14);--main:#d3155f;--on:#fff;--tint:#fde6ee;--pink:#b00e4d;--amber:#8a4b00;color-scheme:light}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.5 Figtree,system-ui,sans-serif;transition:background .2s,color .2s}
+h1,h2{font-family:Montserrat,Figtree,sans-serif;font-weight:300;line-height:1.15;margin:0;text-wrap:balance}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.wrap{max-width:1360px;margin:0 auto;padding:0 24px}
+.top{padding:56px 0 28px;display:grid;gap:14px}
+.top h1{font-size:clamp(34px,5vw,56px)}
+.top p{margin:0;max-width:62ch;color:var(--soft);font-size:18px;text-wrap:pretty}
+.flow{display:flex;gap:0;overflow-x:auto;padding:14px 24px 26px;margin:0 -24px;scrollbar-width:none}
+.flow::-webkit-scrollbar{display:none}
+.flow a{flex:1 0 118px;display:grid;justify-items:center;gap:10px;text-align:center;text-decoration:none;color:var(--ink);font-weight:500;font-size:14.5px;line-height:1.25;position:relative}
+.flow a>span:first-child{width:74px;height:74px;border-radius:50%;overflow:hidden;border:2px solid var(--line);background:var(--card);position:relative;z-index:1;transition:border-color .2s,transform .2s}
+.flow a:hover>span:first-child{border-color:var(--main);transform:translateY(-3px)}
+.flow img{width:100%;height:100%;object-fit:cover;display:block}
+.flow a+a::before{content:'';position:absolute;top:38px;right:calc(50% + 42px);left:calc(-50% + 42px);height:2px;background:var(--main);opacity:.55}
+.bar{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.bar .wrap{display:flex;gap:10px;align-items:center;flex-wrap:wrap;padding-top:10px;padding-bottom:10px}
+.pick{display:flex;background:var(--raised);border-radius:14px;padding:3px}
+.pick button{border:0;background:none;border-radius:11px;min-height:40px;padding:0 15px;font-weight:500;color:var(--soft);white-space:nowrap}
+.pick button[aria-pressed=true]{background:var(--main);color:var(--on);font-weight:600}
+section{padding:52px 0 10px;border-top:1px solid var(--line)}
+section:first-of-type{border-top:0}
+.head{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin-bottom:22px}
+.head h2{font-size:32px}.head p{margin:0;color:var(--soft);font-size:17px}
+.row{display:grid;gap:30px 22px;grid-template-columns:repeat(auto-fill,minmax(var(--w),1fr));margin:0 0 34px;padding:0;list-style:none}
+[data-size=phone]{--w:212px}[data-size=laptop]{--w:400px}
+[data-size=phone][data-show=both]{--w:380px}[data-size=laptop][data-show=both]{--w:620px}
+.row li{min-width:0;display:flex;flex-direction:column}
+.shot{display:flex;gap:10px;padding:0;border:0;background:none;width:100%;text-align:left}
+.shot>span{flex:1 1 0;min-width:0;position:relative;display:block;border-radius:20px;overflow:hidden;border:1px solid var(--line);background:var(--card);transition:transform .2s,border-color .2s}
+[data-size=laptop] .shot>span{border-radius:12px}
+.shot:hover>span{transform:translateY(-3px);border-color:var(--main)}
+.shot img{display:block;width:100%;height:auto;aspect-ratio:390/844;object-fit:cover;object-position:top}
+[data-size=laptop] .shot img{aspect-ratio:1440/900}
+.tag{position:absolute;left:10px;bottom:10px;font-size:13px;font-weight:600;padding:3px 10px;border-radius:99px;background:rgba(21,12,16,.86);color:#f8f2f5}
+.tag.new{background:var(--main);color:var(--on)}
+.none{display:grid;place-items:center;aspect-ratio:390/844;color:var(--soft);font-size:14.5px;padding:18px;text-align:center}
+[data-size=laptop] .none{aspect-ratio:1440/900}
+.row h3{margin:14px 0 2px;font-size:17px;font-weight:600;line-height:1.3}
+.row p{margin:0;color:var(--soft);font-size:15px;line-height:1.42;text-wrap:pretty}
+.wrongs{display:flex;align-items:center;gap:10px;margin:0 0 18px;font-size:17px;font-weight:600;color:var(--amber)}
+footer{padding:44px 0 70px;color:var(--soft);border-top:1px solid var(--line);margin-top:40px}footer p{margin:0 0 8px;max-width:70ch}
+dialog{border:0;padding:0;margin:0;width:100vw;height:100dvh;max-width:none;max-height:none;background:color-mix(in srgb,var(--bg) 97%,transparent);color:var(--ink)}
+.big{height:100%;display:grid;grid-template-rows:auto minmax(0,1fr) auto;padding:14px 20px calc(18px + env(safe-area-inset-bottom))}
+.big header{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.big header span{color:var(--soft)}
+.big button.i{min-width:48px;min-height:48px;border-radius:14px;border:0;background:var(--raised);font-size:20px;padding:0 14px}
+.pics{display:flex;justify-content:center;align-items:center;gap:22px;min-height:0;padding:14px 0}
+.pics figure{margin:0;min-width:0;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;flex:0 1 auto}
+.pics img{max-width:100%;max-height:calc(100% - 32px);min-height:0;border-radius:18px;border:1px solid var(--line);object-fit:contain}
+.pics figcaption{color:var(--soft);font-size:15px}
+.big footer{border:0;margin:0;padding:0;display:flex;justify-content:space-between;align-items:center;gap:14px;text-align:center;color:var(--ink)}
+.big footer b{display:block;font-size:19px;font-weight:600}.big footer div span{color:var(--soft)}
+@media (max-width:640px){.wrap{padding:0 16px}.flow{margin:0 -16px;padding-left:16px;padding-right:16px}.top{padding-top:34px}
+ [data-size=phone]{--w:150px}[data-size=phone][data-show=both]{--w:290px}[data-size=laptop],[data-size=laptop][data-show=both]{--w:290px}
+ .row{gap:24px 14px}.bar .wrap{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}.pick{flex:none}.pics{gap:10px}.head h2{font-size:27px}section{padding-top:38px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header class="wrap">
+  <div class="top">
+    <h1>How she goes live with HALO</h1>
+    <p>Every screen of the streaming app, in the order she meets them, on a phone and a laptop. Switch on Before and new to see what changed.</p>
+  </div>
+  <nav class="flow" id="flow" aria-label="The steps"></nav>
+</header>
+<div class="bar"><div class="wrap">
+  <div class="pick" data-key="size" role="group" aria-label="Screen"><button value="phone">Phone</button><button value="laptop">Laptop</button></div>
+  <div class="pick" data-key="show" role="group" aria-label="Version"><button value="new">New</button><button value="both">Before and new</button></div>
+  <div class="pick" data-key="mode" role="group" aria-label="Look"><button value="dark">Dark</button><button value="light">Light</button></div>
+</div></div>
+<main class="wrap" id="main"></main>
+<footer class="wrap"><p>The creator, her fans and every number here are made up.</p>
+<p>Before is the app as it was on 22 December 2026. New runs on HALO's test server and is not switched on for creators yet. The welcome steps a new creator takes before her first show are not changed, so they are not shown.</p></footer>
+<dialog id="big" aria-label="Screen, full size"><div class="big">
+  <header><span id="where"></span><button class="i" id="x" aria-label="Close">✕</button></header>
+  <div class="pics" id="pics"></div>
+  <footer><button class="i" id="prev" aria-label="Previous screen">←</button><div><b id="name"></b><span id="line"></span></div><button class="i" id="next" aria-label="Next screen">→</button></footer>
+</div></dialog>
+<script>
+const MAP = /*DATA*/null
+const root = document.documentElement, $ = (id) => document.getElementById(id), KEYS = { size: ['phone', 'laptop'], show: ['new', 'both'], mode: ['dark', 'light'] }
+const asked = new URLSearchParams(location.search)
+for (const [k, all] of Object.entries(KEYS)) if (all.includes(asked.get(k))) root.dataset[k] = asked.get(k)
+if (!asked.get('size') && innerWidth > 900) root.dataset.size = 'laptop'
+const el = (tag, props = {}, ...kids) => { const e = Object.assign(document.createElement(tag), props); e.append(...kids.filter(Boolean)); return e }
+const src = (s, kind) => { const { size, mode } = root.dataset; const has = (m) => s.has.includes(`${kind}-${size}-${m}`); const m = has(mode) ? mode : has('dark') ? 'dark' : has('light') ? 'light' : null; return m && `img/${s.id}-${kind}-${size}-${m}.webp` }
+const seen = () => MAP.flatMap((g) => g.steps.filter((s) => src(s, 'a')).map((s) => ({ g, s })))
+const pic = (s, kind, tag) => { const from = src(s, kind)
+  const box = el('span', {}, from ? el('img', { src: from, alt: `${s.name}${kind === 'b' ? ', before' : ''}`, loading: 'lazy', decoding: 'async' }) : el('span', { className: 'none', textContent: 'Not in the app before' }))
+  if (tag) box.append(el('span', { className: kind === 'a' ? 'tag new' : 'tag', textContent: tag })); return box }
+const card = (s) => { const both = root.dataset.show === 'both'
+  const b = el('button', { className: 'shot', type: 'button', onclick: () => open(s.id) }, both && pic(s, 'b', 'Before'), pic(s, 'a', both ? 'New' : ''))
+  b.setAttribute('aria-label', `${s.name}, full size`); return el('li', {}, b, el('h3', { textContent: s.name }), el('p', { textContent: s.line })) }
+function draw() {
+  $('flow').replaceChildren(...MAP.map((g) => { const s = g.steps.find((x) => src(x, 'a')); const a = el('a', { href: `#${g.id}` }, el('span', {}, s && el('img', { src: src(s, 'a'), alt: '' })), el('span', { textContent: g.name })); return a }))
+  $('main').replaceChildren(...MAP.map((g) => { const list = (wrong) => g.steps.filter((s) => s.wrong === wrong && src(s, 'a'))
+    const ok = list(false), bad = list(true), sec = el('section', { id: g.id }, el('div', { className: 'head' }, el('h2', { textContent: g.name }), el('p', { textContent: g.line })))
+    if (ok.length) sec.append(el('ul', { className: 'row' }, ...ok.map(card)))
+    if (bad.length) sec.append(ok.length ? el('p', { className: 'wrongs', textContent: 'If something goes wrong' }) : '', el('ul', { className: 'row' }, ...bad.map(card)))
+    return sec }))
+  for (const p of document.querySelectorAll('.pick')) for (const b of p.children) b.setAttribute('aria-pressed', String(root.dataset[p.dataset.key] === b.value))
+}
+for (const p of document.querySelectorAll('.pick')) p.addEventListener('click', (e) => { const b = e.target.closest('button'); if (!b) return
+  const near = [...document.querySelectorAll('.row li')].find((li) => li.getBoundingClientRect().bottom > 120), name = near?.querySelector('h3')?.textContent, was = near?.getBoundingClientRect().top
+  root.dataset[p.dataset.key] = b.value; draw()
+  const q = new URLSearchParams(Object.keys(KEYS).map((k) => [k, root.dataset[k]])); history.replaceState(null, '', `?${q}${location.hash}`)
+  const again = scrollY > 300 && [...document.querySelectorAll('.row li')].find((li) => li.querySelector('h3').textContent === name); if (again) scrollBy({ top: again.getBoundingClientRect().top - was, behavior: 'instant' }) })
+let now = 0
+function show(i) { const all = seen(); now = (i + all.length) % all.length; const { g, s } = all[now], b = src(s, 'b')
+  $('pics').replaceChildren(...(b ? [el('figure', {}, el('img', { src: b, alt: `${s.name}, before` }), el('figcaption', { textContent: 'Before' }))] : []), el('figure', {}, el('img', { src: src(s, 'a'), alt: s.name }), el('figcaption', { textContent: 'New' })))
+  $('where').textContent = `${g.name} · ${now + 1} of ${all.length}`; $('name').textContent = s.name; $('line').textContent = s.line }
+function open(id) { show(seen().findIndex((x) => x.s.id === id)); $('big').showModal() }
+$('x').onclick = () => $('big').close(); $('prev').onclick = () => show(now - 1); $('next').onclick = () => show(now + 1)
+$('big').addEventListener('keydown', (e) => { if (e.key === 'ArrowLeft') show(now - 1); if (e.key === 'ArrowRight') show(now + 1) })
+$('big').addEventListener('click', (e) => { if (e.target === $('pics')) $('big').close() })
+draw()
+if (location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoView()
+</script>
+</body>
+</html>
