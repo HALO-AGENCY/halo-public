@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>HALO on every cam site</title>
-<meta name="description" content="How one camera reaches several cam sites, which sites matter, which sister sites and white labels come free, and where HALO stands on each. 24 Dec 2026.">
+<meta name="description" content="One camera, ten sign-ins, and every sister site and white label that comes with them: traffic, rules, and where HALO stands on each. 24 Dec 2026.">
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#150c10" media="(prefers-color-scheme: dark)">
 <meta name="theme-color" content="#fbf4f6" media="(prefers-color-scheme: light)">
@@ -14,7 +14,7 @@
 :root{--bg:#150c10;--card:#24141b;--raised:#321d26;--ink:#f8f2f5;--soft:#cdbac3;--line:rgba(255,226,238,.15);--main:#ff5fa2;--on:#2a0716;--tint:#45202f;--pink:#ff94c1;--gold:#ffc673;--fill:#ffc673;--track:#5a3c48;--shade:0 18px 50px rgba(0,0,0,.5);--g:24px;color-scheme:dark}
 @media (prefers-color-scheme:light){:root{--bg:#fbf4f6;--card:#fff;--raised:#f6e8ed;--ink:#2a1019;--soft:#6b515c;--line:rgba(42,16,25,.14);--main:#d3155f;--on:#fff;--tint:#fde6ee;--pink:#b00e4d;--gold:#945500;--fill:#e39a2d;--track:#ecc9d6;--shade:0 18px 44px rgba(90,30,55,.2);color-scheme:light}}
 *{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%;scroll-padding-top:84px}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:96px}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.5 Figtree,system-ui,sans-serif}
 h1,h2,h3,p,ul,ol,figure,dl,dd{margin:0;padding:0}ul,ol{list-style:none}
 h1,h2{font-family:Montserrat,Figtree,sans-serif;font-weight:300;line-height:1.14;text-wrap:balance}
@@ -22,79 +22,97 @@ h1{font-size:clamp(36px,5vw,64px)}h2{font-size:clamp(28px,3.4vw,42px)}h3{font-si
 img{display:block;max-width:100%}a{color:inherit;text-underline-offset:3px}button,input{font:inherit;color:inherit}button{cursor:pointer;border:0;background:none;padding:0}
 [hidden]{display:none!important}
 :focus-visible{outline:3px solid var(--ink);outline-offset:3px;border-radius:6px}
+.hid{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.nb{white-space:nowrap}
 .wrap{max-width:1180px;margin:0 auto;padding:0 var(--g)}
 section,section.wrap{padding-top:104px}
 .lead{margin-top:14px;max-width:62ch;color:var(--soft);font-size:18px;text-wrap:pretty}
 .src{margin-top:18px;max-width:86ch;color:var(--soft);font-size:15px;text-wrap:pretty}
-.logo{width:40px;height:40px;border-radius:10px;background:#fff;flex:none}
+.logo,.mini{display:block;width:40px;height:40px;border-radius:10px;background:#fff center/cover no-repeat;flex:none}
+.mini{width:30px;height:30px;border-radius:8px}
+.logo.no,.mini.no{display:grid;place-items:center;background:var(--raised);color:var(--ink);font-weight:600;font-size:16px}.mini.no{font-size:14px}
+/*LOGOS*/
 .r{width:24px;height:24px;flex:none;fill:none;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
-symbol .t{stroke:var(--track)}.r.run{stroke:var(--gold)}.r.tried,.r.made{stroke:var(--main)}.r.none,.r.not{stroke:var(--soft)}
+symbol .t{stroke:var(--track)}.r.run{stroke:var(--gold)}.r.tried,.r.made{stroke:var(--main)}.r.none{stroke:var(--soft)}
+.st{display:flex;gap:9px;font-size:16.5px;line-height:24px;font-weight:600}
+i{font-style:normal}
 
 /* the picture */
 .top{padding-top:56px}
 .top .lead{font-size:20px;margin-top:20px}
-.pic{margin-top:52px;display:grid;grid-template-columns:200px minmax(40px,1fr) 170px minmax(60px,1.3fr) 330px;align-items:center}
-.pic .shot{width:200px;height:auto;aspect-ratio:390/844;border-radius:26px;border:1px solid var(--line);background:var(--card);box-shadow:var(--shade)}
-.halo{width:170px;height:170px;border-radius:50%;display:grid;place-items:center;border:5px solid var(--main);background:var(--card);font-family:Montserrat,Figtree,sans-serif;font-size:30px;font-weight:300;box-shadow:0 0 44px color-mix(in srgb,var(--main) 38%,transparent)}
+.pic{margin-top:48px;display:grid;grid-template-columns:210px minmax(40px,1fr) 160px minmax(70px,1.2fr) 400px;align-items:center}
+.pic .shot{width:210px;height:auto;aspect-ratio:390/844;border-radius:26px;border:1px solid var(--line);background:var(--card);box-shadow:var(--shade)}
+.halo{width:160px;height:160px;border-radius:50%;display:grid;place-items:center;border:5px solid var(--main);background:var(--card);font-family:Montserrat,Figtree,sans-serif;font-size:29px;font-weight:300;box-shadow:0 0 44px color-mix(in srgb,var(--main) 38%,transparent)}
 .wire{width:100%;height:100%;align-self:stretch;fill:none;stroke:var(--main);stroke-width:2.5;overflow:visible}
-.wire .later{stroke:var(--soft);stroke-dasharray:3 7;stroke-linecap:round}
-.lanes{display:grid;grid-template-rows:repeat(4,1fr);align-self:stretch}
-.lanes li{display:grid;grid-template-columns:40px minmax(0,1fr);gap:0 14px;align-content:center;align-items:center;padding-left:12px}
-.lanes .logo{grid-row:span 2}
-.lanes b{font-size:19px;font-weight:600;line-height:1.25}.lanes span{color:var(--soft);font-size:16px;line-height:1.35}
-.back{position:relative;margin:14px 165px 0 100px;height:62px;border:2.5px solid var(--fill);border-top:0;border-radius:0 0 26px 26px}
+.wire .later{stroke:var(--soft);stroke-width:2;stroke-dasharray:2 7;stroke-linecap:round}
+.lanes{display:grid;grid-template-rows:repeat(10,54px)}
+.lanes li{display:grid;grid-template-columns:40px minmax(0,1fr) auto auto;gap:0 14px;align-items:center;padding-left:12px}
+.lanes b{font-size:19px;font-weight:600}.lanes span{font-size:16px}.lanes li span:not(.logo){color:var(--gold);font-weight:500}
+.lanes em{font-style:normal;color:var(--soft);font-size:16px;min-width:88px;text-align:right;font-variant-numeric:tabular-nums}
+.back{position:relative;margin:14px 200px 0 105px;height:62px;border:2.5px solid var(--fill);border-top:0;border-radius:0 0 26px 26px}
 .back::before{content:'';position:absolute;left:-8px;top:-3px;width:12px;height:12px;border:solid var(--fill);border-width:2.5px 0 0 2.5px;transform:rotate(45deg)}
-.back p{position:absolute;left:50%;bottom:0;transform:translate(-50%,50%);background:var(--bg);padding:0 18px;font-size:19px;font-weight:600;text-align:center;width:max-content;text-wrap:balance}
-.key{margin-top:44px;color:var(--soft);font-size:16px;max-width:78ch;text-wrap:pretty}
+.back p{position:absolute;left:50%;bottom:0;transform:translate(-50%,50%);background:var(--bg);padding:0 16px;font-weight:500;text-align:center;white-space:nowrap}
+.key{margin-top:48px;max-width:74ch;color:var(--soft);font-size:16.5px;text-wrap:pretty}
 
-/* the few that matter */
-.share{display:flex;gap:4px;margin-top:36px;height:84px}
-.share div{flex:var(--w) 1 0;min-width:0;border-radius:10px;background:var(--tint);padding:12px 14px;overflow:hidden;font-size:16px;line-height:1.25;white-space:nowrap}
-.share div:nth-child(1){background:var(--main);color:var(--on)}.share div:nth-child(2){background:var(--fill);color:#2a1019}.share div:last-child{background:var(--raised);color:var(--soft)}
-.share b{display:block;font-family:Montserrat,Figtree,sans-serif;font-size:26px;font-weight:400;line-height:1.15}
-.nets{margin-top:44px}
-.nets li{display:grid;grid-template-columns:minmax(0,300px) minmax(0,230px) minmax(0,1fr);gap:8px 40px;padding:24px 0;border-top:1px solid var(--line);align-items:start}
-.who{display:grid;grid-template-columns:40px minmax(0,1fr);gap:0 14px;align-items:center}
-.who h3{font-size:20px}.who p{grid-column:2;color:var(--soft);font-size:16px;line-height:1.35}
-.who .logo{grid-row:span 2;align-self:start}.who .logo.no{display:grid;place-items:center;background:var(--raised);font-weight:600}
-.meas{display:grid;gap:9px;font-size:16px}
-.meas div{display:grid;gap:4px}.meas dt{color:var(--soft);line-height:1.25}.meas dd{line-height:1.25;font-weight:600;font-variant-numeric:tabular-nums}
-.meas i{display:block;height:8px;border-radius:4px;margin-top:4px;min-width:3px;width:calc(var(--s)*1%);background:var(--main)}.meas div+div i{background:var(--fill)}
-.say b{display:flex;gap:10px;font-weight:600;line-height:24px}.say p{margin-top:6px;color:var(--soft);font-size:17px;max-width:54ch;text-wrap:pretty}
+/* the ten */
+.ten{margin-top:40px}
+.ten>li{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr) minmax(0,1fr);gap:14px 44px;padding:30px 0 14px;border-top:1px solid var(--line);align-items:start}
+.who{display:grid;grid-template-columns:56px minmax(0,1fr);gap:4px 16px}
+.who .logo{width:56px;height:56px;border-radius:14px;grid-row:span 3}
+.who h3{font-size:24px;display:flex;flex-wrap:wrap;gap:4px 12px;align-items:center}
+.tag{font-size:15px;font-weight:500;line-height:26px;padding:0 11px;border-radius:13px;background:var(--tint);white-space:nowrap}
+.who .rec{color:var(--soft);font-size:16.5px;line-height:1.45;text-wrap:pretty}
+.meas{display:grid;gap:16px}
+.meas dt{color:var(--soft);font-size:16px;line-height:1.3}.meas dd{font-size:22px;font-weight:600;line-height:1.3;font-variant-numeric:tabular-nums}.meas dd.soft{font-size:17px;font-weight:400;color:var(--soft)}
+.meas i{display:block;height:8px;border-radius:4px;margin-top:5px;min-width:3px;width:calc(var(--s)*1%);background:var(--main)}.meas div+div i{background:var(--fill)}
+.brings p{font-size:16px;color:var(--soft);line-height:1.35}.brings b{color:var(--ink);font-weight:600}
+.strip{display:flex;flex-wrap:wrap;gap:7px;margin-top:12px}
+.rest{align-self:center;padding-left:4px;color:var(--soft);font-size:16px}
+.names{display:inline-block;margin-top:4px;padding:10px 0;font-size:16px}
+.ten details{grid-column:1/-1}
+.ten summary{display:inline-flex;align-items:center;gap:8px;min-height:44px;margin-left:72px;font-size:16.5px;font-weight:500;cursor:pointer;list-style:none}
+summary::-webkit-details-marker{display:none}
+.open{width:20px;height:20px;fill:none;stroke:var(--soft);stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round;flex:none;transition:transform .2s}details[open]>summary .open{transform:rotate(180deg)}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px 32px;padding:10px 0 22px 72px}
+.facts dt{font-weight:600;font-size:16px;line-height:1.35}.facts dd{margin-top:4px;color:var(--soft);font-size:16px;text-wrap:pretty}
 
-.allowed{margin-top:8px;padding:26px 0 8px;border-top:1px solid var(--line)}.allowed p{margin-top:8px;color:var(--soft);max-width:74ch;text-wrap:pretty}
+/* what each one adds */
+.climb{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:12px;margin-top:44px;align-items:end}
+.climb li{position:relative;display:grid;justify-items:center;gap:10px}
+.climb b{font-family:Montserrat,Figtree,sans-serif;font-weight:400;font-size:24px;line-height:1;font-variant-numeric:tabular-nums}
+.climb div{width:100%;height:calc(var(--u)*2.9px);background:var(--track);border-radius:8px 8px 0 0}
+.climb i{display:block;height:calc(var(--a)*2.9px);min-height:3px;background:var(--main);border-radius:8px 8px 0 0}
+.climb .logo{width:36px;height:36px}
+.care{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 56px;margin-top:52px}
+.care b,.fails b{display:block;font-size:19px;font-weight:600;line-height:1.3}.care p,.fails p{margin-top:6px;color:var(--soft);font-size:16.5px;text-wrap:pretty}
 
-/* what comes free */
-.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 56px;margin-top:30px}
-.two p{color:var(--soft);margin-top:4px;text-wrap:pretty}
-.doors{margin-top:44px}
-.doors li{display:grid;grid-template-columns:260px minmax(0,1fr);gap:16px 40px;padding:26px 0;border-top:1px solid var(--line);align-items:start}
-.doors ul{display:flex;flex-wrap:wrap;gap:10px}
-.doors ul li{display:flex;align-items:center;gap:9px;padding:9px 16px 9px 11px;border:0;border-radius:24px;background:var(--raised);font-weight:500;line-height:1.3;overflow-wrap:anywhere}
-.doors ul li.logo-in{padding-left:9px}.doors ul .logo{width:28px;height:28px;border-radius:7px}
-.doors ul svg{width:20px;height:20px;fill:none;stroke:var(--main);stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
-.doors ul .plus{background:none;padding-left:4px;color:var(--soft)}
-.doors small{font-size:15px;color:var(--soft);font-weight:400;font-variant-numeric:tabular-nums;white-space:nowrap}
-.doors .more{margin-top:12px;color:var(--soft);font-size:16px;text-wrap:pretty}
+/* extra sites */
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:44px 64px;margin-top:40px;align-items:start}
+.defs{display:grid;gap:26px}.defs p{margin-top:5px;color:var(--soft);text-wrap:pretty}
+.big li{display:grid;grid-template-columns:40px minmax(0,1fr) auto;gap:0 14px;align-items:center;padding:9px 0}
+.big .logo{grid-row:span 2}.big b{font-weight:600;line-height:1.3}.big b+span{grid-column:2;grid-row:2;color:var(--soft);font-size:15px;line-height:1.3}
+.big em{font-style:normal;justify-self:end;font-weight:600;grid-column:3;grid-row:1;font-variant-numeric:tabular-nums}
+.big i{grid-column:3;grid-row:2;justify-self:end;height:7px;border-radius:4px;background:var(--fill);width:max(3px,calc(var(--s)*2.2px))}
+
+/* next in line */
+.bench{margin-top:32px}
+.bench li{display:grid;grid-template-columns:40px minmax(0,190px) 84px minmax(0,250px) minmax(0,1fr);gap:4px 20px;align-items:center;padding:15px 0;border-top:1px solid var(--line)}
+.bench b{font-size:19px;font-weight:600;line-height:1.3}.bench em{font-style:normal;font-variant-numeric:tabular-nums}.bench .st{font-weight:500}.bench p{color:var(--soft);font-size:16.5px;line-height:1.4;text-wrap:pretty}
 
 /* every site */
 .find{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);margin-top:30px;padding:12px 0}
 .find .wrap{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
-.find input{min-height:46px;width:min(100%,340px);border-radius:23px;border:1px solid var(--soft);background:var(--card);padding:0 20px;font-size:17px}
+.find input{min-height:46px;width:min(100%,320px);border-radius:23px;border:1px solid var(--soft);background:var(--card);padding:0 20px;font-size:17px}
 .find button{min-height:46px;padding:0 18px;border-radius:23px;background:var(--raised);font-weight:500;font-size:16px;white-space:nowrap}
 .find button[aria-pressed=true]{box-shadow:inset 0 0 0 2px var(--main);background:var(--tint)}
 .find p{margin-left:auto;color:var(--soft);font-size:16px;font-variant-numeric:tabular-nums}
-details{border-top:1px solid var(--line)}details:last-of-type{border-bottom:1px solid var(--line)}
-summary{display:grid;grid-template-columns:40px minmax(0,1.1fr) minmax(0,1fr) 24px;gap:2px 16px;align-items:center;padding:16px 0;cursor:pointer;list-style:none}
-summary::-webkit-details-marker{display:none}
-summary b{font-size:19px;font-weight:600;line-height:1.3}summary .about{color:var(--soft);font-size:16px;line-height:1.35}
-summary .logo.no{display:grid;place-items:center;background:var(--raised);color:var(--ink);font-weight:600;font-size:17px}
-summary .open{width:20px;height:20px;fill:none;stroke:var(--soft);stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round;transition:transform .2s}details[open] summary .open{transform:rotate(180deg)}
-.sites{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 44px;padding:0 0 24px 56px}
-.sites li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 14px;padding:11px 0;border-top:1px solid var(--line);align-content:start;line-height:1.35}
-.sites b{font-weight:600;overflow-wrap:anywhere}.sites a,.sites em{font-style:normal;font-size:16px;font-variant-numeric:tabular-nums;color:var(--soft);white-space:nowrap}
-.sites a{padding:11px 0;margin:-11px 0}
-.sites p{grid-column:1/-1;font-size:16px;color:var(--soft);overflow-wrap:anywhere}
+.all details{border-top:1px solid var(--line)}
+.all summary{display:grid;grid-template-columns:40px minmax(0,1.1fr) minmax(0,1fr) 24px;gap:2px 16px;align-items:center;padding:14px 0;cursor:pointer;list-style:none}
+.all summary b{font-size:19px;font-weight:600;line-height:1.3}.all .about{color:var(--soft);font-size:16px;line-height:1.35}
+.sites{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px 36px;padding:4px 0 28px}
+.sites li{display:grid;grid-template-columns:40px minmax(0,1fr) auto;gap:0 12px;padding:8px 0;align-content:center;align-items:center;line-height:1.3;content-visibility:auto;contain-intrinsic-size:auto 58px}
+.sites .logo{grid-row:span 2}.sites b{font-weight:600;font-size:16.5px;overflow-wrap:anywhere}.sites em{font-style:normal;font-size:15px;font-variant-numeric:tabular-nums;color:var(--soft);white-space:nowrap}
+.sites p{grid-column:2/-1;font-size:15px;color:var(--soft);overflow-wrap:anywhere}
 .nothing{padding:28px 0;color:var(--soft)}
 
 /* how it works */
@@ -102,10 +120,9 @@ summary .open{width:20px;height:20px;fill:none;stroke:var(--soft);stroke-width:2
 .steps>li{counter-increment:s}
 .steps>li::before{content:counter(s);font-family:Montserrat,Figtree,sans-serif;font-weight:300;font-size:34px;line-height:1;color:var(--pink)}
 .steps h3{margin-top:10px;font-size:20px}.steps p{margin-top:6px;color:var(--soft);font-size:16.5px;text-wrap:pretty}
-.steps .st{display:flex;gap:9px;margin-top:12px;color:var(--ink);font-size:16px;line-height:24px}
-.fails{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 44px;margin-top:30px}
+.steps .st{margin-top:12px;color:var(--ink);font-size:16px;font-weight:400}
+.fails{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 44px;margin-top:26px}
 .sub{margin-top:64px}
-.fails b{display:block;font-size:18px;font-weight:600;line-height:1.3}.fails p{margin-top:6px;color:var(--soft);font-size:16.5px;text-wrap:pretty}
 
 /* next */
 .nexts{margin-top:34px;counter-reset:n}
@@ -114,31 +131,38 @@ summary .open{width:20px;height:20px;fill:none;stroke:var(--soft);stroke-width:2
 .nexts b{font-weight:600;font-size:19px;line-height:1.3}.nexts p{color:var(--soft);font-size:16.5px;text-wrap:pretty}
 .nexts .first b{font-size:24px}
 footer{margin-top:88px;border-top:1px solid var(--line);padding:26px 0 56px;color:var(--soft);font-size:15px}
-footer p{max-width:90ch;text-wrap:pretty}footer p+p{margin-top:8px}
+footer p{max-width:90ch;text-wrap:pretty}
 
 @media (max-width:1020px){
-  .pic{grid-template-columns:150px minmax(24px,1fr) 124px minmax(36px,1fr) 250px}.pic .shot{width:150px;border-radius:20px}.halo{width:124px;height:124px;font-size:23px}
-  .back{margin:14px 125px 0 75px}
-  .share div{padding:12px 10px;font-size:15px;min-width:94px}
-  .nets li{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr)}.nets .say{grid-column:1/-1;padding-left:54px}
-  .sites{grid-template-columns:minmax(0,1fr)}.steps,.fails{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .doors li{grid-template-columns:200px minmax(0,1fr);gap:16px 24px}
+  .pic{grid-template-columns:150px minmax(20px,1fr) 112px minmax(36px,1fr) 340px}.pic .shot{width:150px;border-radius:20px}.halo{width:112px;height:112px;font-size:21px}
+  .lanes{grid-template-rows:repeat(10,50px)}.lanes li{gap:0 11px}.lanes em{min-width:80px}
+  .back{margin:14px 170px 0 75px}
+  .ten>li{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:18px 32px}.brings{grid-column:1/-1;padding-left:72px}
+  .facts{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .sites{grid-template-columns:repeat(2,minmax(0,1fr))}.steps,.fails{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .split{gap:36px 40px}.big i{width:max(3px,calc(var(--s)*1.2px))}
+  .bench li{grid-template-columns:40px minmax(0,1fr) 84px minmax(0,1.3fr)}.bench p{grid-column:2/-1}
 }
 @media (max-width:760px){
-  :root{--g:20px}section,section.wrap{padding-top:76px}
+  html{scroll-padding-top:128px}:root{--g:20px}section,section.wrap{padding-top:76px}
   .top{padding-top:34px}.top .lead{font-size:18px;margin-top:14px}
-  .pic{margin-top:32px;grid-template-columns:92px minmax(12px,1fr) 66px minmax(18px,1.2fr) 134px}
-  .pic .shot{width:92px;border-radius:14px}.halo{width:66px;height:66px;border-width:3px;font-size:15px;font-weight:400}
-  .lanes{min-height:262px}.lanes li{grid-template-columns:30px minmax(0,1fr);gap:0 9px;padding-left:6px}.lanes .logo{width:30px;height:30px;border-radius:8px}.lanes b{font-size:16px}.lanes span{font-size:14px;line-height:1.25}
-  .back{margin:10px 66px 0 46px;height:44px}.back p{width:220px;font-size:16px;line-height:1.3;padding:0 10px}
-  .key{margin-top:40px}
-  .share{height:auto;flex-direction:column;gap:4px}.share div{flex:none;min-width:0;height:calc(26px + var(--w)*1.35px);min-height:44px;display:flex;align-items:center;gap:12px;padding:0 14px}.share b{font-size:22px;min-width:58px}
-  .nets li{grid-template-columns:minmax(0,1fr);gap:16px}.meas{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.nets .say{padding-left:0}
-  .two,.steps,.fails{grid-template-columns:minmax(0,1fr)}.steps{gap:30px}
-  .doors li{grid-template-columns:minmax(0,1fr);gap:14px}
-  .find input{width:100%}.find .wrap{gap:8px}.find button{padding:0 14px}.find p{margin-left:0;width:100%}
-  summary{grid-template-columns:40px minmax(0,1fr) 24px}summary .logo{grid-area:1/1/3/2}summary b{grid-area:1/2}summary .about{grid-area:2/2}summary .open{grid-area:1/3/3/4}
-  .sites{padding-left:0}
+  .pic{margin-top:28px;grid-template-columns:76px minmax(10px,1fr) 58px minmax(18px,1.1fr) 176px}
+  .pic .shot{width:76px;border-radius:12px}.halo{width:58px;height:58px;border-width:3px;font-size:14px;font-weight:400}
+  .lanes{grid-template-rows:repeat(10,45px)}.lanes li{grid-template-columns:32px minmax(0,1fr);gap:0 10px;padding-left:7px;align-content:center}.lanes .logo{width:32px;height:32px;border-radius:9px;grid-row:span 2}
+  .lanes b{font-size:16px;line-height:1.2}.lanes li span:not(.logo){font-size:14px;line-height:1.25}.lanes em{display:none}
+  .back{margin:10px 88px 0 38px;height:44px}.back p{width:200px;font-size:16px;line-height:1.3;padding:0 10px;white-space:normal}
+  .key{margin-top:42px}
+  .ten{margin-top:28px}.ten>li{grid-template-columns:minmax(0,1fr);gap:18px;padding:26px 0 8px}
+  .who{grid-template-columns:48px minmax(0,1fr);gap:4px 14px}.who .logo{width:48px;height:48px;grid-row:span 2;border-radius:12px}.who .rec{grid-column:1/-1;margin-top:4px}
+  .meas{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;align-items:end}.meas dd{font-size:20px}.meas dt{font-size:15px}
+  .brings{padding-left:0}.strip{gap:6px}.ten summary{margin-left:0}
+  .facts{grid-template-columns:minmax(0,1fr);gap:16px;padding:8px 0 20px}
+  .climb{gap:4px;margin-top:32px}.climb b{font-size:17px}.climb div{height:calc(var(--u)*2.1px);border-radius:5px 5px 0 0}.climb i{height:calc(var(--a)*2.1px);border-radius:5px 5px 0 0}.climb .logo{width:28px;height:28px;border-radius:8px}
+  .care,.split,.steps,.fails{grid-template-columns:minmax(0,1fr)}.care{margin-top:40px}
+  .bench li{grid-template-columns:40px minmax(0,1fr) auto;gap:2px 14px;align-items:start}.bench .logo{grid-row:span 2}.bench .st{grid-column:2/-1;font-size:16px}.bench p{grid-column:1/-1;margin-top:6px}
+  .find input{width:100%}.find .wrap{gap:8px}.find button{padding:0 14px;min-height:44px}.find p{margin-left:0}
+  .all summary{grid-template-columns:40px minmax(0,1fr) 24px}.all .about{grid-column:2;grid-row:2}.all summary .logo{grid-row:span 2}.all summary .open{grid-column:3;grid-row:1/3}
+  .sites{grid-template-columns:minmax(0,1fr)}
   .nexts li{grid-template-columns:34px minmax(0,1fr);gap:4px 10px}.nexts p{grid-column:2}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
@@ -146,60 +170,73 @@ footer p{max-width:90ch;text-wrap:pretty}footer p+p{margin-top:8px}
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <symbol id="run" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m7.8 12.4 2.9 2.9 5.6-6.1"/></symbol>
+  <symbol id="run" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m7.8 12.4 2.9 2.9 5.6-6"/></symbol>
   <symbol id="tried" viewBox="0 0 24 24"><circle class="t" cx="12" cy="12" r="10"/><path d="M12 2a10 10 0 1 1-10 10"/></symbol>
   <symbol id="made" viewBox="0 0 24 24"><circle class="t" cx="12" cy="12" r="10"/><path d="M12 2a10 10 0 0 1 10 10"/></symbol>
   <symbol id="none" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" stroke-dasharray="2 5.8"/></symbol>
-  <symbol id="not" viewBox="0 0 24 24"><path d="M6 12h12"/></symbol>
-  <symbol id="door" viewBox="0 0 24 24"><path d="M6 21V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v17M3 21h18M14 12v.01"/></symbol>
   <symbol id="down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
 </svg>
 <main>
 <div class="wrap top">
-  <h1>One camera, all her rooms</h1>
-  <p class="lead">She goes live once. HALO sends her picture to each site, and brings every chat and tip back to one screen.</p>
+  <h1>One camera, ten <span class="nb">sign-ins</span>, /*NTEN*/ <span class="nb">cam sites</span></h1>
+  <p class="lead">Those /*NTEN*/ sites get /*P10*/ of every 100 visits to cam sites. She goes live once, HALO sends her picture to each sign-in, and every chat and tip comes back to one screen.</p>
   <div class="pic">
     /*PHONE*/
     <svg class="wire" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path vector-effect="non-scaling-stroke" d="M0 50H100"/></svg>
     <div class="halo">HALO</div>
-    <svg class="wire" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path vector-effect="non-scaling-stroke" d="M0 50C55 50 45 12.5 100 12.5"/><path class="later" vector-effect="non-scaling-stroke" d="M0 50C50 50 50 37.5 100 37.5"/><path class="later" vector-effect="non-scaling-stroke" d="M0 50C50 50 50 62.5 100 62.5"/><path class="later" vector-effect="non-scaling-stroke" d="M0 50C55 50 45 87.5 100 87.5"/></svg>
-    <ul class="lanes">
-      <li>/*L:chaturbate*/<b>Chaturbate</b><span>Running</span></li>
-      <li>/*L:camsoda*/<b>CamSoda</b><span>Next</span></li>
-      <li>/*L:stripchat*/<b>Stripchat</b><span>Then, with its sisters</span></li>
-      <li>/*L:bongacams*/<b>BongaCams</b><span>After that</span></li>
-    </ul>
+    <svg class="wire" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">/*WIRES*/</svg>
+    <ul class="lanes">/*LANES*/</ul>
   </div>
   <div class="back"><p>Every chat and tip, on one screen</p></div>
-  <p class="key">On 24 December 2026 only Chaturbate runs. The dotted lines are the plan. No second site goes on until three good Chaturbate shows in a row.</p>
+  <p class="key">On 24 December 2026 only Chaturbate runs on HALO’s new system. The dotted lines are the plan: the others move over one at a time, after three good Chaturbate shows in a row. The numbers are visits in October 2026, for each site with its sister sites and white labels. So far we have seen the same rooms on /*SAME*/ of the /*NEXTRA*/ extra sites.</p>
 </div>
 
-<section class="wrap" id="matter">
-  <h2>Two networks get /*TOP2*/ of every 100 visits</h2>
-  <p class="lead">So she doesn’t need every site. The four in the picture cover /*FOUR*/ of every 100.</p>
-  <div class="share" role="img" aria-label="/*SHARELABEL*/">/*SHARE*/</div>
-  <ol class="nets">/*NETS*/</ol>
-  <div class="allowed"><h3>Is she allowed to be on several at once?</h3><p>Yes, on all four. Chaturbate says so in <a href="https://chaturbate.com/terms/">its terms</a>, as long as she doesn’t advertise another live site in her room. CamSoda <a href="https://www.camsoda.com/support/faq/general-rules-for-broadcasting">says yes</a>, except during a private show there. Stripchat’s <a href="https://support.stripchat.com/hc/en-us/articles/15307096703889-How-does-Stripchat-work-guide-for-models-and-studios">guide for models</a> expects it, and BongaCams <a href="https://en.bongamodels.com/faq">explains how to set it up</a>. Read on 24 December 2026.</p></div>
-  <p class="src">Visits: Similarweb’s estimates for October 2026, for each site with its sister sites and white labels, as a share of the 2.11 billion visits measured. /*NOFIG*/ of our 288 cam sites have no figure. Watching: each site’s own public room list, added up once on 23 December 2026 at 13:56 UTC. Sites count in their own ways, so read it as an order. Test shows: HALO’s own record of the 11 shows on 1 and 2 December 2026, with the camera covered.</p>
-  <p class="src">Camera Prive (39.4 million visits) and AdultWork (22.9 million) are also bigger than CamSoda. HALO has not started on either.</p>
+<section class="wrap" id="ten">
+  <h2>Her ten sign-ins</h2>
+  <p class="lead">Ten is the most one creator gets. Eight come from HALO’s own list. Streamate and XLoveCam are our suggestion for the last two places. LiveJasmin and Streamate limit nudity in free chat, so each needs hours of its own. One show can go to the other eight, though Flirt4Free doesn’t say yes or no.</p>
+  <ol class="ten">/*SIGNINS*/</ol>
+  <p class="src">Visits: Similarweb’s estimates for October 2026, each site counted together with its sister sites and white labels. Watching at once: each site’s own public room list, added up once on 23 December 2026 at 13:56 UTC. Sites count in their own ways, and CAM4’s list may be cut short, so read it as an order. Real shows: HALO’s own show record, read on 22 December 2026. Nine of the ten Chaturbate shows, and all shows on the other sites, ran on HALO’s older system, by one creator. Each site’s rules: its own pages, or the guide we name, read between 4 and 24 December 2026.</p>
+</section>
+
+<section class="wrap" id="adds">
+  <h2>The first three bring /*P3*/ of every 100 visits</h2>
+  <p class="lead">Each column is all the sign-ins so far. The pink part is what the new one adds. The last five together add /*PLAST*/.</p>
+  <ol class="climb">/*CLIMB*/</ol>
+  <div class="care">
+    <div><b>Big doesn’t mean busy</b><p>Stripchat gets more than twice as many visits as Chaturbate. But when we counted, Chaturbate had twice as many people watching.</p></div>
+    <div><b>Visits are to the whole site, not to her room</b><p>Someone who comes 20 times in a month counts 20 times. The number shows how big the street is, not how many people walk into her shop.</p></div>
+    <div><b>More sites may split her attention</b><p><a href="https://wiki.myfreecams.com/wiki/Rules_for_Models">MyFreeCams</a> and <a href="https://livejasminwiki.com/traffic-guide/">a guide for LiveJasmin’s models</a> both warn about it. Nobody at HALO has measured it yet. It is the first thing to check when a second site goes on.</p></div>
+    <div><b>Ten is close to the ceiling</b><p>The ten biggest of all would reach /*PBEST*/ of every 100 visits, and the twenty biggest /*P20*/. After that it is mostly very small sites.</p></div>
+  </div>
+  <p class="src">As a share of the /*BILLION*/ billion visits in October 2026 that Similarweb shows for our /*NCAM*/ cam sites. /*NOFIG*/ of them, mostly small ones, have no figure.</p>
 </section>
 
 <section class="wrap" id="free">
-  <h2>One login opens more doors</h2>
-  <p class="lead">Some sites show the same rooms under another address. She is in the same room, with no extra login and no extra video. We checked: /*NFREE*/ addresses come free with the four sites in the picture.</p>
-  <div class="two">
-    <div><h3>Sister site</h3><p>Has the same owner as the main site, or is its partner.</p></div>
-    <div><h3>White label</h3><p>Somebody else’s address, showing the main site’s rooms.</p></div>
+  <h2>/*NEXTRA*/ extra sites, no extra sign-in</h2>
+  <p class="lead">Each sign-in belongs to a network of addresses that run on the main site. Where they show its rooms, fans see her there too, with no extra login and no extra video.</p>
+  <div class="split">
+    <div class="defs">
+      <div><h3>Sister site</h3><p>The same owner as the main site, or a partner. xHamsterLive and SuperChatLive are Stripchat’s.</p></div>
+      <div><h3>White label</h3><p>Somebody else’s address and logo, with the main site’s rooms inside. A big porn site often has one.</p></div>
+      <div><h3>What we saw when we opened them</h3><p>/*SAME*/ of the /*NEXTRA*/ show the same rooms as their main site. We checked that on 24 December, and in our own test shows for xHamsterLive and SuperChatLive. /*RUNS*/ more load from the main site, but we could not match the rooms. /*SENDS*/ just send people on to it, and /*LISTED*/ we could not confirm.</p></div>
+      <div><h3>Two things to watch</h3><p>On Chaturbate she can take herself off these sites, from HALO. And if she blocks a country, we still have to check that each extra site blocks it too.</p></div>
+    </div>
+    <div><h3>The twelve biggest</h3><ul class="big">/*BIG*/</ul></div>
   </div>
-  <ul class="doors">/*DOORS*/</ul>
-  <p class="src">Checked on 24 December 2026: we opened each address and compared its first rooms with the main site’s at the same moment. xHamsterLive and SuperChatLive didn’t open for us, so for those we go by our test shows of 1 and 2 December. The small numbers are visits in October 2026, by Similarweb. The other networks work the same way, and are in the list below.</p>
-  <p class="src">On Chaturbate she can take herself off these sites, from HALO. If she blocks a country there, we still have to check that each of them blocks it too.</p>
+  <p class="src">Visits in October 2026, by Similarweb. xHamsterLive and SuperChatLive didn’t open for us on 24 December, so for those we go by our own test shows of 1 and 2 December.</p>
 </section>
 
-<section id="all">
+<section class="wrap" id="bench">
+  <h2>Next in line</h2>
+  <p class="lead">If Streamate or XLoveCam doesn’t fit a creator, one of these can take the place.</p>
+  <ul class="bench">/*BENCH*/</ul>
+  <p class="src">Visits and countries: Similarweb, October 2026. What each site takes: its own help pages and guides, read on 22 December 2026.</p>
+</section>
+
+<section class="all" id="all">
   <div class="wrap">
-    <h2>Every cam site we know</h2>
-    <p class="lead">/*NCAM*/ sites. /*NGROUPED*/ of them belong to /*NNET*/ networks. We added the 16 fan sites that can go live, such as OnlyFans and Fansly.</p>
+    <h2>All /*NALL*/ live sites we know</h2>
+    <p class="lead">/*NCAM*/ cam sites, /*NFANS*/ fan sites that can go live, and /*NPLANET*/ other places in the world to go live, from YouTube to live shopping in China.</p>
   </div>
   <div class="find"><div class="wrap" role="group" aria-label="Find a site">
     <input type="search" placeholder="Find a site" aria-label="Find a site" autocomplete="off">
@@ -209,7 +246,7 @@ footer p{max-width:90ch;text-wrap:pretty}footer p+p{margin-top:8px}
   <div class="wrap">
     /*GROUPS*/
     <p class="nothing" hidden>No site with that name in our list.</p>
-    <p class="src">From HALO’s own site list, read on 22 December 2026. The number is Similarweb’s estimate of visits in October 2026, for the whole site. “Not measured” means we found no figure. On 24 December 2026 we tried all /*NFRONT*/ sister sites and white labels: /*NSAME*/ show the same rooms as their main site, and 7 didn’t open for us.</p>
+    <p class="src">From HALO’s own site lists, read on 22 December 2026, with 30 cam sites added on 24 December. Closed sites are left out, or say so. The number is Similarweb’s estimate of visits in October 2026, for the whole site and not only its live part. “Not measured” means we found no figure. The cam sites fall into /*NNET*/ networks, and the rest stand on their own.</p>
   </div>
 </section>
 
@@ -218,7 +255,7 @@ footer p{max-width:90ch;text-wrap:pretty}footer p+p{margin-top:8px}
   <ol class="steps">/*STEPS*/</ol>
   <h3 class="sub">When one site fails</h3>
   <div class="fails">
-    <div><b>What we saw in December</b><p>In 7 of the 8 shows on several sites, at least one site didn’t come on. In all 7, two or more others came on and stayed on.</p></div>
+    <div><b>What we saw in December</b><p>In 7 of our 8 test shows on several sites, at least one site didn’t come on. In all 7, two or more others came on and stayed on.</p></div>
     <div><b>Today</b><p>One site, so nothing else can fail with it. If her picture drops, HALO tries to bring it back.</p></div>
     <div><b>Planned</b><p>Each site gets its own lane. One that fails tries a few times, then drops out and says so. It can’t slow or stop Chaturbate.</p></div>
   </div>
@@ -236,20 +273,25 @@ footer p{max-width:90ch;text-wrap:pretty}footer p+p{margin-top:8px}
 </div></footer>
 <script>
 const box = document.querySelector('.find input'), btns = [...document.querySelectorAll('.find button')], say = document.querySelector('.find p')
-const groups = [...document.querySelectorAll('details')], rows = [...document.querySelectorAll('.sites li')]
+const groups = [...document.querySelectorAll('.all details')], rows = [...document.querySelectorAll('.sites li')]
 const opened = new Set()
 let only = ''
 function look() {
   const q = box.value.trim().toLowerCase(), on = q !== '' || only !== ''
   let n = 0
-  for (const r of rows) { r.hidden = !((q === '' || r.dataset.q.includes(q)) && (only === '' || r.dataset.t.includes(only))); n += !r.hidden }
+  for (const r of rows) { r.hidden = !((q === '' || r.dataset.q.includes(q)) && (only === '' || r.dataset.t.split(' ').includes(only))); n += !r.hidden }
   for (const g of groups) { g.hidden = !g.querySelector('.sites li:not([hidden])'); g.open = on ? !g.hidden : opened.has(g) }
   say.textContent = on ? n + (n === 1 ? ' site' : ' sites') : ''
   document.querySelector('.nothing').hidden = n > 0
 }
+function pick(v) { only = v; for (const o of btns) o.setAttribute('aria-pressed', String(o.value === v)); look() }
 for (const g of groups) g.querySelector('summary').addEventListener('click', () => { if (box.value.trim() === '' && only === '') g.open ? opened.delete(g) : opened.add(g) })
 box.addEventListener('input', look)
-for (const b of btns) b.addEventListener('click', () => { only = b.value; for (const o of btns) o.setAttribute('aria-pressed', String(o === b)); look() })
+for (const b of btns) b.addEventListener('click', () => pick(b.value))
+for (const l of document.querySelectorAll('.names')) l.addEventListener('click', e => {
+  const g = document.querySelector(l.getAttribute('href'))
+  e.preventDefault(); box.value = ''; opened.add(g); pick(''); g.scrollIntoView(); g.querySelector('summary').focus({ preventScroll: true })
+})
 </script>
 </body>
 </html>

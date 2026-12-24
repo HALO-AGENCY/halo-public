@@ -1,2273 +1,337 @@
 [
-{
-"n": "Stripchat",
-"d": "stripchat.com",
-"g": "stripchat",
-"k": "parent",
-"v": 768000000
-},
-{
-"n": "Chaturbate",
-"d": "chaturbate.com",
-"g": "chaturbate",
-"k": "parent",
-"v": 402700000
-},
-{
-"n": "LiveJasmin",
-"d": "livejasmin.com",
-"g": "livejasmin",
-"k": "parent",
-"v": 212300000
-},
-{
-"n": "BongaCams",
-"d": "bongacams.com",
-"g": "bongacams",
-"k": "parent",
-"v": 67000000
-},
-{
-"n": "Cam4",
-"d": "cam4.com",
-"g": "cam4",
-"k": "parent",
-"v": 31400000
-},
-{
-"n": "CamSoda",
-"d": "camsoda.com",
-"g": "camsoda",
-"k": "parent",
-"v": 21200000
-},
-{
-"n": "Flirt4Free",
-"d": "flirt4free.com",
-"g": "flirt4free",
-"k": "parent",
-"v": 4400000
-},
-{
-"n": "Streamate",
-"d": "streamate.com",
-"g": "streamate",
-"k": "parent",
-"v": 4000000
-},
-{
-"n": "DXLive",
-"d": "dxlive.com",
-"g": "dxlive",
-"k": "parent",
-"v": 3500000
-},
-{
-"n": "XLoveCam",
-"d": "xlovecam.com",
-"g": "xlovecam",
-"k": "parent",
-"v": 2700000
-},
-{
-"n": "Cams.com",
-"d": "cams.com",
-"g": "cams",
-"k": "parent",
-"v": 1400000
-},
-{
-"n": "XCams",
-"d": "xcams.com",
-"g": "xcams",
-"k": "parent",
-"v": 986100
-},
-{
-"n": "OnlyFans live",
-"d": "onlyfans.com",
-"g": "fans",
-"k": "own",
-"v": 364300000
-},
-{
-"n": "SuperChatLive",
-"d": "superchatlive.com",
-"g": "stripchat",
-"k": "sister",
-"v": 189700000,
-"c": "same"
-},
-{
-"n": "xHamsterLive",
-"d": "xhamsterlive.com",
-"g": "stripchat",
-"k": "sister",
-"v": 145000000,
-"c": "same"
-},
-{
-"n": "Patreon Live",
-"d": "patreon.com",
-"g": "fans",
-"k": "own",
-"v": 141000000
-},
-{
-"n": "Camera Prive",
-"d": "cameraprive.com",
-"g": "own",
-"k": "own",
-"v": 39400000
-},
-{
-"n": "Fansly Live",
-"d": "fansly.com",
-"g": "fans",
-"k": "own",
-"v": 38900000
-},
-{
-"n": "Jerkmate",
-"d": "jerkmate.com",
-"g": "streamate",
-"k": "sister",
-"v": 31600000,
-"c": "runs"
-},
-{
-"n": "Privacy",
-"d": "privacy.com.br",
-"g": "fans",
-"k": "own",
-"v": 28200000
-},
-{
-"n": "MyFreeCams",
-"d": "myfreecams.com",
-"g": "own",
-"k": "own",
-"v": 24300000
-},
-{
-"n": "Fanvue",
-"d": "fanvue.com",
-"g": "fans",
-"k": "own",
-"v": 23700000
-},
-{
-"n": "Boosty",
-"d": "boosty.to",
-"g": "fans",
-"k": "own",
-"v": 23500000
-},
-{
-"n": "MYM.fans",
-"d": "mym.fans",
-"g": "fans",
-"k": "own",
-"v": 23200000
-},
-{
-"n": "AdultWork",
-"d": "adultwork.com",
-"g": "own",
-"k": "own",
-"v": 22900000
-},
-{
-"n": "ManyVids (MV Live)",
-"d": "manyvids.com",
-"g": "own",
-"k": "own",
-"v": 16900000
-},
-{
-"n": "Amateur.tv",
-"d": "amateur.tv",
-"g": "own",
-"k": "own",
-"v": 11000000
-},
-{
-"n": "xvlivecams.com",
-"d": "xvlivecams.com",
-"g": "chaturbate",
-"k": "label",
-"v": 9500000,
-"c": "same"
-},
-{
-"n": "LoyalFans",
-"d": "loyalfans.com",
-"g": "fans",
-"k": "own",
-"v": 9200000
-},
-{
-"n": "Flingster",
-"d": "flingster.com",
-"g": "own",
-"k": "own",
-"v": 8200000
-},
-{
-"n": "Slushy",
-"d": "",
-"g": "apps",
-"k": "own",
-"v": 7700000
-},
-{
-"n": "ShowUp.tv",
-"d": "showup.tv",
-"g": "own",
-"k": "own",
-"v": 7100000
-},
-{
-"n": "SinParty",
-"d": "sinparty.com",
-"g": "own",
-"k": "own",
-"v": 6200000
-},
-{
-"n": "FC2 Live",
-"d": "live.fc2.com",
-"g": "own",
-"k": "own",
-"v": 6100000
-},
-{
-"n": "SWAG",
-"d": "swag.live",
-"g": "own",
-"k": "own",
-"v": 5200000
-},
-{
-"n": "MyDirtyHobby",
-"d": "mydirtyhobby.com",
-"g": "own",
-"k": "own",
-"v": 5100000
-},
-{
-"n": "DirtyRoulette",
-"d": "dirtyroulette.com",
-"g": "own",
-"k": "own",
-"v": 4500000
-},
-{
-"n": "xnxx-livecams.com",
-"d": "xnxx-livecams.com",
-"g": "chaturbate",
-"k": "label",
-"v": 4500000,
-"c": "same"
-},
-{
-"n": "Camster",
-"d": "camster.com",
-"g": "flirt4free",
-"k": "sister",
-"v": 3800000,
-"c": "same"
-},
-{
-"n": "SexLikeReal Live",
-"d": "sexlikereal.com",
-"g": "fans",
-"k": "own",
-"v": 3700000
-},
-{
-"n": "FanCentro",
-"d": "fancentro.com",
-"g": "fans",
-"k": "own",
-"v": 3600000
-},
-{
-"n": "Fanfix 1:1 Livestreams",
-"d": "fanfix.io",
-"g": "fans",
-"k": "own",
-"v": 3500000
-},
-{
-"n": "Webcamsex.nl",
-"d": "webcamsex.nl",
-"g": "xcams",
-"k": "label",
-"v": 3100000,
-"c": "runs"
-},
-{
-"n": "LiveSex.com",
-"d": "livesex.com",
-"g": "livejasmin",
-"k": "label",
-"v": 2800000,
-"c": "runs"
-},
-{
-"n": "Passes Livestream",
-"d": "passes.com",
-"g": "fans",
-"k": "own",
-"v": 2200000
-},
-{
-"n": "Madam Live",
-"d": "madamlive.tv",
-"g": "own",
-"k": "own",
-"v": 2000000
-},
-{
-"n": "rgcams.com",
-"d": "rgcams.com",
-"g": "streamate",
-"k": "label",
-"v": 1900000,
-"c": "runs"
-},
-{
-"n": "J-Live",
-"d": "j-live.tv",
-"g": "own",
-"k": "own",
-"v": 1700000
-},
-{
-"n": "LuckyCrush",
-"d": "luckycrush.com",
-"g": "own",
-"k": "own",
-"v": 1700000
-},
-{
-"n": "NudeLive",
-"d": "nudelive.com",
-"g": "own",
-"k": "own",
-"v": 1600000
-},
-{
-"n": "Big7",
-"d": "big7.com",
-"g": "own",
-"k": "own",
-"v": 1500000
-},
-{
-"n": "Chatpia",
-"d": "chatpia.jp",
-"g": "own",
-"k": "own",
-"v": 1500000
-},
-{
-"n": "Chamet",
-"d": "",
-"g": "apps",
-"k": "own",
-"v": 1400000
-},
-{
-"n": "TransVideoChat",
-"d": "transvideochat.tv",
-"g": "own",
-"k": "own",
-"v": 1400000
-},
-{
-"n": "VISIT-X",
-"d": "visit-x.net",
-"g": "own",
-"k": "own",
-"v": 1400000
-},
-{
-"n": "Fox Video Chat",
-"d": "foxvideochat.com",
-"g": "own",
-"k": "own",
-"v": 1300000
-},
-{
-"n": "Stripchat VR (vr.stripchat.com)",
-"d": "vr.stripchat.com",
-"g": "stripchat",
-"k": "label",
-"v": 1200000,
-"c": "runs"
-},
-{
-"n": "Angel Live",
-"d": "angel-live.com",
-"g": "own",
-"k": "own",
-"v": 1100000
-},
-{
-"n": "Camsaovivo",
-"d": "camsaovivo.com",
-"g": "streamate",
-"k": "sister",
-"v": 1100000,
-"c": "runs"
-},
-{
-"n": "sex4tokens.com",
-"d": "sex4tokens.com",
-"g": "chaturbate",
-"k": "label",
-"v": 1100000,
-"c": "same"
-},
-{
-"n": "SuperChat.live",
-"d": "superchat.live",
-"g": "stripchat",
-"k": "label",
-"v": 941800,
-"c": "runs"
-},
-{
-"n": "Xtease",
-"d": "xtease.com",
-"g": "stripchat",
-"k": "label",
-"v": 908500,
-"c": "runs"
-},
-{
-"n": "LivU",
-"d": "",
-"g": "apps",
-"k": "own",
-"v": 830900
-},
-{
-"n": "Livede55",
-"d": "livede55.com",
-"g": "own",
-"k": "own",
-"v": 819700
-},
-{
-"n": "SkyPrivate",
-"d": "skyprivate.com",
-"g": "own",
-"k": "own",
-"v": 766500
-},
-{
-"n": "VI-VO（ビーボ）",
-"d": "vi-vo.link",
-"g": "apps",
-"k": "own",
-"v": 722900
-},
-{
-"n": "Runetki",
-"d": "runetki.com",
-"g": "bongacams",
-"k": "sister",
-"v": 695100,
-"c": "runs"
-},
-{
-"n": "WHO (Who App)",
-"d": "whoapp.live",
-"g": "apps",
-"k": "own",
-"v": 633700
-},
-{
-"n": "Videochatmix",
-"d": "videochatmix.com",
-"g": "own",
-"k": "own",
-"v": 588900
-},
-{
-"n": "ImLive",
-"d": "imlive.com",
-"g": "own",
-"k": "own",
-"v": 515100
-},
-{
-"n": "Flirtbate",
-"d": "flirtbate.com",
-"g": "own",
-"k": "own",
-"v": 478700
-},
-{
-"n": "Camonster",
-"d": "camonster.com",
-"g": "streamate",
-"k": "label",
-"v": 469100,
-"c": "runs"
-},
-{
-"n": "ONnow",
-"d": "onnowplay.com",
-"g": "fans",
-"k": "own",
-"v": 420500
-},
-{
-"n": "Holla",
-"d": "",
-"g": "apps",
-"k": "own",
-"v": 413200
-},
-{
-"n": "SakuraLive",
-"d": "sakuralive.com",
-"g": "dxlive",
-"k": "sister",
-"v": 310700,
-"c": "listed"
-},
-{
-"n": "Finsta",
-"d": "",
-"g": "apps",
-"k": "own",
-"v": 292100
-},
-{
-"n": "pornhdmate.com",
-"d": "pornhdmate.com",
-"g": "stripchat",
-"k": "label",
-"v": 286000,
-"c": "sends"
-},
-{
-"n": "camrabbit.com",
-"d": "camrabbit.com",
-"g": "livejasmin",
-"k": "label",
-"v": 278200,
-"c": "same"
-},
-{
-"n": "Naked.com",
-"d": "naked.com",
-"g": "flirt4free",
-"k": "sister",
-"v": 272700,
-"c": "same"
-},
-{
-"n": "CamContacts",
-"d": "camcontacts.com",
-"g": "own",
-"k": "own",
-"v": 271600
-},
-{
-"n": "PrivateCams",
-"d": "privatecams.com",
-"g": "chaturbate",
-"k": "label",
-"v": 254100,
-"c": "same"
-},
-{
-"n": "クレア (Crea, モバイルライブチャット クレア)",
-"d": "crea-tv.jp",
-"g": "own",
-"k": "own",
-"v": 244900
-},
-{
-"n": "xvcams.com",
-"d": "xvcams.com",
-"g": "flirt4free",
-"k": "label",
-"v": 226200,
-"c": "same"
-},
-{
-"n": "cam7.com",
-"d": "cam7.com",
-"g": "chaturbate",
-"k": "label",
-"v": 221100,
-"c": "same"
-},
-{
-"n": "グラン (Gran, 人妻ライブチャット グラン)",
-"d": "gran-tv.jp",
-"g": "own",
-"k": "own",
-"v": 207000
-},
-{
-"n": "livebazoocam.com",
-"d": "livebazoocam.com",
-"g": "xlovecam",
-"k": "label",
-"v": 191500,
-"c": "same"
-},
-{
-"n": "camrizz.com",
-"d": "camrizz.com",
-"g": "chaturbate",
-"k": "label",
-"v": 183000,
-"c": "same"
-},
-{
-"n": "VRSpy",
-"d": "vrspy.com",
-"g": "own",
-"k": "own",
-"v": 148500
-},
-{
-"n": "Slutroulette",
-"d": "slutroulette.com",
-"g": "streamate",
-"k": "sister",
-"v": 143500,
-"c": "runs"
-},
-{
-"n": "RoyalCams",
-"d": "royalcams.com",
-"g": "bongacams",
-"k": "sister",
-"v": 142400,
-"c": "listed"
-},
-{
-"n": "Oranum",
-"d": "oranum.com",
-"g": "livejasmin",
-"k": "sister",
-"v": 142300,
-"c": "runs"
-},
-{
-"n": "MyWebcamRoom",
-"d": "mywebcamroom.com",
-"g": "stripchat",
-"k": "sister",
-"v": 119400,
-"c": "runs"
-},
-{
-"n": "chaturbate.eu",
-"d": "chaturbate.eu",
-"g": "chaturbate",
-"k": "label",
-"v": 114200,
-"c": "sends"
-},
-{
-"n": "RusCams",
-"d": "ruscams.com",
-"g": "bongacams",
-"k": "sister",
-"v": 113200,
-"c": "runs"
-},
-{
-"n": "CamDudes",
-"d": "camdudes.com",
-"g": "own",
-"k": "own",
-"v": 113100
-},
-{
-"n": "camdolls.com",
-"d": "camdolls.com",
-"g": "flirt4free",
-"k": "label",
-"v": 110700,
-"c": "same"
-},
-{
-"n": "ガールズチャット (Girls Chat)",
-"d": "girls-chat.tv",
-"g": "apps",
-"k": "own",
-"v": 107400
-},
-{
-"n": "Smotri",
-"d": "smotri.com",
-"g": "bongacams",
-"k": "sister",
-"v": 96100,
-"c": "runs"
-},
-{
-"n": "Streamray",
-"d": "streamray.com",
-"g": "cams",
-"k": "sister",
-"v": 93700,
-"c": "runs"
-},
-{
-"n": "EuroLive",
-"d": "eurolive.com",
-"g": "bongacams",
-"k": "sister",
-"v": 92100,
-"c": "runs"
-},
-{
-"n": "Babestation Cams",
-"d": "babestationcams.com",
-"g": "own",
-"k": "own",
-"v": 88800
-},
-{
-"n": "WebcamModels.com",
-"d": "webcammodels.com",
-"g": "own",
-"k": "own",
-"v": 84800
-},
-{
-"n": "LSL (lsl.com)",
-"d": "lsl.com",
-"g": "livejasmin",
-"k": "label",
-"v": 84000,
-"c": "same"
-},
-{
-"n": "Machelive (マシェライブ)",
-"d": "",
-"g": "apps",
-"k": "own",
-"v": 82400
-},
-{
-"n": "Voifull（ボイフル）",
-"d": "voifull.jp",
-"g": "apps",
-"k": "own",
-"v": 81200
-},
-{
-"n": "MyCams",
-"d": "mycams.com",
-"g": "livejasmin",
-"k": "sister",
-"v": 77900,
-"c": "runs"
-},
-{
-"n": "Sexcamly",
-"d": "sexcamly.com",
-"g": "chaturbate",
-"k": "label",
-"v": 76700,
-"c": "same"
-},
-{
-"n": "MatureCams",
-"d": "maturecams.com",
-"g": "own",
-"k": "own",
-"v": 73300
-},
-{
-"n": "rmlivecams.com",
-"d": "rmlivecams.com",
-"g": "flirt4free",
-"k": "label",
-"v": 72600,
-"c": "same"
-},
-{
-"n": "VanaChat",
-"d": "vanachat.me",
-"g": "apps",
-"k": "own",
-"v": 66500
-},
-{
-"n": "FunDorado",
-"d": "fundorado.de",
-"g": "own",
-"k": "own",
-"v": 64000
-},
-{
-"n": "livenude.xxx",
-"d": "livenude.xxx",
-"g": "chaturbate",
-"k": "label",
-"v": 63500,
-"c": "same"
-},
-{
-"n": "vfreecams.com",
-"d": "vfreecams.com",
-"g": "chaturbate",
-"k": "label",
-"v": 57900,
-"c": "same"
-},
-{
-"n": "SweepSex",
-"d": "sweepsex.com",
-"g": "chaturbate",
-"k": "label",
-"v": 53200,
-"c": "runs"
-},
-{
-"n": "CameraBoys",
-"d": "cameraboys.com",
-"g": "livejasmin",
-"k": "sister",
-"v": 51400,
-"c": "same"
-},
-{
-"n": "RabbitsCams",
-"d": "rabbitscams.com",
-"g": "own",
-"k": "own",
-"v": 48000
-},
-{
-"n": "BuzzStar",
-"d": "",
-"g": "apps",
-"k": "own",
-"v": 47600
-},
-{
-"n": "sex.co.it",
-"d": "sex.co.it",
-"g": "chaturbate",
-"k": "label",
-"v": 47400,
-"c": "runs"
-},
-{
-"n": "camwithher.com",
-"d": "camwithher.com",
-"g": "camsoda",
-"k": "label",
-"v": 47200,
-"c": "same"
-},
-{
-"n": "JerkFriends",
-"d": "jerkfriends.com",
-"g": "own",
-"k": "own",
-"v": 46100
-},
-{
-"n": "BeeChat",
-"d": "beechat.cc",
-"g": "apps",
-"k": "own",
-"v": 45100
-},
-{
-"n": "XModels (XCams-Models)",
-"d": "xmodels.com",
-"g": "xcams",
-"k": "sister",
-"v": 42900,
-"c": "runs"
-},
-{
-"n": "IsLive.nl",
-"d": "islive.nl",
-"g": "own",
-"k": "own",
-"v": 40600
-},
-{
-"n": "DreamCam",
-"d": "dreamcam.com",
-"g": "own",
-"k": "own",
-"v": 35800
-},
-{
-"n": "ZeeChat",
-"d": "zeechat.net",
-"g": "apps",
-"k": "own",
-"v": 34900
-},
-{
-"n": "Sex.cam",
-"d": "sex.cam",
-"g": "xlovecam",
-"k": "label",
-"v": 33000,
-"c": "same"
-},
-{
-"n": "Peach Video Chat",
-"d": "",
-"g": "apps",
-"k": "own",
-"v": 30500
-},
-{
-"n": "camspacelive.com",
-"d": "camspacelive.com",
-"g": "flirt4free",
-"k": "label",
-"v": 30400,
-"c": "sends"
-},
-{
-"n": "leakedcam.fans",
-"d": "leakedcam.fans",
-"g": "chaturbate",
-"k": "label",
-"v": 29600,
-"c": "same"
-},
-{
-"n": "KinkLive",
-"d": "kinklive.com",
-"g": "flirt4free",
-"k": "label",
-"v": 26800,
-"c": "same"
-},
-{
-"n": "LivePrivates",
-"d": "liveprivates.com",
-"g": "livejasmin",
-"k": "sister",
-"v": 25300,
-"c": "same"
-},
-{
-"n": "Sexcams.at",
-"d": "sexcams.at",
-"g": "own",
-"k": "own",
-"v": 24300
-},
-{
-"n": "Cherry.tv",
-"d": "cherry.tv",
-"g": "own",
-"k": "own",
-"v": 20300
-},
-{
-"n": "19 Love Me",
-"d": "",
-"g": "apps",
-"k": "own",
-"v": 20200
-},
-{
-"n": "PinkPalace",
-"d": "pinkpalace.tv",
-"g": "own",
-"k": "own",
-"v": 19100
-},
-{
-"n": "Joyourself",
-"d": "joyourself.com",
-"g": "livejasmin",
-"k": "sister",
-"v": 19000,
-"c": "same"
-},
-{
-"n": "camdirect.fr",
-"d": "camdirect.fr",
-"g": "xlovecam",
-"k": "label",
-"v": 17200,
-"c": "same"
-},
-{
-"n": "LiveChat.cz",
-"d": "livechat.cz",
-"g": "own",
-"k": "own",
-"v": 15500
-},
-{
-"n": "XloveGay",
-"d": "xlovegay.com",
-"g": "own",
-"k": "own",
-"v": 13800
-},
-{
-"n": "mhcams.com",
-"d": "mhcams.com",
-"g": "flirt4free",
-"k": "label",
-"v": 12300,
-"c": "same"
-},
-{
-"n": "LiveSexAsian",
-"d": "livesexasian.com",
-"g": "own",
-"k": "own",
-"v": 11400
-},
-{
-"n": "Sex.co.uk",
-"d": "sex.co.uk",
-"g": "cam4",
-"k": "label",
-"v": 11100,
-"c": "runs"
-},
-{
-"n": "sexcamly.xxx",
-"d": "sexcamly.xxx",
-"g": "xlovecam",
-"k": "label",
-"v": 11100,
-"c": "runs"
-},
-{
-"n": "CAM CRUSH",
-"d": "camcrush.com",
-"g": "own",
-"k": "own",
-"v": 10100
-},
-{
-"n": "MILF Cams",
-"d": "milfcams.com",
-"g": "own",
-"k": "own",
-"v": 10000
-},
-{
-"n": "TGirlCams",
-"d": "tgirlcams.com",
-"g": "own",
-"k": "own",
-"v": 9900
-},
-{
-"n": "JustForFans",
-"d": "justforfans.com",
-"g": "fans",
-"k": "own",
-"v": 9400
-},
-{
-"n": "Camversity",
-"d": "camversity.com",
-"g": "camsoda",
-"k": "sister",
-"v": 8700,
-"c": "same"
-},
-{
-"n": "bluecam.com",
-"d": "bluecam.com",
-"g": "chaturbate",
-"k": "label",
-"v": 8400,
-"c": "same"
-},
-{
-"n": "fallcams.com",
-"d": "fallcams.com",
-"g": "livejasmin",
-"k": "label",
-"v": 6100,
-"c": "same"
-},
-{
-"n": "CutiePie",
-"d": "cutipie.in",
-"g": "apps",
-"k": "own",
-"v": 5400
-},
-{
-"n": "camcity.live",
-"d": "camcity.live",
-"g": "flirt4free",
-"k": "label",
-"v": 4800,
-"c": "same"
-},
-{
-"n": "Titli App",
-"d": "titliapp.com",
-"g": "apps",
-"k": "own",
-"v": 4400
-},
-{
-"n": "HIYAK",
-"d": "",
-"g": "apps",
-"k": "own",
-"v": 4300
-},
-{
-"n": "CamFuze",
-"d": "camfuze.com",
-"g": "bongacams",
-"k": "sister",
-"v": 3800,
-"c": "runs"
-},
-{
-"n": "Migu Live Video Chat",
-"d": "",
-"g": "apps",
-"k": "own",
-"v": 3300
-},
-{
-"n": "Tumile",
-"d": "",
-"g": "apps",
-"k": "own",
-"v": 2800
-},
-{
-"n": "Kito Video Chat",
-"d": "",
-"g": "apps",
-"k": "own",
-"v": 2700
-},
-{
-"n": "Heya",
-"d": "",
-"g": "apps",
-"k": "own",
-"v": 2400
-},
-{
-"n": "Indo Live - Video Call & Chat",
-"d": "",
-"g": "apps",
-"k": "own",
-"v": 2400
-},
-{
-"n": "FindMyCams",
-"d": "findmycams.com",
-"g": "chaturbate",
-"k": "label",
-"v": 2200,
-"c": "same"
-},
-{
-"n": "Callplay",
-"d": "",
-"g": "apps",
-"k": "own",
-"v": 2100
-},
-{
-"n": "Sexlijnen.nl",
-"d": "sexlijnen.nl",
-"g": "apps",
-"k": "own",
-"v": 2100
-},
-{
-"n": "cam69.it",
-"d": "cam69.it",
-"g": "cam4",
-"k": "label",
-"v": 2000,
-"c": "runs"
-},
-{
-"n": "itscleolivecams.com",
-"d": "itscleolivecams.com",
-"g": "flirt4free",
-"k": "label",
-"v": 1600,
-"c": "same"
-},
-{
-"n": "Amore: Live Video Chat",
-"d": "",
-"g": "apps",
-"k": "own",
-"v": 1400
-},
-{
-"n": "BDSMWebcams.co.uk",
-"d": "bdsmwebcams.co.uk",
-"g": "own",
-"k": "own",
-"v": 1400
-},
-{
-"n": "Fangate",
-"d": "fangate.app",
-"g": "apps",
-"k": "own",
-"v": 1300
-},
-{
-"n": "pornluv.com",
-"d": "pornluv.com",
-"g": "camsoda",
-"k": "label",
-"v": 1300,
-"c": "same"
-},
-{
-"n": "GayCam.com",
-"d": "gaycam.com",
-"g": "own",
-"k": "own",
-"v": 1200
-},
-{
-"n": "leagueofcams.com",
-"d": "leagueofcams.com",
-"g": "chaturbate",
-"k": "label",
-"v": 1200,
-"c": "same"
-},
-{
-"n": "CamSite.me",
-"d": "camsite.me",
-"g": "own",
-"k": "own",
-"v": 1100
-},
-{
-"n": "Lashow.pl",
-"d": "lashow.pl",
-"g": "own",
-"k": "own",
-"v": 701
-},
-{
-"n": "Jewel Live",
-"d": "jewel-live.jp",
-"g": "own",
-"k": "own",
-"v": 643
-},
-{
-"n": "Cam4Men.com",
-"d": "cam4men.com",
-"g": "cam4",
-"k": "label",
-"v": 627,
-"c": "runs"
-},
-{
-"n": "Videochat-live",
-"d": "videochat-live.net",
-"g": "own",
-"k": "own",
-"v": 601
-},
-{
-"n": "TransWebcam",
-"d": "transwebcam.com",
-"g": "own",
-"k": "own",
-"v": 588
-},
-{
-"n": "FkdPanda",
-"d": "fkdpanda.com",
-"g": "cam4",
-"k": "label",
-"v": 565,
-"c": "runs"
-},
-{
-"n": "webcams.cx",
-"d": "webcams.cx",
-"g": "chaturbate",
-"k": "label",
-"v": 549,
-"c": "same"
-},
-{
-"n": "bestcam.net",
-"d": "bestcam.net",
-"g": "chaturbate",
-"k": "label",
-"v": 510,
-"c": "same"
-},
-{
-"n": "lonelycamgirls.com",
-"d": "lonelycamgirls.com",
-"g": "flirt4free",
-"k": "label",
-"v": 342,
-"c": "same"
-},
-{
-"n": "eagirls.com",
-"d": "eagirls.com",
-"g": "livejasmin",
-"k": "label",
-"v": 291,
-"c": "same"
-},
-{
-"n": "BDSMCams",
-"d": "bdsmcams.com",
-"g": "own",
-"k": "own",
-"v": 279
-},
-{
-"n": "camarena.live",
-"d": "camarena.live",
-"g": "flirt4free",
-"k": "label",
-"v": 233,
-"c": "same"
-},
-{
-"n": "ShemaleCams",
-"d": "shemalecams.com",
-"g": "own",
-"k": "own",
-"v": 233
-},
-{
-"n": "camdaddy.live",
-"d": "camdaddy.live",
-"g": "flirt4free",
-"k": "label",
-"v": 163,
-"c": "same"
-},
-{
-"n": "AdmireMe",
-"d": "admireme.com",
-"g": "fans",
-"k": "own",
-"v": 144
-},
-{
-"n": "TrannyCams",
-"d": "trannycams.com",
-"g": "own",
-"k": "own",
-"v": 139
-},
-{
-"n": "FetishChat",
-"d": "fetishchat.com",
-"g": "own",
-"k": "own",
-"v": 138
-},
-{
-"n": "gaycams.org",
-"d": "gaycams.org",
-"g": "flirt4free",
-"k": "label",
-"v": 70,
-"c": "same"
-},
-{
-"n": "playgirllivecams.com",
-"d": "playgirllivecams.com",
-"g": "flirt4free",
-"k": "label",
-"v": 70,
-"c": "same"
-},
-{
-"n": "Sexchat.se",
-"d": "sexchat.se",
-"g": "own",
-"k": "own",
-"v": 19
-},
-{
-"n": "18Eighteen Chat",
-"d": "18eighteenchat.com",
-"g": "own",
-"k": "own",
-"v": null
-},
-{
-"n": "AdultCamsUK",
-"d": "adultcamsuk.com",
-"g": "xcams",
-"k": "sister",
-"v": null,
-"c": "runs"
-},
-{
-"n": "adultzonecams.com",
-"d": "adultzonecams.com",
-"g": "livejasmin",
-"k": "label",
-"v": null,
-"c": "same"
-},
-{
-"n": "BBW Passion",
-"d": "bbw-passion.com",
-"g": "cam4",
-"k": "label",
-"v": null,
-"c": "runs"
-},
-{
-"n": "BDSM Live",
-"d": "bdsmlive.com",
-"g": "own",
-"k": "own",
-"v": null
-},
-{
-"n": "bdsmlivewebcam.com",
-"d": "bdsmlivewebcam.com",
-"g": "flirt4free",
-"k": "label",
-"v": null,
-"c": "same"
-},
-{
-"n": "bestcamspace.com",
-"d": "bestcamspace.com",
-"g": "flirt4free",
-"k": "label",
-"v": null,
-"c": "sends"
-},
-{
-"n": "BimBim",
-"d": "bimbim.com",
-"g": "own",
-"k": "own",
-"v": null
-},
-{
-"n": "BlackSnake",
-"d": "blacksnake.com",
-"g": "cam4",
-"k": "label",
-"v": null,
-"c": "runs"
-},
-{
-"n": "bodybuildercams.com",
-"d": "bodybuildercams.com",
-"g": "flirt4free",
-"k": "label",
-"v": null,
-"c": "same"
-},
-{
-"n": "BoyCams",
-"d": "boycams.com",
-"g": "own",
-"k": "own",
-"v": null
-},
-{
-"n": "Boys Cams",
-"d": "boyscams.com",
-"g": "own",
-"k": "own",
-"v": null
-},
-{
-"n": "cam-girl.com",
-"d": "cam-girl.com",
-"g": "livejasmin",
-"k": "label",
-"v": null,
-"c": "same"
-},
-{
-"n": "camcentral.live",
-"d": "camcentral.live",
-"g": "flirt4free",
-"k": "label",
-"v": null,
-"c": "same"
-},
-{
-"n": "camconnections.live",
-"d": "camconnections.live",
-"g": "flirt4free",
-"k": "label",
-"v": null,
-"c": "same"
-},
-{
-"n": "camhits.org",
-"d": "camhits.org",
-"g": "livejasmin",
-"k": "label",
-"v": null,
-"c": "same"
-},
-{
-"n": "camlobby.net",
-"d": "camlobby.net",
-"g": "livejasmin",
-"k": "label",
-"v": null,
-"c": "same"
-},
-{
-"n": "Camplace",
-"d": "camplace.com",
-"g": "own",
-"k": "own",
-"v": null
-},
-{
-"n": "camplay.live",
-"d": "camplay.live",
-"g": "chaturbate",
-"k": "label",
-"v": null,
-"c": "same"
-},
-{
-"n": "camquery.com",
-"d": "camquery.com",
-"g": "livejasmin",
-"k": "label",
-"v": null,
-"c": "same"
-},
-{
-"n": "camsexcity.com",
-"d": "camsexcity.com",
-"g": "xcams",
-"k": "label",
-"v": null,
-"c": "runs"
-},
-{
-"n": "CamSexe",
-"d": "camsexe.fr",
-"g": "own",
-"k": "own",
-"v": null
-},
-{
-"n": "camsoda1.com",
-"d": "camsoda1.com",
-"g": "camsoda",
-"k": "label",
-"v": null,
-"c": "sends"
-},
-{
-"n": "camsporno.com",
-"d": "camsporno.com",
-"g": "livejasmin",
-"k": "label",
-"v": null,
-"c": "listed"
-},
-{
-"n": "camsweets.com",
-"d": "camsweets.com",
-"g": "xcams",
-"k": "label",
-"v": null,
-"c": "runs"
-},
-{
-"n": "camtrue.com",
-"d": "camtrue.com",
-"g": "livejasmin",
-"k": "label",
-"v": null,
-"c": "same"
-},
-{
-"n": "camw.com",
-"d": "camw.com",
-"g": "livejasmin",
-"k": "label",
-"v": null,
-"c": "same"
-},
-{
-"n": "Chat Random & Live Video Call",
-"d": "",
-"g": "apps",
-"k": "own",
-"v": null
-},
-{
-"n": "ChatUp Live Video Chat",
-"d": "",
-"g": "apps",
-"k": "own",
-"v": null
-},
-{
-"n": "Cholapin",
-"d": "cholapin.fr",
-"g": "cam4",
-"k": "label",
-"v": null,
-"c": "runs"
-},
-{
-"n": "clovercams.com",
-"d": "clovercams.com",
-"g": "chaturbate",
-"k": "label",
-"v": null,
-"c": "same"
-},
-{
-"n": "Cochon Coquin",
-"d": "cochoncoquin.com",
-"g": "cam4",
-"k": "label",
-"v": null,
-"c": "runs"
-},
-{
-"n": "CouplesCams",
-"d": "couplescams.com",
-"g": "own",
-"k": "own",
-"v": null
-},
-{
-"n": "cum2cammodels.com",
-"d": "cum2cammodels.com",
-"g": "livejasmin",
-"k": "label",
-"v": null,
-"c": "same"
-},
-{
-"n": "Cumlust",
-"d": "",
-"g": "own",
-"k": "own",
-"v": null
-},
-{
-"n": "CyberLove Live",
-"d": "cyberlove.live",
-"g": "cam4",
-"k": "label",
-"v": null,
-"c": "runs"
-},
-{
-"n": "dirtylivesex.net",
-"d": "dirtylivesex.net",
-"g": "chaturbate",
-"k": "label",
-"v": null,
-"c": "sends"
-},
-{
-"n": "DreamLike Video Chat",
-"d": "",
-"g": "apps",
-"k": "own",
-"v": null
-},
-{
-"n": "easywebcamsex.com",
-"d": "easywebcamsex.com",
-"g": "xcams",
-"k": "label",
-"v": null,
-"c": "runs"
-},
-{
-"n": "eroticacams.com",
-"d": "eroticacams.com",
-"g": "xcams",
-"k": "label",
-"v": null,
-"c": "same"
-},
-{
-"n": "eurocamgirls.com",
-"d": "eurocamgirls.com",
-"g": "xcams",
-"k": "label",
-"v": null,
-"c": "runs"
-},
-{
-"n": "Fanhouse",
-"d": "",
-"g": "fans",
-"k": "own",
-"v": null
-},
-{
-"n": "FANZAライブチャット",
-"d": "fanzalive.jp",
-"g": "own",
-"k": "own",
-"v": null
-},
-{
-"n": "Film Sexe",
-"d": "film-sexe.fr",
-"g": "cam4",
-"k": "label",
-"v": null,
-"c": "runs"
-},
-{
-"n": "flirtlocalchat.com",
-"d": "flirtlocalchat.com",
-"g": "flirt4free",
-"k": "label",
-"v": null,
-"c": "same"
-},
-{
-"n": "FLIXX",
-"d": "",
-"g": "apps",
-"k": "own",
-"v": null
-},
-{
-"n": "Fratpad",
-"d": "",
-"g": "own",
-"k": "own",
-"v": null
-},
-{
-"n": "gaymusclecam.org",
-"d": "gaymusclecam.org",
-"g": "flirt4free",
-"k": "label",
-"v": null,
-"c": "same"
-},
-{
-"n": "GrannyCams",
-"d": "grannycams.com",
-"g": "own",
-"k": "own",
-"v": null
-},
-{
-"n": "Hara: Live Video Call",
-"d": "",
-"g": "apps",
-"k": "own",
-"v": null
-},
-{
-"n": "Hot Indian Sluts (Indian Sex Cams)",
-"d": "hotindiansluts.com",
-"g": "cam4",
-"k": "label",
-"v": null,
-"c": "runs"
-},
-{
-"n": "iFriends",
-"d": "ifriends.net",
-"g": "own",
-"k": "own",
-"v": null
-},
-{
-"n": "Kiss: Live Video Chat",
-"d": "",
-"g": "apps",
-"k": "own",
-"v": null
-},
-{
-"n": "latinagirls.com",
-"d": "latinagirls.com",
-"g": "camsoda",
-"k": "label",
-"v": null,
-"c": "same"
-},
-{
-"n": "Le Bon Plan Cul",
-"d": "lebonplancul.fr",
-"g": "cam4",
-"k": "label",
-"v": null,
-"c": "runs"
-},
-{
-"n": "Le Bon Sexe",
-"d": "lebonsexe.fr",
-"g": "cam4",
-"k": "label",
-"v": null,
-"c": "runs"
-},
-{
-"n": "Live Cam (livecam69)",
-"d": "livecam69.online",
-"g": "own",
-"k": "own",
-"v": null
-},
-{
-"n": "Live Stars",
-"d": "",
-"g": "own",
-"k": "own",
-"v": null
-},
-{
-"n": "Livecams.TV",
-"d": "livecams.tv",
-"g": "own",
-"k": "own",
-"v": null
-},
-{
-"n": "livehiddensex.com",
-"d": "livehiddensex.com",
-"g": "flirt4free",
-"k": "label",
-"v": null,
-"c": "same"
-},
-{
-"n": "livesexcams.biz",
-"d": "livesexcams.biz",
-"g": "flirt4free",
-"k": "label",
-"v": null,
-"c": "same"
-},
-{
-"n": "LiveSexCams.nl",
-"d": "livesexcams.nl",
-"g": "xcams",
-"k": "sister",
-"v": null,
-"c": "runs"
-},
-{
-"n": "LoveCams.nl",
-"d": "lovecams.nl",
-"g": "own",
-"k": "own",
-"v": null
-},
-{
-"n": "Lovit Video Chat",
-"d": "",
-"g": "apps",
-"k": "own",
-"v": null
-},
-{
-"n": "MeetCalls",
-"d": "",
-"g": "apps",
-"k": "own",
-"v": null
-},
-{
-"n": "megaflirtlive.com",
-"d": "megaflirtlive.com",
-"g": "flirt4free",
-"k": "label",
-"v": null,
-"c": "same"
-},
-{
-"n": "men4porn.live",
-"d": "men4porn.live",
-"g": "flirt4free",
-"k": "label",
-"v": null,
-"c": "same"
-},
-{
-"n": "Mexicosexcams",
-"d": "mexicosexcams.com",
-"g": "own",
-"k": "own",
-"v": null
-},
-{
-"n": "MIYABI+ Video Call",
-"d": "",
-"g": "apps",
-"k": "own",
-"v": null
-},
-{
-"n": "Moody Live Call",
-"d": "",
-"g": "apps",
-"k": "own",
-"v": null
-},
-{
-"n": "MyBabes (My Babes Live)",
-"d": "mybabes.live",
-"g": "own",
-"k": "own",
-"v": null
-},
-{
-"n": "mydirtysexcam.com",
-"d": "mydirtysexcam.com",
-"g": "livejasmin",
-"k": "label",
-"v": null,
-"c": "same"
-},
-{
-"n": "mynakedpussy.com",
-"d": "mynakedpussy.com",
-"g": "chaturbate",
-"k": "label",
-"v": null,
-"c": "same"
-},
-{
-"n": "nudechat.pro",
-"d": "nudechat.pro",
-"g": "camsoda",
-"k": "label",
-"v": null,
-"c": "same"
-},
-{
-"n": "OMG Video Chat",
-"d": "",
-"g": "apps",
-"k": "own",
-"v": null
-},
-{
-"n": "Omo Live Video Chat",
-"d": "",
-"g": "apps",
-"k": "own",
-"v": null
-},
-{
-"n": "Pages Roses",
-"d": "pagesroses.co",
-"g": "cam4",
-"k": "label",
-"v": null,
-"c": "runs"
-},
-{
-"n": "Parvis Live Video",
-"d": "",
-"g": "apps",
-"k": "own",
-"v": null
-},
-{
-"n": "PodCamsLive",
-"d": "podcamslive.com",
-"g": "cam4",
-"k": "label",
-"v": null,
-"c": "runs"
-},
-{
-"n": "Porn Tweets Live",
-"d": "porntweetslive.com",
-"g": "cam4",
-"k": "label",
-"v": null,
-"c": "runs"
-},
-{
-"n": "Pornoman",
-"d": "pornoman.fr",
-"g": "cam4",
-"k": "label",
-"v": null,
-"c": "listed"
-},
-{
-"n": "Pornostic",
-"d": "pornostic.fr",
-"g": "cam4",
-"k": "label",
-"v": null,
-"c": "runs"
-},
-{
-"n": "Private Hangout",
-"d": "",
-"g": "apps",
-"k": "own",
-"v": null
-},
-{
-"n": "PureSalope",
-"d": "puresalope.com",
-"g": "cam4",
-"k": "label",
-"v": null,
-"c": "runs"
-},
-{
-"n": "Sexcam.it",
-"d": "sexcam.it",
-"g": "own",
-"k": "own",
-"v": null
-},
-{
-"n": "sexcamshub.com",
-"d": "sexcamshub.com",
-"g": "flirt4free",
-"k": "label",
-"v": null,
-"c": "same"
-},
-{
-"n": "SexChat24",
-"d": "sexchat24.com",
-"g": "own",
-"k": "own",
-"v": null
-},
-{
-"n": "SEXCHATNL",
-"d": "sexchatnl.nl",
-"g": "own",
-"k": "own",
-"v": null
-},
-{
-"n": "sexlivezone.com",
-"d": "sexlivezone.com",
-"g": "livejasmin",
-"k": "label",
-"v": null,
-"c": "same"
-},
-{
-"n": "sexpasslive.com",
-"d": "sexpasslive.com",
-"g": "flirt4free",
-"k": "label",
-"v": null,
-"c": "same"
-},
-{
-"n": "Sextelefoon.nl",
-"d": "sextelefoon.nl",
-"g": "apps",
-"k": "own",
-"v": null
-},
-{
-"n": "Sexwebcam.se",
-"d": "sexwebcam.se",
-"g": "xcams",
-"k": "sister",
-"v": null,
-"c": "runs"
-},
-{
-"n": "Sheboy",
-"d": "sheboy.com",
-"g": "cam4",
-"k": "label",
-"v": null,
-"c": "listed"
-},
-{
-"n": "SpankChain",
-"d": "spankchain.com",
-"g": "own",
-"k": "own",
-"v": null
-},
-{
-"n": "stagcams.com",
-"d": "stagcams.com",
-"g": "flirt4free",
-"k": "label",
-"v": null,
-"c": "same"
-},
-{
-"n": "suzycams.com",
-"d": "suzycams.com",
-"g": "xcams",
-"k": "label",
-"v": null,
-"c": "same"
-},
-{
-"n": "Tingle Live Video Chat",
-"d": "",
-"g": "apps",
-"k": "own",
-"v": null
-},
-{
-"n": "TranX Live Video Chat",
-"d": "",
-"g": "apps",
-"k": "own",
-"v": null
-},
-{
-"n": "TS Live Cams",
-"d": "tslivecams.com",
-"g": "own",
-"k": "own",
-"v": null
-},
-{
-"n": "UKCams",
-"d": "ukcams.com",
-"g": "xcams",
-"k": "sister",
-"v": null,
-"c": "runs"
-},
-{
-"n": "Vari Video Live",
-"d": "",
-"g": "apps",
-"k": "own",
-"v": null
-},
-{
-"n": "vixenslivecams.com",
-"d": "vixenslivecams.com",
-"g": "flirt4free",
-"k": "label",
-"v": null,
-"c": "same"
-},
-{
-"n": "webcamgirlclub.com",
-"d": "webcamgirlclub.com",
-"g": "livejasmin",
-"k": "label",
-"v": null,
-"c": "same"
-},
-{
-"n": "Webcamsex.no",
-"d": "webcamsex.no",
-"g": "xcams",
-"k": "sister",
-"v": null,
-"c": "runs"
-},
-{
-"n": "Webcamsex.se",
-"d": "webcamsex.se",
-"g": "own",
-"k": "own",
-"v": null
-},
-{
-"n": "Webcamsexe.fr",
-"d": "webcamsexe.fr",
-"g": "own",
-"k": "own",
-"v": null
-},
-{
-"n": "Webcamsexo",
-"d": "webcamsexo.es",
-"g": "xcams",
-"k": "label",
-"v": null,
-"c": "runs"
-},
-{
-"n": "wetwebcams.com",
-"d": "wetwebcams.com",
-"g": "xcams",
-"k": "label",
-"v": null,
-"c": "runs"
-},
-{
-"n": "wexcams.com",
-"d": "wexcams.com",
-"g": "chaturbate",
-"k": "label",
-"v": null,
-"c": "same"
-},
-{
-"n": "Xcams DE",
-"d": "xcams.de",
-"g": "xcams",
-"k": "label",
-"v": null,
-"c": "same"
-},
-{
-"n": "XXX European Cams",
-"d": "xxxeuropean.com",
-"g": "cam4",
-"k": "label",
-"v": null,
-"c": "runs"
-},
-{
-"n": "xxxchat.us",
-"d": "xxxchat.us",
-"g": "flirt4free",
-"k": "label",
-"v": null,
-"c": "same"
-}
+{"n": "Stripchat", "d": "stripchat.com", "g": "stripchat", "k": "parent", "v": 768000000},
+{"n": "SuperChatLive", "d": "superchatlive.com", "g": "stripchat", "k": "sister", "v": 189700000, "c": "same"},
+{"n": "xHamsterLive", "d": "xhamsterlive.com", "g": "stripchat", "k": "sister", "v": 145000000, "c": "same"},
+{"n": "Stripchat VR (vr.stripchat.com)", "d": "vr.stripchat.com", "g": "stripchat", "k": "label", "v": 1200000, "c": "runs"},
+{"n": "SuperChat.live", "d": "superchat.live", "g": "stripchat", "k": "label", "v": 941800, "c": "runs"},
+{"n": "Xtease", "d": "xtease.com", "g": "stripchat", "k": "label", "v": 908500, "c": "runs"},
+{"n": "pornhdmate.com", "d": "pornhdmate.com", "g": "stripchat", "k": "label", "v": 286000, "c": "sends"},
+{"n": "MyWebcamRoom", "d": "mywebcamroom.com", "g": "stripchat", "k": "sister", "v": 119400, "c": "runs"},
+{"n": "CamSexe", "d": "camsexe.fr", "g": "stripchat", "k": "label", "v": null, "c": "runs", "found": "24 Dec"},
+{"n": "Chaturbate", "d": "chaturbate.com", "g": "chaturbate", "k": "parent", "v": 402700000},
+{"n": "xvlivecams.com", "d": "xvlivecams.com", "g": "chaturbate", "k": "label", "v": 9500000, "c": "same"},
+{"n": "xnxx-livecams.com", "d": "xnxx-livecams.com", "g": "chaturbate", "k": "label", "v": 4500000, "c": "same"},
+{"n": "NudeLive", "d": "nudelive.com", "g": "chaturbate", "k": "label", "v": 1600000, "c": "runs", "found": "24 Dec"},
+{"n": "sex4tokens.com", "d": "sex4tokens.com", "g": "chaturbate", "k": "label", "v": 1100000, "c": "same"},
+{"n": "PrivateCams", "d": "privatecams.com", "g": "chaturbate", "k": "label", "v": 254100, "c": "same"},
+{"n": "cam7.com", "d": "cam7.com", "g": "chaturbate", "k": "label", "v": 221100, "c": "same"},
+{"n": "camrizz.com", "d": "camrizz.com", "g": "chaturbate", "k": "label", "v": 183000, "c": "same"},
+{"n": "chaturbate.eu", "d": "chaturbate.eu", "g": "chaturbate", "k": "label", "v": 114200, "c": "sends"},
+{"n": "CamDudes", "d": "camdudes.com", "g": "chaturbate", "k": "label", "v": 113100, "c": "runs", "found": "24 Dec"},
+{"n": "Sexcamly", "d": "sexcamly.com", "g": "chaturbate", "k": "label", "v": 76700, "c": "same"},
+{"n": "livenude.xxx", "d": "livenude.xxx", "g": "chaturbate", "k": "label", "v": 63500, "c": "same"},
+{"n": "vfreecams.com", "d": "vfreecams.com", "g": "chaturbate", "k": "label", "v": 57900, "c": "same"},
+{"n": "SweepSex", "d": "sweepsex.com", "g": "chaturbate", "k": "label", "v": 53200, "c": "runs"},
+{"n": "sex.co.it", "d": "sex.co.it", "g": "chaturbate", "k": "label", "v": 47400, "c": "runs"},
+{"n": "leakedcam.fans", "d": "leakedcam.fans", "g": "chaturbate", "k": "label", "v": 29600, "c": "same"},
+{"n": "bluecam.com", "d": "bluecam.com", "g": "chaturbate", "k": "label", "v": 8400, "c": "same"},
+{"n": "FindMyCams", "d": "findmycams.com", "g": "chaturbate", "k": "label", "v": 2200, "c": "same"},
+{"n": "leagueofcams.com", "d": "leagueofcams.com", "g": "chaturbate", "k": "label", "v": 1200, "c": "same"},
+{"n": "CamSite.me", "d": "camsite.me", "g": "chaturbate", "k": "label", "v": 1100, "c": "runs", "found": "24 Dec"},
+{"n": "webcams.cx", "d": "webcams.cx", "g": "chaturbate", "k": "label", "v": 549, "c": "same"},
+{"n": "bestcam.net", "d": "bestcam.net", "g": "chaturbate", "k": "label", "v": 510, "c": "same"},
+{"n": "BoyCams", "d": "boycams.com", "g": "chaturbate", "k": "label", "v": null, "c": "runs", "found": "24 Dec"},
+{"n": "camplay.live", "d": "camplay.live", "g": "chaturbate", "k": "label", "v": null, "c": "same"},
+{"n": "clovercams.com", "d": "clovercams.com", "g": "chaturbate", "k": "label", "v": null, "c": "same"},
+{"n": "dirtylivesex.net", "d": "dirtylivesex.net", "g": "chaturbate", "k": "label", "v": null, "c": "sends"},
+{"n": "mynakedpussy.com", "d": "mynakedpussy.com", "g": "chaturbate", "k": "label", "v": null, "c": "same"},
+{"n": "wexcams.com", "d": "wexcams.com", "g": "chaturbate", "k": "label", "v": null, "c": "same"},
+{"n": "LiveJasmin", "d": "livejasmin.com", "g": "livejasmin", "k": "parent", "v": 212300000},
+{"n": "LiveSex.com", "d": "livesex.com", "g": "livejasmin", "k": "label", "v": 2800000, "c": "runs"},
+{"n": "camrabbit.com", "d": "camrabbit.com", "g": "livejasmin", "k": "label", "v": 278200, "c": "same"},
+{"n": "Oranum", "d": "oranum.com", "g": "livejasmin", "k": "sister", "v": 142300, "c": "runs"},
+{"n": "LSL (lsl.com)", "d": "lsl.com", "g": "livejasmin", "k": "label", "v": 84000, "c": "same"},
+{"n": "MyCams", "d": "mycams.com", "g": "livejasmin", "k": "sister", "v": 77900, "c": "runs"},
+{"n": "CameraBoys", "d": "cameraboys.com", "g": "livejasmin", "k": "sister", "v": 51400, "c": "same"},
+{"n": "LivePrivates", "d": "liveprivates.com", "g": "livejasmin", "k": "sister", "v": 25300, "c": "same"},
+{"n": "Joyourself", "d": "joyourself.com", "g": "livejasmin", "k": "sister", "v": 19000, "c": "same"},
+{"n": "LiveSexAsian", "d": "livesexasian.com", "g": "livejasmin", "k": "label", "v": 11400, "c": "runs", "found": "24 Dec"},
+{"n": "TGirlCams", "d": "tgirlcams.com", "g": "livejasmin", "k": "label", "v": 9900, "c": "runs", "found": "24 Dec"},
+{"n": "fallcams.com", "d": "fallcams.com", "g": "livejasmin", "k": "label", "v": 6100, "c": "same"},
+{"n": "eagirls.com", "d": "eagirls.com", "g": "livejasmin", "k": "label", "v": 291, "c": "same"},
+{"n": "adultzonecams.com", "d": "adultzonecams.com", "g": "livejasmin", "k": "label", "v": null, "c": "same"},
+{"n": "BimBim", "d": "bimbim.com", "g": "livejasmin", "k": "label", "v": null, "c": "sends", "found": "24 Dec"},
+{"n": "cam-girl.com", "d": "cam-girl.com", "g": "livejasmin", "k": "label", "v": null, "c": "same"},
+{"n": "camhits.org", "d": "camhits.org", "g": "livejasmin", "k": "label", "v": null, "c": "same"},
+{"n": "camlobby.net", "d": "camlobby.net", "g": "livejasmin", "k": "label", "v": null, "c": "same"},
+{"n": "camquery.com", "d": "camquery.com", "g": "livejasmin", "k": "label", "v": null, "c": "same"},
+{"n": "camsporno.com", "d": "camsporno.com", "g": "livejasmin", "k": "label", "v": null, "c": "listed"},
+{"n": "camtrue.com", "d": "camtrue.com", "g": "livejasmin", "k": "label", "v": null, "c": "same"},
+{"n": "camw.com", "d": "camw.com", "g": "livejasmin", "k": "label", "v": null, "c": "same"},
+{"n": "cum2cammodels.com", "d": "cum2cammodels.com", "g": "livejasmin", "k": "label", "v": null, "c": "same"},
+{"n": "mydirtysexcam.com", "d": "mydirtysexcam.com", "g": "livejasmin", "k": "label", "v": null, "c": "same"},
+{"n": "sexlivezone.com", "d": "sexlivezone.com", "g": "livejasmin", "k": "label", "v": null, "c": "same"},
+{"n": "webcamgirlclub.com", "d": "webcamgirlclub.com", "g": "livejasmin", "k": "label", "v": null, "c": "same"},
+{"n": "BongaCams", "d": "bongacams.com", "g": "bongacams", "k": "parent", "v": 67000000},
+{"n": "Runetki", "d": "runetki.com", "g": "bongacams", "k": "sister", "v": 695100, "c": "runs"},
+{"n": "Videochatmix", "d": "videochatmix.com", "g": "bongacams", "k": "label", "v": 588900, "c": "runs", "found": "24 Dec"},
+{"n": "RoyalCams", "d": "royalcams.com", "g": "bongacams", "k": "sister", "v": 142400, "c": "listed"},
+{"n": "RusCams", "d": "ruscams.com", "g": "bongacams", "k": "sister", "v": 113200, "c": "runs"},
+{"n": "Smotri", "d": "smotri.com", "g": "bongacams", "k": "sister", "v": 96100, "c": "runs"},
+{"n": "EuroLive", "d": "eurolive.com", "g": "bongacams", "k": "sister", "v": 92100, "c": "runs"},
+{"n": "CamFuze", "d": "camfuze.com", "g": "bongacams", "k": "sister", "v": 3800, "c": "runs"},
+{"n": "Videochat-live", "d": "videochat-live.net", "g": "bongacams", "k": "label", "v": 601, "c": "runs", "found": "24 Dec"},
+{"n": "Streamate", "d": "streamate.com", "g": "streamate", "k": "parent", "v": 4000000},
+{"n": "Jerkmate", "d": "jerkmate.com", "g": "streamate", "k": "sister", "v": 31600000, "c": "runs"},
+{"n": "rgcams.com", "d": "rgcams.com", "g": "streamate", "k": "label", "v": 1900000, "c": "runs"},
+{"n": "Camsaovivo", "d": "camsaovivo.com", "g": "streamate", "k": "sister", "v": 1100000, "c": "runs"},
+{"n": "Camonster", "d": "camonster.com", "g": "streamate", "k": "label", "v": 469100, "c": "runs"},
+{"n": "Slutroulette", "d": "slutroulette.com", "g": "streamate", "k": "sister", "v": 143500, "c": "runs"},
+{"n": "MatureCams", "d": "maturecams.com", "g": "streamate", "k": "label", "v": 73300, "c": "runs", "found": "24 Dec"},
+{"n": "RabbitsCams", "d": "rabbitscams.com", "g": "streamate", "k": "label", "v": 48000, "c": "runs", "found": "24 Dec"},
+{"n": "JerkFriends", "d": "jerkfriends.com", "g": "streamate", "k": "label", "v": 46100, "c": "runs", "found": "24 Dec"},
+{"n": "PinkPalace", "d": "pinkpalace.tv", "g": "streamate", "k": "label", "v": 19100, "c": "runs", "found": "24 Dec"},
+{"n": "CAM CRUSH", "d": "camcrush.com", "g": "streamate", "k": "label", "v": 10100, "c": "runs", "found": "24 Dec"},
+{"n": "MILF Cams", "d": "milfcams.com", "g": "streamate", "k": "label", "v": 10000, "c": "runs", "found": "24 Dec"},
+{"n": "BDSMWebcams.co.uk", "d": "bdsmwebcams.co.uk", "g": "streamate", "k": "label", "v": 1400, "c": "runs", "found": "24 Dec"},
+{"n": "ShemaleCams", "d": "shemalecams.com", "g": "streamate", "k": "label", "v": 233, "c": "runs", "found": "24 Dec"},
+{"n": "TrannyCams", "d": "trannycams.com", "g": "streamate", "k": "label", "v": 139, "c": "runs", "found": "24 Dec"},
+{"n": "BDSM Live", "d": "bdsmlive.com", "g": "streamate", "k": "label", "v": null, "c": "runs", "found": "24 Dec"},
+{"n": "Boys Cams", "d": "boyscams.com", "g": "streamate", "k": "label", "v": null, "c": "runs", "found": "24 Dec"},
+{"n": "CouplesCams", "d": "couplescams.com", "g": "streamate", "k": "label", "v": null, "c": "runs", "found": "24 Dec"},
+{"n": "DSC Girls", "d": "dscgirls.live", "g": "streamate", "k": "label", "v": null, "c": "runs", "found": "24 Dec"},
+{"n": "GrannyCams", "d": "grannycams.com", "g": "streamate", "k": "label", "v": null, "c": "runs", "found": "24 Dec"},
+{"n": "Shemale.com", "d": "shemale.com", "g": "streamate", "k": "label", "v": null, "c": "runs", "found": "24 Dec"},
+{"n": "Cam4", "d": "cam4.com", "g": "cam4", "k": "parent", "v": 31400000},
+{"n": "Sex.co.uk", "d": "sex.co.uk", "g": "cam4", "k": "label", "v": 11100, "c": "runs"},
+{"n": "cam69.it", "d": "cam69.it", "g": "cam4", "k": "label", "v": 2000, "c": "runs"},
+{"n": "Lashow.pl", "d": "lashow.pl", "g": "cam4", "k": "label", "v": 701, "c": "runs", "found": "24 Dec"},
+{"n": "Cam4Men.com", "d": "cam4men.com", "g": "cam4", "k": "label", "v": 627, "c": "runs"},
+{"n": "FkdPanda", "d": "fkdpanda.com", "g": "cam4", "k": "label", "v": 565, "c": "runs"},
+{"n": "BBW Passion", "d": "bbw-passion.com", "g": "cam4", "k": "label", "v": null, "c": "runs"},
+{"n": "BlackSnake", "d": "blacksnake.com", "g": "cam4", "k": "label", "v": null, "c": "runs"},
+{"n": "Cholapin", "d": "cholapin.fr", "g": "cam4", "k": "label", "v": null, "c": "runs"},
+{"n": "Cochon Coquin", "d": "cochoncoquin.com", "g": "cam4", "k": "label", "v": null, "c": "runs"},
+{"n": "CyberLove Live", "d": "cyberlove.live", "g": "cam4", "k": "label", "v": null, "c": "runs"},
+{"n": "Film Sexe", "d": "film-sexe.fr", "g": "cam4", "k": "label", "v": null, "c": "runs"},
+{"n": "Hot Indian Sluts (Indian Sex Cams)", "d": "hotindiansluts.com", "g": "cam4", "k": "label", "v": null, "c": "runs"},
+{"n": "Le Bon Plan Cul", "d": "lebonplancul.fr", "g": "cam4", "k": "label", "v": null, "c": "runs"},
+{"n": "Le Bon Sexe", "d": "lebonsexe.fr", "g": "cam4", "k": "label", "v": null, "c": "runs"},
+{"n": "Pages Roses", "d": "pagesroses.co", "g": "cam4", "k": "label", "v": null, "c": "runs"},
+{"n": "PodCamsLive", "d": "podcamslive.com", "g": "cam4", "k": "label", "v": null, "c": "runs"},
+{"n": "Porn Tweets Live", "d": "porntweetslive.com", "g": "cam4", "k": "label", "v": null, "c": "runs"},
+{"n": "Pornoman", "d": "pornoman.fr", "g": "cam4", "k": "label", "v": null, "c": "listed"},
+{"n": "Pornostic", "d": "pornostic.fr", "g": "cam4", "k": "label", "v": null, "c": "runs"},
+{"n": "PureSalope", "d": "puresalope.com", "g": "cam4", "k": "label", "v": null, "c": "runs"},
+{"n": "Sheboy", "d": "sheboy.com", "g": "cam4", "k": "label", "v": null, "c": "listed"},
+{"n": "XXX European Cams", "d": "xxxeuropean.com", "g": "cam4", "k": "label", "v": null, "c": "runs"},
+{"n": "CamSoda", "d": "camsoda.com", "g": "camsoda", "k": "parent", "v": 21200000},
+{"n": "camwithher.com", "d": "camwithher.com", "g": "camsoda", "k": "label", "v": 47200, "c": "same"},
+{"n": "Camversity", "d": "camversity.com", "g": "camsoda", "k": "sister", "v": 8700, "c": "same"},
+{"n": "pornluv.com", "d": "pornluv.com", "g": "camsoda", "k": "label", "v": 1300, "c": "same"},
+{"n": "camsoda1.com", "d": "camsoda1.com", "g": "camsoda", "k": "label", "v": null, "c": "sends"},
+{"n": "latinagirls.com", "d": "latinagirls.com", "g": "camsoda", "k": "label", "v": null, "c": "same"},
+{"n": "nudechat.pro", "d": "nudechat.pro", "g": "camsoda", "k": "label", "v": null, "c": "same"},
+{"n": "Flirt4Free", "d": "flirt4free.com", "g": "flirt4free", "k": "parent", "v": 4400000},
+{"n": "Camster", "d": "camster.com", "g": "flirt4free", "k": "sister", "v": 3800000, "c": "same"},
+{"n": "Naked.com", "d": "naked.com", "g": "flirt4free", "k": "sister", "v": 272700, "c": "same"},
+{"n": "xvcams.com", "d": "xvcams.com", "g": "flirt4free", "k": "label", "v": 226200, "c": "same"},
+{"n": "camdolls.com", "d": "camdolls.com", "g": "flirt4free", "k": "label", "v": 110700, "c": "same"},
+{"n": "rmlivecams.com", "d": "rmlivecams.com", "g": "flirt4free", "k": "label", "v": 72600, "c": "same"},
+{"n": "camspacelive.com", "d": "camspacelive.com", "g": "flirt4free", "k": "label", "v": 30400, "c": "sends"},
+{"n": "KinkLive", "d": "kinklive.com", "g": "flirt4free", "k": "label", "v": 26800, "c": "same"},
+{"n": "mhcams.com", "d": "mhcams.com", "g": "flirt4free", "k": "label", "v": 12300, "c": "same"},
+{"n": "camcity.live", "d": "camcity.live", "g": "flirt4free", "k": "label", "v": 4800, "c": "same"},
+{"n": "itscleolivecams.com", "d": "itscleolivecams.com", "g": "flirt4free", "k": "label", "v": 1600, "c": "same"},
+{"n": "lonelycamgirls.com", "d": "lonelycamgirls.com", "g": "flirt4free", "k": "label", "v": 342, "c": "same"},
+{"n": "camarena.live", "d": "camarena.live", "g": "flirt4free", "k": "label", "v": 233, "c": "same"},
+{"n": "camdaddy.live", "d": "camdaddy.live", "g": "flirt4free", "k": "label", "v": 163, "c": "same"},
+{"n": "gaycams.org", "d": "gaycams.org", "g": "flirt4free", "k": "label", "v": 70, "c": "same"},
+{"n": "playgirllivecams.com", "d": "playgirllivecams.com", "g": "flirt4free", "k": "label", "v": 70, "c": "same"},
+{"n": "18Eighteen Chat", "d": "18eighteenchat.com", "g": "flirt4free", "k": "label", "v": null, "c": "runs", "found": "24 Dec"},
+{"n": "bdsmlivewebcam.com", "d": "bdsmlivewebcam.com", "g": "flirt4free", "k": "label", "v": null, "c": "same"},
+{"n": "bestcamspace.com", "d": "bestcamspace.com", "g": "flirt4free", "k": "label", "v": null, "c": "sends"},
+{"n": "bodybuildercams.com", "d": "bodybuildercams.com", "g": "flirt4free", "k": "label", "v": null, "c": "same"},
+{"n": "camcentral.live", "d": "camcentral.live", "g": "flirt4free", "k": "label", "v": null, "c": "same"},
+{"n": "camconnections.live", "d": "camconnections.live", "g": "flirt4free", "k": "label", "v": null, "c": "same"},
+{"n": "flirtlocalchat.com", "d": "flirtlocalchat.com", "g": "flirt4free", "k": "label", "v": null, "c": "same"},
+{"n": "gaymusclecam.org", "d": "gaymusclecam.org", "g": "flirt4free", "k": "label", "v": null, "c": "same"},
+{"n": "livehiddensex.com", "d": "livehiddensex.com", "g": "flirt4free", "k": "label", "v": null, "c": "same"},
+{"n": "livesexcams.biz", "d": "livesexcams.biz", "g": "flirt4free", "k": "label", "v": null, "c": "same"},
+{"n": "megaflirtlive.com", "d": "megaflirtlive.com", "g": "flirt4free", "k": "label", "v": null, "c": "same"},
+{"n": "men4porn.live", "d": "men4porn.live", "g": "flirt4free", "k": "label", "v": null, "c": "same"},
+{"n": "sexcamshub.com", "d": "sexcamshub.com", "g": "flirt4free", "k": "label", "v": null, "c": "same"},
+{"n": "sexpasslive.com", "d": "sexpasslive.com", "g": "flirt4free", "k": "label", "v": null, "c": "same"},
+{"n": "stagcams.com", "d": "stagcams.com", "g": "flirt4free", "k": "label", "v": null, "c": "same"},
+{"n": "vixenslivecams.com", "d": "vixenslivecams.com", "g": "flirt4free", "k": "label", "v": null, "c": "same"},
+{"n": "xxxchat.us", "d": "xxxchat.us", "g": "flirt4free", "k": "label", "v": null, "c": "same"},
+{"n": "XLoveCam", "d": "xlovecam.com", "g": "xlovecam", "k": "parent", "v": 2700000},
+{"n": "livebazoocam.com", "d": "livebazoocam.com", "g": "xlovecam", "k": "label", "v": 191500, "c": "same"},
+{"n": "Sex.cam", "d": "sex.cam", "g": "xlovecam", "k": "label", "v": 33000, "c": "same"},
+{"n": "camdirect.fr", "d": "camdirect.fr", "g": "xlovecam", "k": "label", "v": 17200, "c": "same"},
+{"n": "XloveGay", "d": "xlovegay.com", "g": "xlovecam", "k": "sister", "v": 13800, "c": "runs", "found": "24 Dec"},
+{"n": "sexcamly.xxx", "d": "sexcamly.xxx", "g": "xlovecam", "k": "label", "v": 11100, "c": "runs"},
+{"n": "XLoveFetish", "d": "xlovefetish.com", "g": "xlovecam", "k": "sister", "v": null, "c": "runs", "found": "24 Dec"},
+{"n": "XCams", "d": "xcams.com", "g": "xcams", "k": "parent", "v": 986100},
+{"n": "Webcamsex.nl", "d": "webcamsex.nl", "g": "xcams", "k": "label", "v": 3100000, "c": "runs"},
+{"n": "XModels (XCams-Models)", "d": "xmodels.com", "g": "xcams", "k": "sister", "v": 42900, "c": "runs"},
+{"n": "121webcamsex.eu", "d": "121webcamsex.eu", "g": "xcams", "k": "label", "v": null, "c": "sends", "found": "24 Dec"},
+{"n": "1on1webcamsex.eu", "d": "1on1webcamsex.eu", "g": "xcams", "k": "label", "v": null, "c": "sends", "found": "24 Dec"},
+{"n": "AdultCamsUK", "d": "adultcamsuk.com", "g": "xcams", "k": "sister", "v": null, "c": "runs"},
+{"n": "camsexcity.com", "d": "camsexcity.com", "g": "xcams", "k": "label", "v": null, "c": "runs"},
+{"n": "camsweets.com", "d": "camsweets.com", "g": "xcams", "k": "label", "v": null, "c": "runs"},
+{"n": "easywebcamsex.com", "d": "easywebcamsex.com", "g": "xcams", "k": "label", "v": null, "c": "runs"},
+{"n": "eroticacams.com", "d": "eroticacams.com", "g": "xcams", "k": "label", "v": null, "c": "same"},
+{"n": "eurocamgirls.com", "d": "eurocamgirls.com", "g": "xcams", "k": "label", "v": null, "c": "runs"},
+{"n": "Evelive", "d": "evelive.com", "g": "xcams", "k": "sister", "v": null, "c": "runs", "found": "24 Dec"},
+{"n": "LiveSexCams.nl", "d": "livesexcams.nl", "g": "xcams", "k": "sister", "v": null, "c": "runs"},
+{"n": "Sexcam.it", "d": "sexcam.it", "g": "xcams", "k": "sister", "v": null, "c": "runs", "found": "24 Dec"},
+{"n": "Sextelefoon.nl", "d": "sextelefoon.nl", "g": "xcams", "k": "label", "v": null, "c": "runs", "found": "24 Dec"},
+{"n": "Sexwebcam.se", "d": "sexwebcam.se", "g": "xcams", "k": "sister", "v": null, "c": "runs"},
+{"n": "suzycams.com", "d": "suzycams.com", "g": "xcams", "k": "label", "v": null, "c": "same"},
+{"n": "UKCams", "d": "ukcams.com", "g": "xcams", "k": "sister", "v": null, "c": "runs"},
+{"n": "Webcamsex.com", "d": "webcamsex.com", "g": "xcams", "k": "sister", "v": null, "c": "runs", "found": "24 Dec"},
+{"n": "Webcamsex.no", "d": "webcamsex.no", "g": "xcams", "k": "sister", "v": null, "c": "runs"},
+{"n": "Webcamsexe.fr", "d": "webcamsexe.fr", "g": "xcams", "k": "sister", "v": null, "c": "runs", "found": "24 Dec"},
+{"n": "Webcamsexo", "d": "webcamsexo.es", "g": "xcams", "k": "label", "v": null, "c": "runs"},
+{"n": "wetwebcams.com", "d": "wetwebcams.com", "g": "xcams", "k": "label", "v": null, "c": "runs"},
+{"n": "Xcams DE", "d": "xcams.de", "g": "xcams", "k": "label", "v": null, "c": "same"},
+{"n": "DXLive", "d": "dxlive.com", "g": "dxlive", "k": "parent", "v": 3500000},
+{"n": "SakuraLive", "d": "sakuralive.com", "g": "dxlive", "k": "sister", "v": 310700, "c": "listed"},
+{"n": "Cams.com", "d": "cams.com", "g": "cams", "k": "parent", "v": 1400000},
+{"n": "Streamray", "d": "streamray.com", "g": "cams", "k": "sister", "v": 93700, "c": "runs"},
+{"n": "CamGirlsLive", "d": "camgirlslive.com", "g": "cams", "k": "sister", "v": null, "c": "runs", "found": "24 Dec"},
+{"n": "Camera Prive", "d": "cameraprive.com", "g": "own", "k": "own", "v": 39400000},
+{"n": "MyFreeCams", "d": "myfreecams.com", "g": "own", "k": "own", "v": 24300000},
+{"n": "AdultWork", "d": "adultwork.com", "g": "own", "k": "own", "v": 22900000},
+{"n": "ManyVids (MV Live)", "d": "manyvids.com", "g": "own", "k": "own", "v": 16900000},
+{"n": "Flirtify", "d": "flirtify.com", "g": "own", "k": "own", "v": 11400000},
+{"n": "Amateur.tv", "d": "amateur.tv", "g": "own", "k": "own", "v": 11000000},
+{"n": "Flingster", "d": "flingster.com", "g": "own", "k": "own", "v": 8200000},
+{"n": "ShowUp.tv", "d": "showup.tv", "g": "own", "k": "own", "v": 7100000},
+{"n": "CooMeet", "d": "coomeet.com", "g": "own", "k": "own", "v": 6600000},
+{"n": "SinParty", "d": "sinparty.com", "g": "own", "k": "own", "v": 6200000},
+{"n": "FC2 Live", "d": "live.fc2.com", "g": "own", "k": "own", "v": 6100000},
+{"n": "SWAG", "d": "swag.live", "g": "own", "k": "own", "v": 5200000},
+{"n": "MyDirtyHobby", "d": "mydirtyhobby.com", "g": "own", "k": "own", "v": 5100000},
+{"n": "DirtyRoulette", "d": "dirtyroulette.com", "g": "own", "k": "own", "v": 4500000},
+{"n": "xLiveSex", "d": "xlivesex.com", "g": "own", "k": "own", "v": 3700000},
+{"n": "Madam Live", "d": "madamlive.tv", "g": "own", "k": "own", "v": 2000000},
+{"n": "J-Live", "d": "j-live.tv", "g": "own", "k": "own", "v": 1700000},
+{"n": "LuckyCrush", "d": "luckycrush.com", "g": "own", "k": "own", "v": 1700000},
+{"n": "Big7", "d": "big7.com", "g": "own", "k": "own", "v": 1500000},
+{"n": "Chatpia", "d": "chatpia.jp", "g": "own", "k": "own", "v": 1500000},
+{"n": "TransVideoChat", "d": "transvideochat.tv", "g": "own", "k": "own", "v": 1400000},
+{"n": "VISIT-X", "d": "visit-x.net", "g": "own", "k": "own", "v": 1400000},
+{"n": "Fox Video Chat", "d": "foxvideochat.com", "g": "own", "k": "own", "v": 1300000},
+{"n": "Angel Live", "d": "angel-live.com", "g": "own", "k": "own", "v": 1100000},
+{"n": "Livede55", "d": "livede55.com", "g": "own", "k": "own", "v": 819700},
+{"n": "SkyPrivate", "d": "skyprivate.com", "g": "own", "k": "own", "v": 766500},
+{"n": "ImLive", "d": "imlive.com", "g": "own", "k": "own", "v": 515100},
+{"n": "Flirtbate", "d": "flirtbate.com", "g": "own", "k": "own", "v": 478700},
+{"n": "CamContacts", "d": "camcontacts.com", "g": "own", "k": "own", "v": 271600},
+{"n": "クレア (Crea, モバイルライブチャット クレア)", "d": "crea-tv.jp", "g": "own", "k": "own", "v": 244900},
+{"n": "グラン (Gran, 人妻ライブチャット グラン)", "d": "gran-tv.jp", "g": "own", "k": "own", "v": 207000},
+{"n": "VRSpy", "d": "vrspy.com", "g": "own", "k": "own", "v": 148500},
+{"n": "Babestation Cams", "d": "babestationcams.com", "g": "own", "k": "own", "v": 88800},
+{"n": "WebcamModels.com", "d": "webcammodels.com", "g": "own", "k": "own", "v": 84800},
+{"n": "FunDorado", "d": "fundorado.de", "g": "own", "k": "own", "v": 64000},
+{"n": "IsLive.nl", "d": "islive.nl", "g": "own", "k": "own", "v": 40600},
+{"n": "DreamCam", "d": "dreamcam.com", "g": "own", "k": "own", "v": 35800},
+{"n": "Sexcams.at", "d": "sexcams.at", "g": "own", "k": "own", "v": 24300},
+{"n": "Cherry.tv", "d": "cherry.tv", "g": "own", "k": "own", "v": 20300},
+{"n": "LiveChat.cz", "d": "livechat.cz", "g": "own", "k": "own", "v": 15500},
+{"n": "GayCam.com", "d": "gaycam.com", "g": "own", "k": "own", "v": 1200},
+{"n": "Jewel Live", "d": "jewel-live.jp", "g": "own", "k": "own", "v": 643},
+{"n": "TransWebcam", "d": "transwebcam.com", "g": "own", "k": "own", "v": 588},
+{"n": "BDSMCams", "d": "bdsmcams.com", "g": "own", "k": "own", "v": 279},
+{"n": "FetishChat", "d": "fetishchat.com", "g": "own", "k": "own", "v": 138},
+{"n": "Sexchat.se", "d": "sexchat.se", "g": "own", "k": "own", "v": 19},
+{"n": "AsianCAMmodels", "d": "asiancammodels.com", "g": "own", "k": "own", "v": null},
+{"n": "Asians 247", "d": "asians247.com", "g": "own", "k": "own", "v": null},
+{"n": "BB-Chat", "d": "bb-chat.tv", "g": "own", "k": "own", "v": null},
+{"n": "Berrry (ベリー)", "d": "berrry-app.com", "g": "own", "k": "own", "v": null},
+{"n": "CamItaly", "d": "camitaly.it", "g": "own", "k": "own", "v": null},
+{"n": "Camplace", "d": "camplace.com", "g": "own", "k": "own", "v": null},
+{"n": "Chat18", "d": "chat18.it", "g": "own", "k": "own", "v": null},
+{"n": "ChatHub.it", "d": "chathub.it", "g": "own", "k": "own", "v": null},
+{"n": "ChatSesso.net", "d": "chatsesso.net", "g": "own", "k": "own", "v": null},
+{"n": "Cumlust", "d": "", "g": "own", "k": "own", "v": null},
+{"n": "ePlay", "d": "eplay.com", "g": "own", "k": "own", "v": null},
+{"n": "Famu (ファム)", "d": "famu.jp", "g": "own", "k": "own", "v": null},
+{"n": "FANZAライブチャット", "d": "fanzalive.jp", "g": "own", "k": "own", "v": null},
+{"n": "Fratpad", "d": "", "g": "own", "k": "own", "v": null},
+{"n": "FTF Live", "d": "ftflive.it", "g": "own", "k": "own", "v": null},
+{"n": "iFriends", "d": "ifriends.net", "g": "own", "k": "own", "v": null},
+{"n": "ItalyCam", "d": "italycam.it", "g": "own", "k": "own", "v": null},
+{"n": "Live Cam (livecam69)", "d": "livecam69.online", "g": "own", "k": "own", "v": null},
+{"n": "Live Stars", "d": "", "g": "own", "k": "own", "v": null},
+{"n": "Livecams.TV", "d": "livecams.tv", "g": "own", "k": "own", "v": null},
+{"n": "LoveCams.nl", "d": "lovecams.nl", "g": "own", "k": "own", "v": null},
+{"n": "Mexicosexcams", "d": "mexicosexcams.com", "g": "own", "k": "own", "v": null},
+{"n": "Moa (モア)", "d": "moa-app.com", "g": "own", "k": "own", "v": null},
+{"n": "Mocom (モコム)", "d": "mocom.tv", "g": "own", "k": "own", "v": null},
+{"n": "MyBabes (My Babes Live)", "d": "mybabes.live", "g": "own", "k": "own", "v": null},
+{"n": "Ragazze in Vendita (RIV)", "d": "ragazzeinvendita.com", "g": "own", "k": "own", "v": null},
+{"n": "SexChat24", "d": "sexchat24.com", "g": "own", "k": "own", "v": null},
+{"n": "SEXCHATNL", "d": "sexchatnl.nl", "g": "own", "k": "own", "v": null},
+{"n": "SoulCams", "d": "soulcams.com", "g": "own", "k": "own", "v": null},
+{"n": "SpankChain", "d": "spankchain.com", "g": "own", "k": "own", "v": null},
+{"n": "Studio 66", "d": "studio66tv.com", "g": "own", "k": "own", "v": null},
+{"n": "TS Live Cams", "d": "tslivecams.com", "g": "own", "k": "own", "v": null},
+{"n": "Webcamsex.se", "d": "webcamsex.se", "g": "own", "k": "own", "v": null},
+{"n": "WhiteHouseCams", "d": "whitehousecams.com", "g": "own", "k": "own", "v": null},
+{"n": "Xpanded", "d": "xpanded.com", "g": "own", "k": "own", "v": null},
+{"n": "Joystick.tv", "d": "joystick.tv", "g": "own", "k": "own", "v": 1300000},
+{"n": "Slushy", "d": "", "g": "apps", "k": "own", "v": 7700000},
+{"n": "Chamet", "d": "", "g": "apps", "k": "own", "v": 1400000},
+{"n": "LivU", "d": "", "g": "apps", "k": "own", "v": 830900},
+{"n": "VI-VO（ビーボ）", "d": "vi-vo.link", "g": "apps", "k": "own", "v": 722900},
+{"n": "WHO (Who App)", "d": "whoapp.live", "g": "apps", "k": "own", "v": 633700},
+{"n": "Holla", "d": "", "g": "apps", "k": "own", "v": 413200},
+{"n": "Finsta", "d": "", "g": "apps", "k": "own", "v": 292100},
+{"n": "ガールズチャット (Girls Chat)", "d": "girls-chat.tv", "g": "apps", "k": "own", "v": 107400},
+{"n": "Machelive (マシェライブ)", "d": "", "g": "apps", "k": "own", "v": 82400},
+{"n": "Voifull（ボイフル）", "d": "voifull.jp", "g": "apps", "k": "own", "v": 81200},
+{"n": "VanaChat", "d": "vanachat.me", "g": "apps", "k": "own", "v": 66500},
+{"n": "BuzzStar", "d": "", "g": "apps", "k": "own", "v": 47600},
+{"n": "BeeChat", "d": "beechat.cc", "g": "apps", "k": "own", "v": 45100},
+{"n": "ZeeChat", "d": "zeechat.net", "g": "apps", "k": "own", "v": 34900},
+{"n": "Peach Video Chat", "d": "", "g": "apps", "k": "own", "v": 30500},
+{"n": "19 Love Me", "d": "", "g": "apps", "k": "own", "v": 20200},
+{"n": "CutiePie", "d": "cutipie.in", "g": "apps", "k": "own", "v": 5400},
+{"n": "Titli App", "d": "titliapp.com", "g": "apps", "k": "own", "v": 4400},
+{"n": "HIYAK", "d": "", "g": "apps", "k": "own", "v": 4300},
+{"n": "Migu Live Video Chat", "d": "", "g": "apps", "k": "own", "v": 3300},
+{"n": "Tumile", "d": "", "g": "apps", "k": "own", "v": 2800},
+{"n": "Kito Video Chat", "d": "", "g": "apps", "k": "own", "v": 2700},
+{"n": "Heya", "d": "", "g": "apps", "k": "own", "v": 2400},
+{"n": "Indo Live - Video Call & Chat", "d": "", "g": "apps", "k": "own", "v": 2400},
+{"n": "Callplay", "d": "", "g": "apps", "k": "own", "v": 2100},
+{"n": "Sexlijnen.nl", "d": "sexlijnen.nl", "g": "apps", "k": "own", "v": 2100},
+{"n": "Amore: Live Video Chat", "d": "", "g": "apps", "k": "own", "v": 1400},
+{"n": "Fangate", "d": "fangate.app", "g": "apps", "k": "own", "v": 1300},
+{"n": "Chat Random & Live Video Call", "d": "", "g": "apps", "k": "own", "v": null},
+{"n": "ChatUp Live Video Chat", "d": "", "g": "apps", "k": "own", "v": null},
+{"n": "DreamLike Video Chat", "d": "", "g": "apps", "k": "own", "v": null},
+{"n": "FLIXX", "d": "", "g": "apps", "k": "own", "v": null},
+{"n": "Hara: Live Video Call", "d": "", "g": "apps", "k": "own", "v": null},
+{"n": "Kiss: Live Video Chat", "d": "", "g": "apps", "k": "own", "v": null},
+{"n": "Lovit Video Chat", "d": "", "g": "apps", "k": "own", "v": null},
+{"n": "MeetCalls", "d": "", "g": "apps", "k": "own", "v": null},
+{"n": "MIYABI+ Video Call", "d": "", "g": "apps", "k": "own", "v": null},
+{"n": "Moody Live Call", "d": "", "g": "apps", "k": "own", "v": null},
+{"n": "OMG Video Chat", "d": "", "g": "apps", "k": "own", "v": null},
+{"n": "Omo Live Video Chat", "d": "", "g": "apps", "k": "own", "v": null},
+{"n": "Parvis Live Video", "d": "", "g": "apps", "k": "own", "v": null},
+{"n": "Private Hangout", "d": "", "g": "apps", "k": "own", "v": null},
+{"n": "Tingle Live Video Chat", "d": "", "g": "apps", "k": "own", "v": null},
+{"n": "TranX Live Video Chat", "d": "", "g": "apps", "k": "own", "v": null},
+{"n": "Vari Video Live", "d": "", "g": "apps", "k": "own", "v": null},
+{"n": "OnlyFans live", "d": "onlyfans.com", "g": "fans", "k": "own", "v": 364300000},
+{"n": "Patreon Live", "d": "patreon.com", "g": "fans", "k": "own", "v": 141000000},
+{"n": "Fansly Live", "d": "fansly.com", "g": "fans", "k": "own", "v": 38900000},
+{"n": "Privacy", "d": "privacy.com.br", "g": "fans", "k": "own", "v": 28200000},
+{"n": "Fanvue", "d": "fanvue.com", "g": "fans", "k": "own", "v": 23700000},
+{"n": "Boosty", "d": "boosty.to", "g": "fans", "k": "own", "v": 23500000},
+{"n": "MYM.fans", "d": "mym.fans", "g": "fans", "k": "own", "v": 23200000},
+{"n": "LoyalFans", "d": "loyalfans.com", "g": "fans", "k": "own", "v": 9200000},
+{"n": "SexLikeReal Live", "d": "sexlikereal.com", "g": "fans", "k": "own", "v": 3700000},
+{"n": "FanCentro", "d": "fancentro.com", "g": "fans", "k": "own", "v": 3600000},
+{"n": "Fanfix 1:1 Livestreams", "d": "fanfix.io", "g": "fans", "k": "own", "v": 3500000},
+{"n": "Passes Livestream", "d": "passes.com", "g": "fans", "k": "own", "v": 2200000},
+{"n": "ONnow", "d": "onnowplay.com", "g": "fans", "k": "own", "v": 420500},
+{"n": "JustForFans", "d": "justforfans.com", "g": "fans", "k": "own", "v": 9400},
+{"n": "AdmireMe", "d": "admireme.com", "g": "fans", "k": "own", "v": 144},
+{"n": "Fanhouse", "d": "", "g": "fans", "k": "own", "v": null}
 ]
