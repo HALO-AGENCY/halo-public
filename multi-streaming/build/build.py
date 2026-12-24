@@ -60,16 +60,16 @@ part = {g: 100 * v / total for g, v in size.items()}
 # then: opening the account, the same show elsewhere, what the site says it pays, good to know.
 NOPAY = 'Not on the pages we could read.'
 TEN = [
-    ('chaturbate', 'Chaturbate', 534863, 'run', 'Running now', 'All 10 real shows came on, usually within half a minute. It is the only site on HALO’s new system so far.',
+    ('chaturbate', 'Chaturbate', 534863, 'run', 'Running now', 'All 10 real shows came on, usually within half a minute. The only site on HALO’s new system.',
      f'A live video of her face and of her ID, says {a("https://chaturbate.com/terms/", "its terms")}.',
      f'{a("https://chaturbate.com/terms/", "Allowed")}, as long as she doesn’t advertise another live site in her room.', NOPAY,
      'HALO can also change her goal, her tip menu and her room title there. It took 3 to 6 seconds in our own room on 24 December.'),
-    ('camsoda', 'CamSoda', 98670, 'tried', 'Next. Tried on air, off now', 'On HALO’s older system all 7 real shows came on, after 1 to 3 minutes. The last was on 15 December.',
+    ('camsoda', 'CamSoda', 98670, 'tried', 'Next. Tried on air, off now', '7 of 7 real shows came on, after 1 to 3 minutes. Last one 15 December, on HALO’s older system.',
      f'Proof of her age, says {a("https://www.camsoda.com/support/terms", "its terms")}.',
      f'{a("https://www.camsoda.com/support/faq/general-rules-for-broadcasting", "Allowed")}, except during a private show there, or if she took its Exclusive label.',
      f'{a("https://www.camsoda.com/models", "55% or more")}, paid each week.',
      'She has nothing to press there, so it is the easiest one to add. Only she may write in its chat, not staff.'),
-    ('stripchat', 'Stripchat', 268499, 'tried', 'Third. Tried on air, off now', 'On HALO’s older system 4 of 7 real shows came on, after 2 to 14 minutes. The last was on 15 December.',
+    ('stripchat', 'Stripchat', 268499, 'tried', 'Third. Tried on air, off now', '4 of 7 real shows came on, after 2 to 14 minutes. Last one 15 December, on HALO’s older system.',
      f'Her documents, a photo and a live selfie. {a("https://support.stripchat.com/hc/en-us/articles/4410734320785-What-documents-do-I-need-to-upload-to-create-my-account", "Usually checked within 24 hours")}.',
      f'Allowed in public chat. A private show {a("https://support.stripchat.com/hc/en-us/articles/4410728008977-Community-Guidelines", "must not be free anywhere else")}.',
      f'{a("https://support.stripchat.com/hc/en-us/articles/5790317503889-How-much-do-Stripchat-models-make-earnings-per-hour", "$0.05 a token")}.',
@@ -78,7 +78,7 @@ TEN = [
      f'Three photos: her ID, her face, and both together. {a("https://cammingwiki.com/registration-on-bongacams-for-models-couples-and-studio/", "One or two days")}, says a guide that isn’t its own.',
      f'We found no rule against it, and its {a("https://en.bongamodels.com/faq", "help page")} shows how to send one show to several places.', NOPAY,
      'She has to press Start there herself, and its rules let nobody else use her login.'),
-    ('cam4', 'CAM4', 8916, 'tried', 'Later. Tried on air, off now', 'On HALO’s older system 4 of 7 real shows came on, after about 2 minutes. CAM4 sometimes holds the room back. The last was on 15 December.',
+    ('cam4', 'CAM4', 8916, 'tried', 'Later. Tried on air, off now', '4 of 7 real shows came on, after about 2 minutes. Last one 15 December, on HALO’s older system.',
      f'Her ID and age, {a("https://www.cam4.com/legal/termsofuse", "before the first show")}. It may ask for a live check too.',
      f'{a("https://www.cam4.com/legal/termsofuse", "Allowed")}, but she may not advertise another live site there.', NOPAY,
      f'It has {a("https://www.cam4.com/faq/solo-private-shows", "a button for a private show on another site")}, so nobody on CAM4 sees it for free.'),
@@ -96,7 +96,7 @@ TEN = [
      f'{a("https://www.xlovecam.com/en/support/help/", "Allowed")}. A viewer may ask her to leave the other sites during a private show.',
      f'{a("https://performer.xlovecam.com/?p=ins_anim", "Its sign-up page")} says 95%, but not of what.',
      'A viewer can give her one Love a day. The models with the most Loves in the last hour move up the list.'),
-    ('livejasmin', 'LiveJasmin', None, 'tried', 'Later. Tried on air, off now', 'On HALO’s older system 2 of 6 real shows came on, in a lower quality, because LiveJasmin has not allowed outside software on the account yet. The last was on 14 December.',
+    ('livejasmin', 'LiveJasmin', None, 'tried', 'Later. Tried on air, off now', '2 of 6 real shows came on, in a lower quality. Last one 14 December, on HALO’s older system.',
      f'Her ID and a selfie holding it. {a("https://livejasminwiki.com/studio-and-single-account-registration/", "Checked in 1 to 3 hours")}.',
      f'Allowed, but a guide for its models says she {a("https://livejasminwiki.com/visitor-handling-and-chat-behavior/", "must stay covered in free chat")}. So it needs hours of its own.',
      f'{a("https://new.modelcenter.livejasmin.com/en/", "Up to 80%")}.',
@@ -250,14 +250,14 @@ def groups():
 
 STEPS = [
     ('Her phone sends one picture', 'She presses Go Live in a phone or laptop browser. A second site costs her phone nothing.', 'run', 'Works, in real Chaturbate shows'),
-    ('HALO copies it to each site', 'With several sites on, the strictest one sets the picture for all of them. Planned: a smaller copy, only for the sites that need one.', 'tried', 'Tried with up to six rooms, 2 December'),
+    ('HALO copies it to each site', 'With several sites on, the strictest one sets the picture. Planned: a smaller copy, only for sites that need it.', 'tried', 'Tried with up to six rooms, 2 December'),
     ('HALO looks from outside', 'It opens her room the way a fan does, to see that she is really on.', 'tried', 'Used in the December test shows'),
     ('Chat and tips come back', 'All in one feed, on one screen. On 1 December a fan’s “Hey” reached her app from Stripchat.', 'run', 'Works on Chaturbate. Built for CamSoda, Stripchat and BongaCams'),
     ('A private show clears her other rooms', 'HALO creators don’t do private shows. If one starts anyway, her other rooms go off air, so nobody sees it for free.', 'made', 'Built. Not watched yet in two real rooms'),
     ('End means off, everywhere', 'She presses End once. CamSoda was dark in 5 to 20 seconds. CAM4 took more than two minutes.', 'tried', 'Tried on 1 and 2 December'),
 ]
 NEXTS = [
-    ('Three good Chaturbate shows in a row', 'This is the work now. On air within 30 seconds, sharp and steady, and off within a minute of End. On 24 December it stands at 0 of 3.'),
+    ('Three good Chaturbate shows in a row', 'The work now. On 24 December: 0 of 3. Good means on air in 30 seconds, sharp and steady, and off within a minute of End.'),
     ('One card for each site, one state for each login', 'HALO will check every login each day, so a dead one is found at noon and not when she presses Go Live.'),
     ('Two pretend sites, one broken on purpose', 'The healthy one must not lose a single picture. That shows that one site can’t hurt another.'),
     ('Chaturbate and CamSoda together', 'In our own rooms, with a real camera. Three shows of 15 minutes, and strangers see both.'),
@@ -283,7 +283,7 @@ fills = {
               f'<img class="shot" src="{data(CB / "img/live-a-phone-dark.webp", "image/webp")}" width="390" height="844" alt="Her phone during a show, with her picture, chat and tips on one screen"></picture>'),
     'LANES': ''.join(map(lane, TEN)), 'WIRES': wires(), 'SIGNINS': ''.join(map(sign_in, TEN)), 'CLIMB': climb(), 'BIG': ''.join(map(big_front, big)), 'BENCH': ''.join(b for _, b in sorted(map(bench, BENCH), reverse=True)),
     'NTEN': str(len(ours)), 'NEXTRA': str(len(extra)), 'P10': f'{share10:.0f}', 'P3': f'{sum(steps[:3]):.0f}', 'PLAST': f'{sum(steps[5:]):.0f}', 'PBEST': f'{reach[10]:.0f}', 'P20': f'{reach[20]:.0f}',
-    'SAME': str(seen['same']), 'OPENED': str(seen['same'] - 2), 'RUNS': str(seen['runs']), 'SENDS': str(seen['sends']), 'LISTED': str(seen['listed']),
+    'SAME': str(seen['same']),  'RUNS': str(seen['runs']), 'SENDS': str(seen['sends']), 'LISTED': str(seen['listed']),
     'NCAM': str(len(cam)), 'NNET': str(len(NET)), 'NFANS': str(len(by['fans'])), 'NPLANET': str(len(planet)), 'NALL': str(len(sites) + len(planet)), 'NOFIG': str(len(cam) - measured), 'BILLION': f'{total / 1e9:.2f}',
     'GROUPS': groups(),
     'STEPS': ''.join(f'<li><h3>{h}</h3><p>{b}</p><p class="st">{ring(s)}{c}</p></li>' for h, b, s, c in STEPS),

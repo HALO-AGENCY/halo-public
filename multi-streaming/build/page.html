@@ -52,7 +52,14 @@ i{font-style:normal}
 .back{position:relative;margin:14px 200px 0 105px;height:62px;border:2.5px solid var(--fill);border-top:0;border-radius:0 0 26px 26px}
 .back::before{content:'';position:absolute;left:-8px;top:-3px;width:12px;height:12px;border:solid var(--fill);border-width:2.5px 0 0 2.5px;transform:rotate(45deg)}
 .back p{position:absolute;left:50%;bottom:0;transform:translate(-50%,50%);background:var(--bg);padding:0 16px;font-weight:500;text-align:center;white-space:nowrap}
-.key{margin-top:48px;max-width:74ch;color:var(--soft);font-size:16.5px;text-wrap:pretty}
+.key,.points{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px 36px}
+.key{margin-top:54px;color:var(--soft);font-size:16.5px;line-height:1.4}.key li{display:grid;grid-template-columns:34px minmax(0,1fr);gap:0 12px;align-items:start}.key b{color:var(--ink);font-weight:600}
+.key .n{font-family:Montserrat,Figtree,sans-serif;font-weight:400;font-size:25px;line-height:24px}
+.swatch{width:34px;height:6px;margin-top:9px;fill:none;stroke:var(--main);stroke-width:2.5;stroke-linecap:round}.swatch.later{stroke:var(--soft);stroke-dasharray:1 6}
+.points{margin-top:28px}.points b{display:block;font-size:18px;font-weight:600;line-height:1.3}.points p{margin-top:3px;color:var(--soft);font-size:16.5px;line-height:1.4;text-wrap:pretty}
+.more{margin-top:6px}.more summary{display:inline-flex;align-items:center;gap:8px;min-height:44px;font-size:16px;font-weight:500;cursor:pointer;list-style:none}
+.more ul{display:grid;gap:8px;max-width:80ch;padding-bottom:8px;color:var(--soft);font-size:15px}.more b{color:var(--ink);font-weight:600}
+.saw{display:grid;gap:7px;margin-top:8px}.saw li{display:grid;grid-template-columns:40px minmax(0,1fr);gap:0 12px;align-items:baseline}.saw b{font-family:Montserrat,Figtree,sans-serif;font-weight:400;font-size:25px;line-height:1.2}.saw li p{margin:0}
 
 /* the ten */
 .ten{margin-top:40px}
@@ -140,6 +147,7 @@ footer p{max-width:90ch;text-wrap:pretty}
   .ten>li{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:18px 32px}.brings{grid-column:1/-1;padding-left:72px}
   .facts{grid-template-columns:repeat(2,minmax(0,1fr))}
   .sites{grid-template-columns:repeat(2,minmax(0,1fr))}.steps,.fails{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .key,.points{grid-template-columns:repeat(2,minmax(0,1fr))}
   .split{gap:36px 40px}.big i{width:max(3px,calc(var(--s)*1.2px))}
   .bench li{grid-template-columns:40px minmax(0,1fr) 84px minmax(0,1.3fr)}.bench p{grid-column:2/-1}
 }
@@ -151,7 +159,7 @@ footer p{max-width:90ch;text-wrap:pretty}
   .lanes{grid-template-rows:repeat(10,45px)}.lanes li{grid-template-columns:32px minmax(0,1fr);gap:0 10px;padding-left:7px;align-content:center}.lanes .logo{width:32px;height:32px;border-radius:9px;grid-row:span 2}
   .lanes b{font-size:16px;line-height:1.2}.lanes li span:not(.logo){font-size:14px;line-height:1.25}.lanes em{display:none}
   .back{margin:10px 88px 0 38px;height:44px}.back p{width:200px;font-size:16px;line-height:1.3;padding:0 10px;white-space:normal}
-  .key{margin-top:42px}
+  .key{margin-top:42px;gap:14px}.key,.points{grid-template-columns:minmax(0,1fr)}.points{gap:16px;margin-top:20px}
   .ten{margin-top:28px}.ten>li{grid-template-columns:minmax(0,1fr);gap:18px;padding:26px 0 8px}
   .who{grid-template-columns:48px minmax(0,1fr);gap:4px 14px}.who .logo{width:48px;height:48px;grid-row:span 2;border-radius:12px}.who .rec{grid-column:1/-1;margin-top:4px}
   .meas{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;align-items:end}.meas dd{font-size:20px}.meas dt{font-size:15px}
@@ -179,7 +187,7 @@ footer p{max-width:90ch;text-wrap:pretty}
 <main>
 <div class="wrap top">
   <h1>One camera, ten <span class="nb">sign-ins</span>, /*NTEN*/ <span class="nb">cam sites</span></h1>
-  <p class="lead">Those /*NTEN*/ sites get /*P10*/ of every 100 visits to cam sites. The plan: she goes live once, HALO sends her picture to each sign-in, and every chat and tip comes back to one screen. Today Chaturbate runs, and the other nine follow one at a time.</p>
+  <p class="lead">Those /*NTEN*/ sites get /*P10*/ of every 100 visits to cam sites. Today Chaturbate runs. The other nine follow one at a time.</p>
   <div class="pic">
     /*PHONE*/
     <svg class="wire" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path vector-effect="non-scaling-stroke" d="M0 50H100"/></svg>
@@ -188,42 +196,62 @@ footer p{max-width:90ch;text-wrap:pretty}
     <ul class="lanes">/*LANES*/</ul>
   </div>
   <div class="back"><p>Every chat and tip, on one screen</p></div>
-  <p class="key">On 24 December 2026 only Chaturbate runs on HALO’s new system. The dotted lines are the plan. No second site goes on until three good Chaturbate shows in a row. The most HALO has tried at once is six rooms, in a test on 2 December. The numbers are visits in October 2026, for each site with its sister sites and white labels. So far we have seen the same rooms on /*SAME*/ of the /*NEXTRA*/ extra sites.</p>
+  <ul class="key">
+    <li><svg class="swatch" viewBox="0 0 34 6" aria-hidden="true"><path d="M1 3H33"/></svg><p><b>Running</b> on 24 December 2026.</p></li>
+    <li><svg class="swatch later" viewBox="0 0 34 6" aria-hidden="true"><path d="M2 3H33"/></svg><p><b>The plan.</b> No second site until three good Chaturbate shows in a row.</p></li>
+    <li><b class="n">6</b><p>The most rooms HALO has tried at once, in a test on 2 December.</p></li>
+    <li><b class="n">/*SAME*/</b><p>Of the /*NEXTRA*/ extra sites, the ones where we have seen the same rooms.</p></li>
+  </ul>
+  <p class="src">Visits: Similarweb, October 2026. Each number counts the site with its sister sites and white labels.</p>
 </div>
 
 <section class="wrap" id="ten">
   <h2>Her ten sign-ins</h2>
-  <p class="lead">Ten is the most one creator will get. They are in the order they go on. HALO’s own list has nine sites, and Camster and Flirt4Free should share one sign-in, so that makes eight. XLoveCam and Streamate are our suggestion for the last two places. LiveJasmin and Streamate limit nudity in free chat, so each needs hours of its own. Of the other eight, seven allow the same show on other sites or show how to do it, each with its own conditions. Flirt4Free doesn’t say.</p>
+  <p class="lead">Ten is the most one creator will get. This is the order they go on.</p>
+  <ul class="points">
+    <li><b>Eight from HALO’s list</b><p>The list has nine sites. Camster and Flirt4Free should share one sign-in.</p></li>
+    <li><b>Two we suggest</b><p>XLoveCam and Streamate, for the last two places.</p></li>
+    <li><b>Two need their own hours</b><p>LiveJasmin and Streamate limit nudity in free chat.</p></li>
+    <li><b>One show for the rest</b><p>Seven allow it or show how, with conditions. Flirt4Free doesn’t say.</p></li>
+  </ul>
   <ol class="ten">/*SIGNINS*/</ol>
-  <p class="src">Visits: Similarweb’s estimates for October 2026, each site counted together with its sister sites and white labels. Watching at once: each site’s own public room list, added up once on 23 December 2026 at 13:56 UTC. Sites count in their own ways, and CAM4’s list may be cut short, so read it as an order. Real shows: HALO’s own show record, read on 22 December 2026. Nine of the ten Chaturbate shows, and all shows on the other sites, ran on HALO’s older system, by one creator. Each site’s rules: its own pages, or the guide we name, read between 4 and 24 December 2026.</p>
+  <p class="src">Visits: Similarweb, October 2026. Watching at once: 23 December 2026, 13:56 UTC.</p>
+  <details class="more"><summary>More about these numbers<svg class="open" viewBox="0 0 24 24" aria-hidden="true"><use href="#down"/></svg></summary><ul>
+    <li><b>Visits</b> are estimates. Each site is counted with its sister sites and white labels.</li>
+    <li><b>Watching at once</b> is each site’s own public room list, added up once. Sites count in their own ways, and CAM4’s list may be cut short.</li>
+    <li><b>Real shows</b> are from HALO’s own record, read on 22 December 2026. One Chaturbate show ran on the new system. All the others ran on the older one, by one creator.</li>
+    <li><b>Each site’s rules</b> are from its own pages, or the guide we name, read between 4 and 24 December 2026.</li>
+  </ul></details>
 </section>
 
 <section class="wrap" id="adds">
   <h2>The three biggest bring /*P3*/ of every 100 visits</h2>
-  <p class="lead">Biggest first. Each column is all the sign-ins so far, and the pink part is what the new one adds. The five smallest together add /*PLAST*/.</p>
+  <p class="lead">Biggest first. The pink part is what each one adds. The five smallest together add /*PLAST*/.</p>
   <ol class="climb">/*CLIMB*/</ol>
   <div class="care">
     <div><b>Big doesn’t mean busy</b><p>Stripchat gets more than twice as many visits as Chaturbate. But when we counted, Chaturbate had twice as many people watching.</p></div>
-    <div><b>Visits are to the whole site, not to her room</b><p>Someone who comes 20 times in a month counts 20 times. The number shows how big the street is, not how many people walk into her shop.</p></div>
-    <div><b>More sites may split her attention</b><p><a href="https://wiki.myfreecams.com/wiki/Rules_for_Models">MyFreeCams</a> and <a href="https://livejasminwiki.com/traffic-guide/">a guide for LiveJasmin’s models</a> both warn about it. Nobody at HALO has measured it yet. It is the first thing to check when a second site goes on.</p></div>
-    <div><b>Ten is close to the ceiling</b><p>The ten biggest of all would reach /*PBEST*/ of every 100 visits, and the twenty biggest /*P20*/. After that it is mostly very small sites.</p></div>
+    <div><b>Visits are to the whole site, not to her room</b><p>Someone who comes 20 times counts 20 times. It shows how big the street is, not how many people walk into her shop.</p></div>
+    <div><b>More sites may split her attention</b><p><a href="https://wiki.myfreecams.com/wiki/Rules_for_Models">MyFreeCams</a> and <a href="https://livejasminwiki.com/traffic-guide/">a guide for LiveJasmin’s models</a> both warn about it. HALO has not measured it yet.</p></div>
+    <div><b>Ten is close to the ceiling</b><p>The ten biggest of all would reach /*PBEST*/ of every 100 visits. The twenty biggest, /*P20*/.</p></div>
   </div>
   <p class="src">As a share of the /*BILLION*/ billion visits in October 2026 that Similarweb shows for our /*NCAM*/ cam sites. /*NOFIG*/ of them, mostly small ones, have no figure.</p>
 </section>
 
 <section class="wrap" id="free">
   <h2>/*NEXTRA*/ extra sites, no extra sign-in</h2>
-  <p class="lead">Each sign-in belongs to a network of addresses that run on the main site. Where they show its rooms, fans see her there too, with no extra login and no extra video. So far we have seen that on /*SAME*/ of them.</p>
+  <p class="lead">They belong to the ten sites she signs in to. Where they show the same rooms, fans see her there too.</p>
   <div class="split">
     <div class="defs">
       <div><h3>Sister site</h3><p>The same owner as the main site, or a partner. xHamsterLive and SuperChatLive are Stripchat’s.</p></div>
       <div><h3>White label</h3><p>Somebody else’s address and logo, with the main site’s rooms inside. A big porn site often has one.</p></div>
-      <div><h3>What we saw when we opened them</h3><p>/*SAME*/ of the /*NEXTRA*/ show the same rooms as their main site: /*OPENED*/ when we opened them on 24 December, and xHamsterLive and SuperChatLive in our own test shows of 1 and 2 December. /*RUNS*/ more load from the main site, but we could not match the rooms. /*SENDS*/ just send people on to it, and /*LISTED*/ we could not confirm.</p></div>
-      <div><h3>Two things to watch</h3><p>On Chaturbate she can take herself off these sites, from HALO. And if she blocks a country, we still have to check that each extra site blocks it too.</p></div>
+      <div><h3>What we saw when we opened them</h3><ul class="saw">
+        <li><b>/*SAME*/</b><p>show the same rooms</p></li><li><b>/*RUNS*/</b><p>load from the main site, rooms not matched</p></li>
+        <li><b>/*SENDS*/</b><p>send people on to the main site</p></li><li><b>/*LISTED*/</b><p>not confirmed</p></li></ul></div>
+      <div><h3>Two things to watch</h3><p>On Chaturbate she can take herself off these sites. If she blocks a country, we still have to check each extra site.</p></div>
     </div>
     <div><h3>The twelve biggest</h3><ul class="big">/*BIG*/</ul></div>
   </div>
-  <p class="src">Visits in October 2026, by Similarweb. xHamsterLive and SuperChatLive didn’t open for us on 24 December, so there we go by the test shows.</p>
+  <p class="src">Visits: Similarweb, October 2026. We opened the sites on 24 December. xHamsterLive and SuperChatLive didn’t open for us, but showed our room in the test shows of 1 and 2 December.</p>
 </section>
 
 <section class="wrap" id="bench">
@@ -236,7 +264,7 @@ footer p{max-width:90ch;text-wrap:pretty}
 <section class="all" id="all">
   <div class="wrap">
     <h2>All /*NALL*/ live sites we know</h2>
-    <p class="lead">/*NCAM*/ cam sites, /*NFANS*/ fan sites that can go live, and /*NPLANET*/ other places in the world to go live, from YouTube to live shopping in China.</p>
+    <p class="lead">/*NCAM*/ cam sites in /*NNET*/ networks and on their own, /*NFANS*/ fan sites, and /*NPLANET*/ other places to go live.</p>
   </div>
   <div class="find"><div class="wrap" role="group" aria-label="Find a site">
     <input type="search" placeholder="Find a site" aria-label="Find a site" autocomplete="off">
@@ -246,7 +274,7 @@ footer p{max-width:90ch;text-wrap:pretty}
   <div class="wrap">
     /*GROUPS*/
     <p class="nothing" hidden>No site with that name in our list.</p>
-    <p class="src">From HALO’s own site lists, read on 22 December 2026, with 30 cam sites added on 24 December. Closed sites are left out, or say so. The number is Similarweb’s estimate of visits in October 2026, for the whole site and not only its live part. “Not measured” means we found no figure. The cam sites fall into /*NNET*/ networks, and the rest stand on their own.</p>
+    <p class="src">HALO’s site lists of 22 December 2026, with 30 cam sites added on 24 December. Visits: Similarweb, October 2026, for the whole site and not only its live part.</p>
   </div>
 </section>
 
@@ -255,9 +283,9 @@ footer p{max-width:90ch;text-wrap:pretty}
   <ol class="steps">/*STEPS*/</ol>
   <h3 class="sub">When one site fails</h3>
   <div class="fails">
-    <div><b>What we saw in December</b><p>In 7 of our 8 test shows on several sites, at least one site didn’t come on. In all 7, two or more others came on and stayed on.</p></div>
+    <div><b>What we saw in December</b><p>In 7 of our 8 test shows, at least one site didn’t come on. Two or more others always did, and stayed on.</p></div>
     <div><b>Today</b><p>One site, so nothing else can fail with it. If her picture drops, HALO tries to bring it back.</p></div>
-    <div><b>Planned</b><p>Each site gets its own lane. One that fails tries a few times, then drops out and says so. It can’t slow or stop Chaturbate.</p></div>
+    <div><b>Planned</b><p>A site that fails tries a few times, then drops out and says so. It can’t slow or stop Chaturbate.</p></div>
   </div>
 </section>
 
