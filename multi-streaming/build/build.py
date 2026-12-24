@@ -12,7 +12,7 @@ from pathlib import Path
 HERE = Path(__file__).parent
 CB = HERE.parent.parent / 'chaturbate'
 data = lambda p, kind: f'data:{kind};base64,' + b64encode(p.read_bytes()).decode()
-SAYS = {'run': 'Running', 'tried': 'Tried on air, off now', 'made': 'Made, never on air', 'none': 'Not started', 'not': 'Not for this show'}
+SAYS = {'run': 'Running', 'tried': 'Tried on air, off now', 'made': 'Made, never on air', 'part': 'Partly made, never on air', 'none': 'Not started', 'not': 'Not for this show'}
 ring = lambda s: f'<svg class="r {s}" aria-hidden="true"><use href="#{s}"/></svg>'
 LOGOS = {p.stem: data(p, 'image/png') for p in (HERE / 'logos').glob('*.png')}
 
@@ -41,7 +41,8 @@ pct = lambda p: f'{p:.0f}%' if p >= 3 else f'{p:.1f}%'
 
 # HALO's state on a site, by the name in the list. Anything not named here is not started.
 STATE = {'Chaturbate': 'run', **dict.fromkeys(['CamSoda', 'Stripchat', 'xHamsterLive', 'SuperChatLive', 'Cam4', 'LiveJasmin'], 'tried'),
-         **dict.fromkeys(['BongaCams', 'MyFreeCams', 'Flirt4Free', 'XLoveCam', 'Amateur.tv', 'ManyVids (MV Live)', 'Streamate', 'Fansly Live', 'LoyalFans'], 'made')}
+         **dict.fromkeys(['BongaCams', 'MyFreeCams', 'Flirt4Free', 'XLoveCam', 'Amateur.tv'], 'made'),
+         **dict.fromkeys(['Streamate', 'ManyVids (MV Live)', 'Fansly Live', 'LoyalFans'], 'part')}
 assert set(STATE) <= {s['n'] for s in sites}, set(STATE) - {s['n'] for s in sites}
 CLOSED = {'Cherry.tv': 'Closed on 1 November 2025', 'Webcamsex.se': 'Closed'}
 
@@ -91,7 +92,7 @@ def door(g, more):
 def row(s):
     state, g = STATE.get(s['n']), NET.get(s['g'])
     if s['n'] in CLOSED: line = CLOSED[s['n']]
-    elif 'c' in s: line = {'same': f'Shows the same rooms as {g}', 'sends': f'Sends people on to {g}', 'runs': f'Runs on {g}, rooms not compared', 'listed': f'Listed under {g}, not confirmed'}[s['c']] + (f'. {SAYS[state]}' if state else '')
+    elif 'c' in s: line = {'same': f'Shows the same rooms as {g}', 'sends': f'Sends people on to {g}', 'runs': f'Runs on {g}, same rooms not proven', 'listed': f'Listed under {g}, not confirmed'}[s['c']] + (f'. {SAYS[state]}' if state else '')
     else: line = SAYS[state or 'none']
     size = f'<a href="https://www.similarweb.com/website/{s["d"]}/">{visits(s["v"])}</a>' if s['v'] is not None and s['d'] else f'<em>{visits(s["v"])}</em>'
     tags = ' '.join(t for t, on in (('halo', state), ('free', s.get('c') == 'same')) if on)
