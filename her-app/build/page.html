@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex">
 <title>How she goes live with HALO</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14'/%3E%3Ccircle cx='32' cy='32' r='18' fill='none' stroke='%23ff5fa2' stroke-width='6'/%3E%3Ccircle cx='32' cy='32' r='18' fill='none' stroke='%23ffd9ea' stroke-width='3.2'/%3E%3C/svg%3E">
 <meta name="description" content="The whole app a creator uses, screen by screen, from her first day to the end of a show.">
 <style>
 @font-face{font-family:Figtree;src:url(fonts/figtree.woff2) format('woff2');font-weight:400 600;font-display:swap}
@@ -41,6 +42,7 @@ svg.i{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke
 /* what this is */
 .top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:center;padding-top:44px;padding-bottom:52px}
 .top h1{font-size:clamp(34px,4.6vw,60px)}
+.brand{margin:0 0 22px;font:700 27px/1 Montserrat,Figtree,sans-serif;letter-spacing:.06em;white-space:nowrap}.brand b{font:inherit}.brand svg{width:.84em;height:.84em;margin-left:.05em;vertical-align:-.07em;overflow:visible;fill:none;stroke:#ffe3ef;stroke-width:3.5;filter:drop-shadow(0 0 .05em #ff5fa2) drop-shadow(0 0 .2em #ff5fa2)}[data-mode=light] .brand svg{stroke:#d3155f}
 .top .say{margin:20px 0 28px;max-width:54ch;font-size:18px;color:var(--soft);text-wrap:pretty}
 .fan{position:relative;height:430px}
 .fan img{position:absolute;left:50%;top:14px;width:186px;aspect-ratio:390/844;border-radius:26px;border:1px solid var(--line);background:var(--card);box-shadow:var(--shade)}
@@ -281,7 +283,7 @@ function stop(id) { const g = STAGE.get(id), face = STEPS.get(FACE[id]) ?? g.ste
     el('span', {}, el('b', { textContent: g.name }), el('span', { className: 'for', textContent: g.line }), el('span', { className: 'many', textContent: ok ? plural(ok, 'screen', 'screens') : `${bad} faults, each with its way back` }))) }
 function journey() {
   const walk = el('button', { type: 'button', className: 'go', onclick: () => openWalk(0) }, 'Start the walk', icon('right'))
-  const top = el('div', { className: 'wrap top' }, el('div', {}, el('h1', { textContent: 'How she goes live with HALO' }),
+  const top = el('div', { className: 'wrap top' }, el('div', {}, el('p', { className: 'brand', role: 'img', ariaLabel: 'HALO', innerHTML: '<b>HAL</b><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/></svg>' }), el('h1', { textContent: 'How she goes live with HALO' }),
     el('p', { className: 'say', textContent: 'This is the whole app a creator uses, from her first day to the end of a show. Everything from Go Live on is new, and not switched on for creators yet. Start the walk and swipe through it, or open any part of her journey below. She, her fans and every number here are made up.' }), walk),
     el('div', { className: 'fan', ariaHidden: 'true' }, FACES.map((id) => image(STEPS.get(id), { loading: 'eager' }, 'phone'))))
   const parts = PARTS.map((part, i) => { const n = part.ids.length, stops = el('ol', { className: 'stops' }, part.ids.map((id) => el('li', {}, stop(id), part.beside?.[id] && root.dataset.faults === 'yes' && el('div', { className: 'beside' }, stop(part.beside[id])))))
