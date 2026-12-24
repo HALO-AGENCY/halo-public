@@ -1,10 +1,9 @@
 # stage | id | title | line. A line starting with ! is a state where something went wrong.
-@ joining | Joining HALO | Cam's own flow, shown as it is. Nothing in it was changed.
+@ joining | Joining HALO | Cam's own flow, and it works exactly as Cam built it. Only small looks were tidied.
 invite | Her invitation | Five short stages, one open at a time.
 identity | Her ID | A photo of it, checked by her agency.
 details | Her details | Who she is and how to reach her.
 contract | Her contract | Read it, sign it on her phone.
-contract-pdf | The contract, full screen | The whole document, with one Close button.
 preferences | What she's happy to do | Her limits, in her own words.
 voice | Voice notes | Her voice, only with her yes.
 voice-consent | What her voice is used for | Said before she agrees, with Not now beside it.
@@ -13,7 +12,6 @@ onboarding-done | All done | Every stage ticked.
 ! invite-bad | A dead invitation | Says so, and who to ask.
 @ creator-space | Between shows | Cam's Creator Space: her week when she isn't streaming.
 home | Her week | What is on today, what is next, and Go Live.
-space-setup | While she is new | What is still open, and nothing else.
 tasks | Tasks | What to do, by day.
 task-done | Is this done? | Asked once, so a task is never ticked by accident.
 practice | Practice stream | A try-out show nobody sees: pretend chat, tips and a goal, before her first real one.
@@ -115,9 +113,11 @@ live | Live | One chat for every site, over her own picture.
 chat | Her chat | Every site in one list, with a filter and a translation.
 tip | A tip | Who, how much, and what they said.
 goal-reached | Goal reached | A moment, then a new goal in one tap.
+goal-again | After the goal | Back to 0 / 0, so nobody takes the old goal for the new one.
 goal | Set a goal | Name it, price it, send it to her room.
 tip-menu | Tip menu | What fans can tip for.
 tip-menu-item | Change an item | Name, price, and its place on the menu.
+tip-menu-save | Save | It sends by itself, and Save sends it now.
 person | One fan | Who they are to her, one thing to say, what they said, her own note on them.
 person-top | Her top tipper | A gold ring, and a thank you ready to say.
 person-regular | A regular | How many nights they came, tip or no tip.

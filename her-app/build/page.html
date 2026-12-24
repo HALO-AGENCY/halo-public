@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" data-size="phone" data-mode="dark" data-show="new">
+<html lang="en" data-size="phone" data-mode="dark" data-show="new" data-view="map" data-faults="yes">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -54,6 +54,27 @@ section:first-of-type{border-top:0}
 .row h3{margin:14px 0 2px;font-size:17px;font-weight:600;line-height:1.3}
 .row p{margin:0;color:var(--soft);font-size:15px;line-height:1.42;text-wrap:pretty}
 .wrongs{display:flex;align-items:center;gap:10px;margin:0 0 18px;font-size:17px;font-weight:600;color:var(--amber)}
+/* the map: each stage a tree, read from left to right */
+[data-view=map] .pick[data-key=show],[data-view=list] .pick[data-key=faults]{display:none}
+.lane{overflow-x:auto;margin:0 calc(50% - 50vw);padding:6px max(24px,calc(50vw - 656px)) 18px;scrollbar-width:thin;scrollbar-color:var(--raised) transparent}
+.map{position:relative}
+.map svg{position:absolute;inset:0;pointer-events:none;overflow:visible}
+.map path{fill:none;stroke:var(--main);stroke-width:2;opacity:.75}.map path.bad{stroke:var(--amber);stroke-dasharray:5 5}
+.map path.tip{fill:var(--main);stroke:none}.map path.tip.bad{fill:var(--amber);stroke:none}
+.map .go{position:absolute;font-size:13px;line-height:1.25;color:var(--ink);text-align:center;text-wrap:balance;display:flex;align-items:flex-end;justify-content:center}
+.map .go.bad,.map .from.bad{color:var(--amber)}
+.map .or{position:absolute;font-size:13px;color:var(--soft);text-align:center}
+.map .from{position:absolute;display:flex;align-items:center;font-size:14.5px;line-height:1.3;font-weight:600;text-wrap:balance}
+.map .end{position:absolute;display:flex;align-items:center;font-size:13.5px;line-height:1.35;color:var(--soft);text-wrap:pretty}
+.map .step{position:absolute;padding:0;border:0;background:none;text-align:left}
+.map .step img{display:block;width:100%;object-fit:cover;object-position:top;border-radius:12px;border:1px solid var(--line);background:var(--card);transition:transform .2s,border-color .2s}
+[data-size=laptop] .map .step img{border-radius:8px}
+.map .step.bad img{border-color:color-mix(in srgb,var(--amber) 55%,transparent)}
+.map .step:hover img{transform:translateY(-3px);border-color:var(--main)}
+.map .step b{display:block;margin-top:7px;font-size:13.5px;font-weight:600;line-height:1.25;text-wrap:balance}
+.map .step i{font-style:normal;color:var(--soft);font-weight:400;margin-right:5px}
+.key{display:flex;gap:8px 26px;flex-wrap:wrap;color:var(--soft);font-size:15px;padding-top:22px}.key span::before{content:'';display:inline-block;width:26px;border-top:2px solid var(--main);vertical-align:middle;margin-right:9px}.key .bad::before{border-top:2px dashed var(--amber)}
+[data-view=list] .key{display:none}
 footer{padding:44px 0 70px;color:var(--soft);border-top:1px solid var(--line);margin-top:40px}footer p{margin:0 0 8px;max-width:70ch}
 dialog{border:0;padding:0;margin:0;width:100vw;height:100dvh;max-width:none;max-height:none;background:var(--bg);color:var(--ink)}
 .big{height:100%;display:grid;grid-template-rows:auto minmax(0,1fr) auto;padding:14px 20px calc(18px + env(safe-area-inset-bottom))}
@@ -84,16 +105,19 @@ h3 i{font-style:normal;color:var(--soft);font-weight:500;margin-right:7px;font-v
 <header class="wrap">
   <div class="top">
     <h1>How she goes live with HALO</h1>
-    <p>Every screen of the streaming app, in the order she meets them, on a phone and a laptop. Switch on Before and new to see what changed.</p>
+    <p>From the day she joins to the end of a show, on a phone and a laptop. The flow map shows what leads to what. Every screen shows each one, before and now. Press a picture to see it full size.</p>
   </div>
   <nav class="flow" id="flow" aria-label="The steps"></nav>
 </header>
 <div class="bar"><div class="wrap">
+  <div class="pick" data-key="view" role="group" aria-label="Show as"><button value="map">Flow map</button><button value="list">Every screen</button></div>
   <div class="pick" data-key="size" role="group" aria-label="Screen"><button value="phone">Phone</button><button value="laptop">Laptop</button></div>
   <div class="pick" data-key="show" role="group" aria-label="Version"><button value="new">New</button><button value="both">Before and new</button></div>
+  <div class="pick" data-key="faults" role="group" aria-label="Paths"><button value="yes">With what can go wrong</button><button value="no">Only when it goes right</button></div>
   <div class="pick" data-key="mode" role="group" aria-label="Look"><button value="dark">Dark</button><button value="light">Light</button></div>
   <div class="mine"><button type="button" id="copy">Copy my notes</button></div>
 </div></div>
+<div class="wrap key"><span>What she does, and what comes next</span><span class="bad">Something goes wrong, and how it is put right</span></div>
 <main class="wrap" id="main"></main>
 <footer class="wrap"><p>The creator, her fans and every number here are made up.</p>
 <p>Before is the app as it was on 22 December 2026. New is on HALO's test server and is not switched on for creators yet. The welcome steps a new creator takes before her first show are shown as they are: they were not changed.</p></footer>
@@ -105,12 +129,12 @@ h3 i{font-style:normal;color:var(--soft);font-weight:500;margin-right:7px;font-v
 </div></dialog>
 <script>
 const MAP = /*DATA*/null
-const root = document.documentElement, $ = (id) => document.getElementById(id), KEYS = { size: ['phone', 'laptop'], show: ['new', 'both'], mode: ['dark', 'light'] }
+const root = document.documentElement, $ = (id) => document.getElementById(id), KEYS = { view: ['map', 'list'], size: ['phone', 'laptop'], show: ['new', 'both'], mode: ['dark', 'light'], faults: ['yes', 'no'] }
 const asked = new URLSearchParams(location.search)
 // ?notes: going through it to say what to change. The notes stay in this browser and go nowhere until they are copied.
 const noting = asked.has('notes'), KEEP = 'halo-her-app-notes'
 let notes = {}; try { notes = JSON.parse(localStorage.getItem(KEEP)) ?? {} } catch { notes = {} }
-if (noting) { root.dataset.notes = ''; if (!asked.get('show')) root.dataset.show = 'both' }
+if (noting) { root.dataset.notes = ''; if (!asked.get('show')) root.dataset.show = 'both'; if (!asked.get('view')) root.dataset.view = 'list' }
 MAP.flatMap((g) => g.steps).forEach((s, i) => { s.n = i + 1 })
 for (const [k, all] of Object.entries(KEYS)) if (all.includes(asked.get(k))) root.dataset[k] = asked.get(k)
 if (!asked.get('size') && innerWidth > 900) root.dataset.size = 'laptop'
@@ -124,20 +148,53 @@ const card = (s) => { const both = root.dataset.show === 'both'
   const b = el('button', { className: 'shot', type: 'button', onclick: () => open(s.id) }, both && pic(s, 'b', 'Before'), pic(s, 'a', both ? 'New' : ''))
   b.setAttribute('aria-label', `${s.name}, full size`); const mine = noting && notes[s.id]; if (mine) b.lastChild.append(el('span', { className: mine.text ? 'noted' : 'noted ok', textContent: mine.text ? 'Noted' : 'Good' }))
   return el('li', {}, b, el('h3', {}, el('i', { textContent: String(s.n) }), s.name), el('p', { textContent: s.line })) }
+// One stage as a tree. A path runs to the right; the paths that leave its steps hang below it, the rightmost first, so no line crosses another.
+const STEPS = new Map(MAP.flatMap((g) => g.steps).map((s) => [s.id, s])), SVG = 'http://www.w3.org/2000/svg'
+function tree(g) {
+  const phone = root.dataset.size === 'phone', W = phone ? 100 : 176, H = Math.round(phone ? W * 844 / 390 : W * 10 / 16), GO = 118, OR = 34, START = 128, ROW = H + 74
+  const box = el('div', { className: 'map' }), svg = document.createElementNS(SVG, 'svg'), at = new Map(), taken = []; let wide = 0
+  svg.setAttribute('aria-hidden', 'true'); box.append(svg)
+  const put = (className, x, y, w, h, text) => { const e = el('span', { className, textContent: text }); Object.assign(e.style, { left: `${x}px`, top: `${y}px`, width: `${w}px`, height: `${h}px` }); box.append(e); wide = Math.max(wide, x + w) }
+  const line = (d, className) => { const p = document.createElementNS(SVG, 'path'); p.setAttribute('d', d); p.setAttribute('class', className); svg.append(p) }
+  const arrow = (d, x, y, bad) => { line(d, bad); line(`M${x} ${y}l-8 -4.5v9z`, `tip ${bad}`) }
+  // The first row below `after` with room from a to b, and with a clear way down at `drop`.
+  const free = (r, a, b, mine) => (taken[r] ?? []).every(([c, d, whose]) => b <= c || a >= d || (mine && whose === mine))
+  // Paths that leave the same step share their way down. The rows end below everything drawn, so there is always room.
+  const room = (after, a, b, drop, mine) => { for (let r = after + 1; r <= taken.length; r++) if (free(r, a, b) && (drop === null || Array.from({ length: r - after - 1 }, (_, i) => after + 1 + i).every((q) => free(q, drop - 8, drop + 8, mine)))) return r
+    return Math.max(after + 1, taken.length) }
+  const lay = (p) => { const steps = p.steps.filter((s) => STEPS.has(s.id) && src(STEPS.get(s.id), 'a')); if (!steps.length) return
+    const from = at.get(p.from), long = steps.reduce((n, s, i) => n + W + (i ? (s.or ? OR : GO) : 0), 0) + (p.end ? 172 : 16)
+    let x = from ? from.x + W + GO : START; const left = from ? from.x + W / 2 : 0, row = room(from ? from.row : -1, left, x + long, from ? left : null, p.from)
+    ;(taken[row] ??= []).push([left, x + long, from ? p.from : '']); if (from) for (let r = from.row + 1; r < row; r++) (taken[r] ??= []).push([left - 8, left + 8, p.from])
+    const y = row * ROW, mid = y + H / 2, bad = p.wrong ? 'bad' : ''
+    if (from) { const down = from.x + W / 2, top = from.y + H + 46; arrow(`M${down} ${Math.min(top, mid - 10)}V${mid - 10}q0 10 10 10H${x - 6}`, x - 4, mid, bad); put(`go ${bad}`, down + 12, mid - 58, x - down - 24, 52, p.why) }
+    else { put(`from ${bad}`, 0, mid - 45, START - 34, 90, p.why); arrow(`M${START - 28} ${mid}H${x - 6}`, x - 4, mid, bad) }
+    steps.forEach((s, i) => { const S = STEPS.get(s.id)
+      if (i && s.or) { put('or', x, mid - 10, OR, 20, 'or'); x += OR }
+      else if (i) { arrow(`M${x + 6} ${mid}H${x + GO - 6}`, x + GO - 4, mid, bad); put(`go ${bad}`, x + 6, mid - 72, GO - 16, 66, s.by); x += GO }
+      const img = el('img', { src: src(S, 'a'), alt: '', loading: 'lazy', decoding: 'async' }); img.style.height = `${H}px`
+      const b = el('button', { type: 'button', className: `step ${bad}`, onclick: () => open(S.id) }, img, el('b', {}, el('i', { textContent: String(S.n) }), S.name)); Object.assign(b.style, { left: `${x}px`, top: `${y}px`, width: `${W}px` }); box.append(b)
+      at.set(s.id, { x, y, row }); x += W })
+    if (p.end) put('end', x + 14, mid - 50, 150, 100, p.end); wide = Math.max(wide, x)
+    for (const s of [...steps].reverse()) for (const q of g.paths) if (q.from === s.id && (root.dataset.faults === 'yes' || !q.wrong)) lay(q) }
+  for (const p of g.paths) if (p.from === 'start' && (root.dataset.faults === 'yes' || !p.wrong)) lay(p)
+  Object.assign(box.style, { width: `${wide}px`, height: `${taken.length * ROW - 20}px` }); return at.size > 0 && el('div', { className: 'lane' }, box)
+}
 function draw() {
   $('flow').replaceChildren(...MAP.map((g) => { const s = g.steps.find((x) => src(x, 'a')); const a = el('a', { href: `#${g.id}` }, el('span', {}, s && el('img', { src: src(s, 'a'), alt: '' })), el('span', { textContent: g.name })); return a }))
   $('main').replaceChildren(...MAP.map((g) => { const list = (wrong) => g.steps.filter((s) => s.wrong === wrong && src(s, 'a'))
     const ok = list(false), bad = list(true), sec = el('section', { id: g.id }, el('div', { className: 'head' }, el('h2', { textContent: g.name }), el('p', { textContent: g.line })))
+    if (root.dataset.view === 'map') { const t = tree(g); if (t) sec.append(t); return t ? sec : '' }
     if (ok.length) sec.append(el('ul', { className: 'row' }, ...ok.map(card)))
     if (bad.length) sec.append(ok.length ? el('p', { className: 'wrongs', textContent: 'If something goes wrong' }) : '', el('ul', { className: 'row' }, ...bad.map(card)))
     return sec }))
   for (const p of document.querySelectorAll('.pick')) for (const b of p.children) b.setAttribute('aria-pressed', String(root.dataset[p.dataset.key] === b.value))
 }
 for (const p of document.querySelectorAll('.pick')) p.addEventListener('click', (e) => { const b = e.target.closest('button'); if (!b) return
-  const near = [...document.querySelectorAll('.row li')].find((li) => li.getBoundingClientRect().bottom > 120), name = near?.querySelector('h3')?.textContent, was = near?.getBoundingClientRect().top
+  const near = [...document.querySelectorAll('.row li')].find((li) => li.getBoundingClientRect().bottom > 120), name = near?.querySelector('h3')?.textContent, part = [...document.querySelectorAll('main section')].findLast((x) => x.getBoundingClientRect().top < 160)?.id, was = near?.getBoundingClientRect().top
   root.dataset[p.dataset.key] = b.value; draw()
   const q = new URLSearchParams([...Object.keys(KEYS).map((k) => [k, root.dataset[k]]), ...(noting ? [['notes', '1']] : [])]); history.replaceState(null, '', `?${q}${location.hash}`)
-  const again = scrollY > 300 && [...document.querySelectorAll('.row li')].find((li) => li.querySelector('h3').textContent === name); if (again) scrollBy({ top: again.getBoundingClientRect().top - was, behavior: 'instant' }) })
+  const again = scrollY > 300 && [...document.querySelectorAll('.row li')].find((li) => li.querySelector('h3').textContent === name); if (again) scrollBy({ top: again.getBoundingClientRect().top - was, behavior: 'instant' }); else if (part) $(part)?.scrollIntoView({ behavior: 'instant' }) })
 let now = 0
 function show(i) { const all = seen(); now = (i + all.length) % all.length; const { g, s } = all[now], b = src(s, 'b')
   $('pics').replaceChildren(...(b ? [el('figure', {}, el('img', { src: b, alt: `${s.name}, before` }), el('figcaption', { textContent: 'Before' }))] : []), el('figure', {}, el('img', { src: src(s, 'a'), alt: s.name }), el('figcaption', { textContent: 'New' })))
