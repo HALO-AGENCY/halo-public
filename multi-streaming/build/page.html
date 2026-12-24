@@ -44,7 +44,7 @@ symbol .t{stroke:var(--track)}.r.run{stroke:var(--gold)}.r.tried,.r.made{stroke:
 .lanes b{font-size:19px;font-weight:600;line-height:1.25}.lanes span{color:var(--soft);font-size:16px;line-height:1.35}
 .back{position:relative;margin:14px 165px 0 100px;height:62px;border:2.5px solid var(--fill);border-top:0;border-radius:0 0 26px 26px}
 .back::before{content:'';position:absolute;left:-8px;top:-3px;width:12px;height:12px;border:solid var(--fill);border-width:2.5px 0 0 2.5px;transform:rotate(45deg)}
-.back p{position:absolute;left:50%;bottom:0;transform:translate(-50%,50%);background:var(--bg);padding:0 18px;font-size:19px;font-weight:600;text-align:center;white-space:nowrap;text-wrap:balance}
+.back p{position:absolute;left:50%;bottom:0;transform:translate(-50%,50%);background:var(--bg);padding:0 18px;font-size:19px;font-weight:600;text-align:center;width:max-content;text-wrap:balance}
 .key{margin-top:44px;color:var(--soft);font-size:16px;max-width:78ch;text-wrap:pretty}
 
 /* the few that matter */
@@ -62,6 +62,8 @@ symbol .t{stroke:var(--track)}.r.run{stroke:var(--gold)}.r.tried,.r.made{stroke:
 .meas i{display:block;height:8px;border-radius:4px;margin-top:4px;min-width:3px;width:calc(var(--s)*1%);background:var(--main)}.meas div+div i{background:var(--fill)}
 .say b{display:flex;gap:10px;font-weight:600;line-height:24px}.say p{margin-top:6px;color:var(--soft);font-size:17px;max-width:54ch;text-wrap:pretty}
 
+.allowed{margin-top:8px;padding:26px 0 8px;border-top:1px solid var(--line)}.allowed p{margin-top:8px;color:var(--soft);max-width:74ch;text-wrap:pretty}
+
 /* what comes free */
 .two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 56px;margin-top:30px}
 .two p{color:var(--soft);margin-top:4px;text-wrap:pretty}
@@ -71,6 +73,7 @@ symbol .t{stroke:var(--track)}.r.run{stroke:var(--gold)}.r.tried,.r.made{stroke:
 .doors ul li{display:flex;align-items:center;gap:9px;padding:9px 16px 9px 11px;border:0;border-radius:24px;background:var(--raised);font-weight:500;line-height:1.3;overflow-wrap:anywhere}
 .doors ul li.logo-in{padding-left:9px}.doors ul .logo{width:28px;height:28px;border-radius:7px}
 .doors ul svg{width:20px;height:20px;fill:none;stroke:var(--main);stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.doors ul .plus{background:none;padding-left:4px;color:var(--soft)}
 .doors small{font-size:15px;color:var(--soft);font-weight:400;font-variant-numeric:tabular-nums;white-space:nowrap}
 .doors .more{margin-top:12px;color:var(--soft);font-size:16px;text-wrap:pretty}
 
@@ -90,6 +93,7 @@ summary .open{width:20px;height:20px;fill:none;stroke:var(--soft);stroke-width:2
 .sites{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 44px;padding:0 0 24px 56px}
 .sites li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 14px;padding:11px 0;border-top:1px solid var(--line);align-content:start;line-height:1.35}
 .sites b{font-weight:600;overflow-wrap:anywhere}.sites a,.sites em{font-style:normal;font-size:16px;font-variant-numeric:tabular-nums;color:var(--soft);white-space:nowrap}
+.sites a{padding:11px 0;margin:-11px 0}
 .sites p{grid-column:1/-1;font-size:16px;color:var(--soft);overflow-wrap:anywhere}
 .nothing{padding:28px 0;color:var(--soft)}
 
@@ -115,6 +119,7 @@ footer p{max-width:90ch;text-wrap:pretty}footer p+p{margin-top:8px}
 @media (max-width:1020px){
   .pic{grid-template-columns:150px minmax(24px,1fr) 124px minmax(36px,1fr) 250px}.pic .shot{width:150px;border-radius:20px}.halo{width:124px;height:124px;font-size:23px}
   .back{margin:14px 125px 0 75px}
+  .share div{padding:12px 10px;font-size:15px}
   .nets li{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr)}.nets .say{grid-column:1/-1;padding-left:54px}
   .sites{grid-template-columns:minmax(0,1fr)}.steps,.fails{grid-template-columns:repeat(2,minmax(0,1fr))}
   .doors li{grid-template-columns:200px minmax(0,1fr);gap:16px 24px}
@@ -125,7 +130,7 @@ footer p{max-width:90ch;text-wrap:pretty}footer p+p{margin-top:8px}
   .pic{margin-top:32px;grid-template-columns:92px minmax(12px,1fr) 66px minmax(18px,1.2fr) 134px}
   .pic .shot{width:92px;border-radius:14px}.halo{width:66px;height:66px;border-width:3px;font-size:15px;font-weight:400}
   .lanes{min-height:262px}.lanes li{grid-template-columns:30px minmax(0,1fr);gap:0 9px;padding-left:6px}.lanes .logo{width:30px;height:30px;border-radius:8px}.lanes b{font-size:16px}.lanes span{font-size:14px;line-height:1.25}
-  .back{margin:10px 66px 0 46px;height:44px}.back p{white-space:normal;width:220px;font-size:16px;line-height:1.3;padding:0 10px}
+  .back{margin:10px 66px 0 46px;height:44px}.back p{width:220px;font-size:16px;line-height:1.3;padding:0 10px}
   .key{margin-top:40px}
   .share{height:auto;flex-direction:column;gap:4px}.share div{flex:none;height:calc(26px + var(--w)*1.35px);min-height:44px;display:flex;align-items:center;gap:12px;padding:0 14px}.share b{font-size:22px;min-width:58px}
   .nets li{grid-template-columns:minmax(0,1fr);gap:16px}.meas{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.nets .say{padding-left:0}
@@ -174,20 +179,21 @@ footer p{max-width:90ch;text-wrap:pretty}footer p+p{margin-top:8px}
   <p class="lead">So she doesn’t need every site. The four in the picture cover /*FOUR*/ of every 100.</p>
   <div class="share" role="img" aria-label="/*SHARELABEL*/">/*SHARE*/</div>
   <ol class="nets">/*NETS*/</ol>
+  <div class="allowed"><h3>Is she allowed to be on several at once?</h3><p>Yes, on all four. Chaturbate says so in <a href="https://chaturbate.com/terms/">its terms</a>, as long as she doesn’t advertise another live site in her room. CamSoda <a href="https://www.camsoda.com/support/faq/general-rules-for-broadcasting">says yes</a>, except during a private show there. Stripchat’s <a href="https://support.stripchat.com/hc/en-us/articles/15307096703889-How-does-Stripchat-work-guide-for-models-and-studios">guide for models</a> expects it, and BongaCams <a href="https://en.bongamodels.com/faq">explains how to set it up</a>. Read on 24 December 2026.</p></div>
   <p class="src">Visits: Similarweb’s estimates for October 2026, for each site with its sister sites and white labels, as a share of the 2.11 billion visits measured. /*NOFIG*/ of our 288 cam sites have no figure. Watching: each site’s own public room list, added up once on 23 December 2026 at 13:56 UTC. Sites count in their own ways, so read it as an order. Test shows: HALO’s own record of the 11 shows on 1 and 2 December 2026, with the camera covered.</p>
   <p class="src">Camera Prive (39.4 million visits) and AdultWork (22.9 million) are also bigger than CamSoda. HALO has not started on either.</p>
 </section>
 
 <section class="wrap" id="free">
   <h2>One login opens more doors</h2>
-  <p class="lead">Some sites show the same rooms under another address. She is in the same room, with no extra login and no extra video.</p>
+  <p class="lead">Some sites show the same rooms under another address. She is in the same room, with no extra login and no extra video. We checked: /*NFREE*/ addresses come free with the four sites in the picture.</p>
   <div class="two">
     <div><h3>Sister site</h3><p>Has the same owner as the main site, or is its partner.</p></div>
     <div><h3>White label</h3><p>Somebody else’s address, showing the main site’s rooms.</p></div>
   </div>
   <ul class="doors">/*DOORS*/</ul>
-  <p class="src">The names in the bubbles were seen: on 23 December 2026 we compared the rooms on each with the main site’s, and xHamsterLive and SuperChatLive were on air with Stripchat in our own test shows. The small numbers are visits in October 2026, by Similarweb.</p>
-  <p class="src">On Chaturbate she can take herself off these sites from HALO. A country she blocks on Chaturbate still has to be checked on each of them.</p>
+  <p class="src">Checked on 24 December 2026: we opened each address and compared its first rooms with the main site’s at the same moment. xHamsterLive and SuperChatLive didn’t open for us, so for those we go by our test shows of 1 and 2 December. The small numbers are visits in October 2026, by Similarweb. The other networks work the same way, and are in the list below.</p>
+  <p class="src">On Chaturbate she can take herself off these sites, from HALO. If she blocks a country there, we still have to check that each of them blocks it too.</p>
 </section>
 
 <section id="all">
@@ -197,13 +203,13 @@ footer p{max-width:90ch;text-wrap:pretty}footer p+p{margin-top:8px}
   </div>
   <div class="find"><div class="wrap" role="group" aria-label="Find a site">
     <input type="search" placeholder="Find a site" aria-label="Find a site" autocomplete="off">
-    <button value="" aria-pressed="true">All</button><button value="halo" aria-pressed="false">HALO has a start</button><button value="seen" aria-pressed="false">Comes free, seen</button>
+    <button value="" aria-pressed="true">All</button><button value="halo" aria-pressed="false">HALO has a start</button><button value="free" aria-pressed="false">Same rooms</button>
     <p aria-live="polite"></p>
   </div></div>
   <div class="wrap">
     /*GROUPS*/
     <p class="nothing" hidden>No site with that name in our list.</p>
-    <p class="src">From HALO’s own site list, read on 22 December 2026. The number is Similarweb’s estimate of visits in October 2026, for the whole site. “Not measured” means we found no figure. “Listed” means our list puts it under that network, and we have not compared the rooms.</p>
+    <p class="src">From HALO’s own site list, read on 22 December 2026. The number is Similarweb’s estimate of visits in October 2026, for the whole site. “Not measured” means we found no figure. On 24 December 2026 we tried all /*NFRONT*/ sister sites and white labels: /*NSAME*/ show the same rooms as their main site, and 7 didn’t open for us.</p>
   </div>
 </section>
 

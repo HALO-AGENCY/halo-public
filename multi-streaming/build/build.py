@@ -1,8 +1,11 @@
 """Writes ../index.html, one file with everything in it, from page.html and sites.json.
 Run: python3 -I multi-streaming/build/build.py
-sites.json is HALO's site list of 22 Dec 2026: n name, d address, g network, k parent/sister/label/own, v visits in Oct 2026, seen = same rooms seen on 23 Dec."""
+sites.json is HALO's site list of 22 Dec 2026: n name, d address, g network, k parent/sister/label/own, v visits in Oct 2026,
+c what we saw when we opened it on 24 Dec: same = shows the same rooms as the main site, sends = sends people on to it,
+runs = its own page names or loads from the main site, listed = none of these."""
 import json
 from base64 import b64encode
+from collections import Counter
 from html import escape
 from pathlib import Path
 
@@ -45,12 +48,12 @@ CLOSED = {'Cherry.tv': 'Closed on 1 November 2025', 'Webcamsex.se': 'Closed'}
 # the few that matter: key, name, with, people watching on 23 Dec, state, headline, why
 PLAN = [
     ('chaturbate', 'Chaturbate', 'Most people watching', 534863, 'run', 'Running', 'Alone, until it is right. HALO sends her picture, reads chat and tips, and sets her goal, menu and blocked places.'),
-    ('camsoda', 'CamSoda', 'With Camversity', 98670, 'tried', 'Next. Tried on air, off now', 'Small in visits, but the easiest to add: nothing for her to press there. On air in 7 of 8 test shows, in 26 to 115 seconds.'),
+    ('camsoda', 'CamSoda', 'With five white labels', 98670, 'tried', 'Next. Tried on air, off now', 'Small in visits, but the easiest to add: nothing for her to press there. On air in 7 of 8 test shows, in 26 to 115 seconds.'),
     ('stripchat', 'Stripchat', 'With xHamsterLive and SuperChatLive', 268499, 'tried', 'Third. Tried on air, off now', 'The biggest by visits. On air in 7 of 8 test shows. It doesn’t take HALO’s picture directly yet, only through a browser, so we ask Stripchat for that first.'),
-    ('bongacams', 'BongaCams', 'Six smaller sister sites listed', 74791, 'made', 'Fourth. Made, never on air', 'She has to press Start there herself, and its rules let nobody else use her login.'),
+    ('bongacams', 'BongaCams', 'With five smaller sister sites', 74791, 'made', 'Fourth. Made, never on air', 'She has to press Start there herself, and its rules let nobody else use her login.'),
 ]
 LATER = [
-    ('livejasmin', 'LiveJasmin', 'With LivePrivates', None, 'not', 'Not with this show', 'We don’t do that one with the same camera, because <a href="https://livejasminwiki.com/visitor-handling-and-chat-behavior/">a guide for its models</a> says no nudity in free chat. The guide isn’t official. It would be a shift of its own, later. On air in 2 of 8 test shows.'),
+    ('livejasmin', 'LiveJasmin', 'With LivePrivates', None, 'not', 'Not with this show', 'We don’t do that one with the same camera, because <a href="https://livejasminwiki.com/visitor-handling-and-chat-behavior/">a guide for its models</a> says she must stay covered in free chat. The guide isn’t official. It would be a shift of its own, later. On air in 2 of 8 test shows.'),
     ('streamate', 'Streamate', 'With Jerkmate', None, 'not', 'Not with this show', 'Same reason. <a href="https://streamatehelp.com/wp-content/uploads/2022/05/code-of-conduct-May-2022.pdf">Its rules of May 2022</a> ban nudity below the waist in free chat.'),
     ('cam4', 'CAM4', 'Our list has 21 white labels', 8916, 'tried', 'Later. Tried on air, off now', 'It fits the show, but it is slow: 81 to 257 seconds to come on, in 6 of 10 test shows. Its count of people watching may be cut short.'),
     ('myfreecams', 'MyFreeCams', 'No sister sites known', None, 'made', 'Later. Made, never on air', 'It fits the show, but brings about 1 visit in 100. After four sites, each extra one adds little.'),
@@ -65,38 +68,33 @@ def net(row):
             f'<div class="say"><b>{ring(state)}{head}</b><p>{why}</p></div></li>\n')
 
 
-# what comes free
+# what comes free, for the four in the picture
 DOORS = [
-    ('chaturbate', '17 more are listed under Chaturbate, not checked by us.'),
-    ('stripchat', '4 more are listed, not checked. pornhdmate sends people on to Stripchat.'),
-    ('camsoda', '5 more are listed, not checked.'),
-    ('livejasmin', '21 more are listed, not checked.'),
-    ('flirt4free', '29 more are listed, not checked.'),
-    ('xlovecam', '3 more are listed, not checked.'),
+    ('chaturbate', '{same} addresses show the same rooms. {sends} more send people on to Chaturbate, and {runs} show some of its rooms.'),
+    ('stripchat', 'Both were on air with Stripchat in our own test shows. pornhdmate.com sends people on to it. {runs} more run on Stripchat.'),
+    ('camsoda', '{same} addresses show the same rooms. camsoda1.com sends people on to CamSoda.'),
+    ('bongacams', '{runs} sister sites use BongaCams’ own page and picture store. We have not compared their rooms.'),
 ]
 FRONT_LOGO = {'xHamsterLive': 'xhamsterlive', 'SuperChatLive': 'superchatlive'}
 KIND = {'sister': 'sister site', 'label': 'white label', 'parent': 'main site', 'own': ''}
+checked = lambda g: Counter(s['c'] for s in by[g] if 'c' in s)
 
 
 def door(g, more):
-    seen = [s for s in by[g] if s['seen']]
-    rest = len(by[g]) - 1 - len(seen)
-    assert more.startswith(f'{rest} more'), (g, rest, more)
+    show = [s for s in by[g] if s.get('c') == ('runs' if g == 'bongacams' else 'same')]
     pill = lambda s: (f'<li class="logo-in"><img class="logo" src="{LOGOS[FRONT_LOGO[s["n"]]]}" width="96" height="96" alt="">' if s['n'] in FRONT_LOGO else '<li><svg aria-hidden="true"><use href="#door"/></svg>') + f'<span>{escape(s["n"])} <small>{visits(s["v"])}</small></span></li>'
-    main = by[g][0]
-    return f'<li><div class="who">{logo(g, NET[g])}<h3>{NET[g]}</h3><p>{visits(main["v"])} visits itself</p></div><div><ul>{"".join(map(pill, seen))}</ul><p class="more">{more}</p></div></li>\n'
+    rest = f'<li class="plus">and {len(show) - 6} more</li>' if len(show) > 6 else ''
+    return f'<li><div class="who">{logo(g, NET[g])}<h3>{NET[g]}</h3><p>{visits(by[g][0]["v"])} visits itself</p></div><div><ul>{"".join(map(pill, show[:6]))}{rest}</ul><p class="more">{more.format(**checked(g))}</p></div></li>\n'
 
 
 # every site
 def row(s):
     state, g = STATE.get(s['n']), NET.get(s['g'])
     if s['n'] in CLOSED: line = CLOSED[s['n']]
-    elif s['seen'] and not state: line = f'Comes free with {g}, seen'
-    elif s['seen']: line = f'Comes free with {g}, seen. {SAYS[state]}'
-    elif s['k'] in ('sister', 'label'): line = f'Listed as a {KIND[s["k"]]} of {g}'
+    elif 'c' in s: line = {'same': f'Shows the same rooms as {g}', 'sends': f'Sends people on to {g}', 'runs': f'Runs on {g}, rooms not compared', 'listed': f'Listed under {g}, not confirmed'}[s['c']] + (f'. {SAYS[state]}' if state else '')
     else: line = SAYS[state or 'none']
     size = f'<a href="https://www.similarweb.com/website/{s["d"]}/">{visits(s["v"])}</a>' if s['v'] is not None and s['d'] else f'<em>{visits(s["v"])}</em>'
-    tags = ' '.join(t for t, on in (('halo', state), ('seen', s['seen'])) if on)
+    tags = ' '.join(t for t, on in (('halo', state), ('free', s.get('c') == 'same')) if on)
     addr = f'{escape(s["d"])}. ' if s['d'] and s['d'].lower() != s['n'].lower() else ''
     q = ' '.join((s['n'], s['d'], g or '', KIND[s['k']])).lower()
     return f'<li data-q="{escape(q)}" data-t="{tags}"><b>{escape(s["n"])}</b>{size}<p>{addr}{line}</p></li>'
@@ -116,7 +114,7 @@ def group(g):
 
 STEPS = [
     ('Her phone sends one picture', 'She presses Go Live in a phone or laptop browser. A second site costs her phone nothing.', 'run', 'Works, in real Chaturbate shows'),
-    ('HALO copies it to each room', 'Today the strictest site sets the picture for all of them. Planned: a smaller copy, only for the sites that need one.', 'tried', 'Tried with up to six rooms, 2 December'),
+    ('HALO copies it to each room', 'With several sites on, the strictest one sets the picture for all of them. Planned: a smaller copy, only for the sites that need one.', 'tried', 'Tried with up to six rooms, 2 December'),
     ('HALO looks from outside', 'It opens her room the way a fan does, to see that she is really on.', 'tried', 'Used in the December test shows'),
     ('Chat and tips come back', 'All in one feed, on one screen. On 1 December a fan’s “Hey” reached her app from Stripchat.', 'run', 'Works on Chaturbate. Made for the other three'),
     ('A private show clears her other rooms', 'HALO creators don’t do private shows. If one starts anyway, her other rooms go off air, so nobody sees it for free.', 'made', 'Made. Not watched yet in two real rooms'),
@@ -124,8 +122,8 @@ STEPS = [
 ]
 NEXTS = [
     ('Three good Chaturbate shows in a row', 'This is the work now. On air within 30 seconds, sharp and steady, and off within a minute of End. On 22 December: none of the three yet.'),
-    ('One card for each site, one state for each login', 'HALO checks every login each day, so a dead one is found at noon and not when she presses Go Live. Waits for the three shows.'),
-    ('Two pretend sites, one broken on purpose', 'The healthy one must not lose a single picture. Waits for the cards.'),
+    ('One card for each site, one state for each login', 'HALO will check every login each day, so a dead one is found at noon and not when she presses Go Live. Waits for the three shows.'),
+    ('Two pretend sites, one broken on purpose', 'The healthy one must not lose a single picture. That shows that one site can’t hurt another. Waits for the cards.'),
     ('Chaturbate and CamSoda together', 'In our own rooms, with a real camera. Three shows of 15 minutes, and strangers see both.'),
     ('Stripchat and its two sister sites', 'Waits for Stripchat to take HALO’s picture directly, or for three good shows through the browser. We ask Stripchat in writing.'),
     ('BongaCams', 'Waits for its account to pass review, and for an answer on who may sign in.'),
@@ -135,7 +133,7 @@ rest = 100 - sum(part[g] for g in ('stripchat', 'chaturbate', 'livejasmin', 'bon
 SHARE = [('Stripchat', part['stripchat']), ('Chaturbate', part['chaturbate']), ('LiveJasmin', part['livejasmin']), ('All others', rest + part['bongacams'])]
 measured = sum(s['v'] is not None for s in cam)
 print(f"cam sites {len(cam)}, measured {measured}, networks {len(NET)}, in networks {sum(len(by[g]) for g in NET)}, "
-      f"sisters {sum(s['k'] == 'sister' for s in cam)}, white labels {sum(s['k'] == 'label' for s in cam)}, seen {sum(s['seen'] for s in cam)}, visits {total:,}")
+      f"sisters {sum(s['k'] == 'sister' for s in cam)}, white labels {sum(s['k'] == 'label' for s in cam)}, checked {dict(Counter(s['c'] for s in cam if 'c' in s))}, visits {total:,}")
 fills = {
     'FIGTREE': data(CB / 'fonts/figtree.woff2', 'font/woff2'), 'MONTSERRAT': data(CB / 'fonts/montserrat.woff2', 'font/woff2'),
     'PHONE': (f'<picture><source media="(prefers-color-scheme: light)" srcset="{data(CB / "img/live-a-phone-light.webp", "image/webp")}">'
@@ -146,7 +144,7 @@ fills = {
     'SHARE': ''.join(f'<div style="--w:{p:.1f}"><b>{p:.0f}%</b>{n}</div>' for n, p in SHARE),
     'NETS': ''.join(map(net, PLAN + LATER)), 'NOFIG': str(len(cam) - measured),
     'DOORS': ''.join(door(*d) for d in DOORS),
-    'NCAM': str(len(cam)), 'NGROUPED': str(sum(len(by[g]) for g in NET)), 'NNET': str(len(NET)),
+    'NCAM': str(len(cam)), 'NFREE': str(sum(checked(g)['same'] for g, _ in DOORS)), 'NSAME': str(sum(s.get('c') == 'same' for s in cam)), 'NFRONT': str(sum('c' in s for s in cam)), 'NGROUPED': str(sum(len(by[g]) for g in NET)), 'NNET': str(len(NET)),
     'GROUPS': ''.join(map(group, [*sorted(NET, key=lambda g: -part[g]), 'own', 'apps', 'fans'])),
     'STEPS': ''.join(f'<li><h3>{a}</h3><p>{b}</p><p class="st">{ring(s)}{c}</p></li>' for a, b, s, c in STEPS),
     'NEXTS': ''.join(f'<li{" class=first" if not i else ""}><b>{a}</b><p>{b}</p></li>' for i, (a, b) in enumerate(NEXTS)),
