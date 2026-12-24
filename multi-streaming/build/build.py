@@ -63,13 +63,13 @@ TEN = [
     ('chaturbate', 'Chaturbate', 534863, 'run', 'Running now', 'All 10 real shows came on, usually within half a minute. It is the only site on HALO’s new system so far.',
      f'A live video of her face and of her ID, says {a("https://chaturbate.com/terms/", "its terms")}.',
      f'{a("https://chaturbate.com/terms/", "Allowed")}, as long as she doesn’t advertise another live site in her room.', NOPAY,
-     'HALO can also change her goal, her tip menu and her room title there, in 3 to 6 seconds.'),
-    ('stripchat', 'Stripchat', 268499, 'tried', 'Works, but not every time', '4 of 7 real shows came on, after 2 to 14 minutes. The last was on 15 December.',
+     'HALO can also change her goal, her tip menu and her room title there. It took 3 to 6 seconds in our own room on 24 December.'),
+    ('stripchat', 'Stripchat', 268499, 'tried', 'Worked at times, older system', '4 of 7 real shows came on, after 2 to 14 minutes. The last was on 15 December.',
      f'Her documents, a photo and a live selfie. {a("https://support.stripchat.com/hc/en-us/articles/4410734320785-What-documents-do-I-need-to-upload-to-create-my-account", "Usually checked within 24 hours")}.',
      f'Allowed in public chat. A private show {a("https://support.stripchat.com/hc/en-us/articles/4410728008977-Community-Guidelines", "must not be free anywhere else")}.',
      f'{a("https://support.stripchat.com/hc/en-us/articles/5790317503889-How-much-do-Stripchat-models-make-earnings-per-hour", "$0.05 a token")}.',
      'It doesn’t take HALO’s picture directly yet, only through a browser. Her room also shows on xHamsterLive and SuperChatLive.'),
-    ('livejasmin', 'LiveJasmin', None, 'tried', 'Works, but not every time', '2 of 6 real shows came on, in a lower quality, because LiveJasmin has not allowed outside software on the account yet. The last was on 14 December.',
+    ('livejasmin', 'LiveJasmin', None, 'tried', 'Worked at times, older system', '2 of 6 real shows came on, in a lower quality, because LiveJasmin has not allowed outside software on the account yet. The last was on 14 December.',
      f'Her ID and a selfie holding it. {a("https://livejasminwiki.com/studio-and-single-account-registration/", "Checked in 1 to 3 hours")}.',
      f'Allowed, but a guide for its models says she {a("https://livejasminwiki.com/visitor-handling-and-chat-behavior/", "must stay covered in free chat")}. So it needs hours of its own.',
      f'{a("https://new.modelcenter.livejasmin.com/en/", "Up to 80%")}.',
@@ -82,7 +82,7 @@ TEN = [
      f'Her ID, front and back, and a photo holding it, on {a("https://www.streamatemodels.com/signup", "its sign-up page")}. Then a live check of her face at the start of each show.',
      f'She {a("https://streamatehelp.com/wp-content/uploads/2020/04/performer-agreement-2020-04.pdf", "may work on other sites")} but not mention them. {a("https://streamatehelp.com/wp-content/uploads/2022/05/code-of-conduct-May-2022.pdf", "Its rules of May 2022")} ban nudity below the waist in free chat, so it needs hours of its own.', NOPAY,
      'Its sister site Jerkmate is the bigger name, with 31.6M visits to Streamate’s 4.0M.'),
-    ('cam4', 'CAM4', 8916, 'tried', 'Works, but not every time', '4 of 7 real shows came on, after about 2 minutes. CAM4 sometimes holds the room back. The last was on 15 December.',
+    ('cam4', 'CAM4', 8916, 'tried', 'Worked at times, older system', '4 of 7 real shows came on, after about 2 minutes. CAM4 sometimes holds the room back. The last was on 15 December.',
      f'Her ID and age, {a("https://www.cam4.com/legal/termsofuse", "before the first show")}. It may ask for a live check too.',
      f'{a("https://www.cam4.com/legal/termsofuse", "Allowed")}, but she may not advertise another live site there.', NOPAY,
      f'It has {a("https://www.cam4.com/faq/solo-private-shows", "a button for a private show on another site")}, so nobody on CAM4 sees it for free.'),
@@ -91,7 +91,7 @@ TEN = [
      f'Allowed, but {a("https://wiki.myfreecams.com/wiki/Rules_for_Models", "strongly discouraged")}: MyFreeCams says her attention gets split.',
      f'{a("https://wiki.myfreecams.com/wiki/Payment_Information_for_Models", "$0.05 a token")}.',
      'We know no sister site or white label, so this one brings a single site.'),
-    ('camsoda', 'CamSoda', 98670, 'run2', 'Works in real shows', 'All 7 real shows came on, after 1 to 3 minutes. The last was on 15 December.',
+    ('camsoda', 'CamSoda', 98670, 'tried', 'Worked, on the older system', 'All 7 real shows came on, after 1 to 3 minutes. The last was on 15 December.',
      f'Proof of her age, says {a("https://www.camsoda.com/support/terms", "its terms")}.',
      f'{a("https://www.camsoda.com/support/faq/general-rules-for-broadcasting", "Allowed")}, except during a private show there, or if she took its Exclusive label.',
      f'{a("https://www.camsoda.com/models", "55% or more")}, paid each week.',
@@ -139,7 +139,7 @@ def sign_in(t):
               else '<p>No sister site or white label that we know of.</p>')
     seen_ = f'<dd>{watch:,}<i style="--s:{100 * watch / 534863:.1f}"></i></dd>' if watch else '<dd class="soft">Not published</dd>'
     tag = '<span class="tag">Its own hours</span>' if key in OWN_HOURS else ''
-    return (f'<li id="s-{key}"><div class="who">{logo(key, name)}<h3>{name}{tag}</h3><p class="st">{ring("run" if state == "run2" else state)}{says}</p><p class="rec">{record}</p></div>'
+    return (f'<li id="s-{key}"><div class="who">{logo(key, name)}<h3>{name}{tag}</h3><p class="st">{ring(state)}{says}</p><p class="rec">{record}</p></div>'
             f'<dl class="meas"><div><dt>Visits a month</dt><dd>{visits(size[key])}<i style="--s:{100 * size[key] / size["stripchat"]:.1f}"></i></dd></div>'
             f'<div><dt>Watching at once</dt>{seen_}</div></dl><div class="brings">{sites_}</div>'
             f'<details><summary>Account, rules and pay<svg class="open" viewBox="0 0 24 24" aria-hidden="true"><use href="#down"/></svg></summary><dl class="facts">'
@@ -189,7 +189,7 @@ def bench(row):
 
 
 # HALO's state on a site, by the name in the list. Anything not named here is not started.
-STATE = {'Chaturbate': 'Running now', 'CamSoda': 'Works in real shows', **dict.fromkeys(['Stripchat', 'Cam4', 'LiveJasmin'], 'Works, not every time'),
+STATE = {'Chaturbate': 'Running now', 'CamSoda': 'Worked, on the older system', **dict.fromkeys(['Stripchat', 'Cam4', 'LiveJasmin'], 'Worked at times, older system'),
          **dict.fromkeys(['xHamsterLive', 'SuperChatLive'], 'Seen on air in our tests'),
          **dict.fromkeys(['BongaCams', 'MyFreeCams', 'Flirt4Free', 'Camster', 'XLoveCam', 'Amateur.tv', 'Joystick.tv'], 'Built, never on air')}
 assert set(STATE) <= {s['n'] for s in sites}, set(STATE) - {s['n'] for s in sites}
@@ -283,7 +283,7 @@ fills = {
               f'<img class="shot" src="{data(CB / "img/live-a-phone-dark.webp", "image/webp")}" width="390" height="844" alt="Her phone during a show, with her picture, chat and tips on one screen"></picture>'),
     'LANES': ''.join(map(lane, TEN)), 'WIRES': wires(), 'SIGNINS': ''.join(map(sign_in, TEN)), 'CLIMB': climb(), 'BIG': ''.join(map(big_front, big)), 'BENCH': ''.join(b for _, b in sorted(map(bench, BENCH), reverse=True)),
     'NTEN': str(len(ours)), 'NEXTRA': str(len(extra)), 'P10': f'{share10:.0f}', 'P3': f'{sum(steps[:3]):.0f}', 'PLAST': f'{sum(steps[5:]):.0f}', 'PBEST': f'{reach[10]:.0f}', 'P20': f'{reach[20]:.0f}',
-    'SAME': str(seen['same']), 'RUNS': str(seen['runs']), 'SENDS': str(seen['sends']), 'LISTED': str(seen['listed']),
+    'SAME': str(seen['same']), 'OPENED': str(seen['same'] - 2), 'RUNS': str(seen['runs']), 'SENDS': str(seen['sends']), 'LISTED': str(seen['listed']),
     'NCAM': str(len(cam)), 'NNET': str(len(NET)), 'NFANS': str(len(by['fans'])), 'NPLANET': str(len(planet)), 'NALL': str(len(sites) + len(planet)), 'NOFIG': str(len(cam) - measured), 'BILLION': f'{total / 1e9:.2f}',
     'GROUPS': groups(),
     'STEPS': ''.join(f'<li><h3>{h}</h3><p>{b}</p><p class="st">{ring(s)}{c}</p></li>' for h, b, s, c in STEPS),
