@@ -1,80 +1,32 @@
-"""Builds the flow map of the streaming app: python3 -I build.py <new folder>[,<newer first>] <before folder> [<more before> ...]
-Pictures are <state>-<phone|laptop>-<light|dark>.png, taken by HALO's own picture run on a made-up creator. A later before folder wins."""
-import hashlib, json, re, subprocess, sys
+"""Builds the flow map page: python3 -I build.py <map.json> [--new <folder>[,<newer first>]] [--before <folder>[,<newer first>]]
+map.json is the public part of the map: stages, screens and paths, and nothing else. It is made where the app is made.
+Pictures are <screen>-<phone|laptop>-<dark|light>.png, taken of a made-up creator. Without folders, the pictures already here are used."""
+import argparse, hashlib, json, subprocess
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 PAGE = HERE.parent
 WIDTH = {'phone': 390, 'laptop': 1200}
-
-
-def stages():
-    out = []
-    for raw in (HERE / 'map.txt').read_text().splitlines():
-        if not raw.strip() or raw.startswith('#'):
-            continue
-        parts = [p.strip() for p in raw.lstrip('@! ').split('|')]
-        if raw.startswith('@'):
-            out.append({'id': parts[0], 'name': parts[1], 'line': parts[2], 'steps': []})
-        else:
-            out[-1]['steps'].append({'id': parts[0], 'name': parts[1], 'line': parts[2], 'wrong': raw.startswith('!'), 'has': []})
-    return out
-
-
-def paths(data):
-    """flow.txt: which step leads to which. Every step of the map is on it exactly once."""
-    at, here, done = {g['id']: g for g in data}, None, []
-    for raw in (HERE / 'flow.txt').read_text().splitlines():
-        if not raw.strip() or raw.startswith('#'):
-            continue
-        if raw.startswith('@'):
-            here = at[raw[1:].strip()]
-            here['paths'], own = [], set()
-            continue
-        head, _, rest = raw.lstrip('! ').partition('::')
-        came, _, why = head.partition(':')
-        body, _, end = rest.partition('=>')
-        parts = [p.strip() for p in re.split(r'(-\[.*?\]-|\|)', body)]
-        steps = [{'id': parts[0]}] + [{'id': s, **({'or': 1} if how == '|' else {'by': how[2:-2]})} for how, s in zip(parts[1::2], parts[2::2])]
-        if came.strip() != 'start' and came.strip() not in own:
-            sys.exit(f'flow.txt: {came.strip()} is not above the path that leaves it')
-        own.update(s['id'] for s in steps)
-        done += [s['id'] for s in steps]
-        here['paths'].append({'from': came.strip(), 'why': why.strip(), 'steps': steps, **({'end': end.strip()} if end.strip() else {}), **({'wrong': 1} if raw.startswith('!') else {})})
-    want = [s['id'] for g in data for s in g['steps']]
-    if sorted(want) != sorted(done):
-        sys.exit(f'flow.txt: missing {sorted(set(want) - set(done))}, unknown {sorted(set(done) - set(want))}, twice {sorted({d for d in done if done.count(d) > 1})}')
+VIEWS = [(size, mode) for size in WIDTH for mode in ('dark', 'light')]
 
 
 def main():
-    afters, befores = [Path(p) for p in sys.argv[1].split(',')], [Path(p) for p in sys.argv[2:]]
-    data, jobs = stages(), []
-    paths(data)
-    img = PAGE / 'img'
-    img.mkdir(exist_ok=True)
-    for stage in data:
-        for step in stage['steps']:
-            for size in WIDTH:
-                for mode in ('dark', 'light'):
-                    name = f"{step['id']}-{size}-{mode}"
-                    sources = {'a': next((a / f'{name}.png' for a in afters if (a / f'{name}.png').exists()), None), 'b': next((b / f'{name}.png' for b in reversed(befores) if (b / f'{name}.png').exists()), None)}
-                    for kind, src in sources.items():
-                        if src is None or not src.exists():
-                            continue
-                        step['has'].append(f'{kind}-{size}-{mode}')
-                        jobs.append((src, img / f"{step['id']}-{kind}-{size}-{mode}.webp", WIDTH[size]))
-        for step in stage['steps']:
-            if not any(h.startswith('a-') for h in step['has']):
-                print('no new picture:', step['id'])
-        stage['steps'] = [s for s in stage['steps'] if any(h.startswith('a-') for h in s['has'])]
+    ask = argparse.ArgumentParser()
+    ask.add_argument('map', type=Path)
+    ask.add_argument('--new', default='')
+    ask.add_argument('--before', default='')
+    said = ask.parse_args()
+    data, img, jobs = json.loads(said.map.read_text()), PAGE / 'img', []
+    ids = {s['id'] for g in data for s in g['steps']}
+    for kind, folders in (('a', said.new), ('b', said.before)):
+        for step in sorted(ids) if folders else ():
+            for size, mode in VIEWS:
+                src = next((p for p in (Path(f) / f'{step}-{size}-{mode}.png' for f in folders.split(',')) if p.exists()), None)
+                if src:
+                    jobs.append((src, img / f'{step}-{kind}-{size}-{mode}.webp', WIDTH[size]))
 
-    keep = {dst for _, dst, _ in jobs}
-    for old in img.glob('*.webp'):
-        if old not in keep:
-            old.unlink()
-
-    # A picture made from the same file before is kept: this note, beside the repo and never in it, says what each one was made from.
+    # This note, beside the repo and never in it, says what each picture was made from: the same file is not made twice.
     came = PAGE.parents[1] / 'her-app-pictures-from.json'
     was = json.loads(came.read_text()) if came.exists() else {}
     now = {dst.name: hashlib.sha256(src.read_bytes()).hexdigest()[:16] for src, dst, _ in jobs}
@@ -86,11 +38,21 @@ def main():
 
     with ThreadPoolExecutor(6) as pool:
         list(pool.map(convert, todo))
-    came.write_text(json.dumps(now, separators=(',', ':')))
+    if jobs:
+        came.write_text(json.dumps({**was, **now}, separators=(',', ':')))
+
+    here = {f.stem for f in img.glob('*.webp')}
+    for g in data:
+        for s in g['steps']:
+            s['has'] = [f'{kind}-{size}-{mode}' for size, mode in VIEWS for kind in 'ab' if f"{s['id']}-{kind}-{size}-{mode}" in here]
+    for name in sorted(n for n in here if not any(n.startswith(f'{i}-{k}-') for i in ids for k in 'ab')):
+        print('a picture of no screen on the map:', name)
+    bare = [s['id'] for g in data for s in g['steps'] if not any(h.startswith('a-') for h in s['has'])]
+    if bare:
+        raise SystemExit(f'no picture of {bare}')
     page = (HERE / 'page.html').read_text().replace('/*DATA*/null', json.dumps(data, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/'))
     (PAGE / 'index.html').write_text(page)
-    total = sum(f.stat().st_size for f in img.glob('*.webp'))
-    print(len(todo), 'made anew of', len(jobs), 'pictures,', total // 1024, 'KB,', sum(len(s['steps']) for s in data), 'screens')
+    print(len(todo), 'made anew of', len(jobs), 'pictures;', len(ids), 'screens')
 
 
 main()

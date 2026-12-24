@@ -4,154 +4,327 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex">
-<title>HALO streaming app: every screen</title>
-<meta name="description" content="How a creator goes live with HALO, from her first tap to her night's recap, on a phone and a laptop.">
+<title>How she goes live with HALO</title>
+<meta name="description" content="The whole app a creator uses, screen by screen, from her first day to the end of a show.">
 <style>
 @font-face{font-family:Figtree;src:url(fonts/figtree.woff2) format('woff2');font-weight:400 600;font-display:swap}
 @font-face{font-family:Montserrat;src:url(fonts/montserrat.woff2) format('woff2');font-weight:100 900;font-display:swap}
-:root{--bg:#150c10;--card:#24141b;--raised:#321d26;--ink:#f8f2f5;--soft:#cdbac3;--line:rgba(255,226,238,.15);--main:#ff5fa2;--on:#2a0716;--tint:#45202f;--pink:#ff94c1;--amber:#ffc673;color-scheme:dark}
-[data-mode=light]{--bg:#fbf4f6;--card:#fff;--raised:#f6e8ed;--ink:#2a1019;--soft:#6b515c;--line:rgba(42,16,25,.14);--main:#d3155f;--on:#fff;--tint:#fde6ee;--pink:#b00e4d;--amber:#8a4b00;color-scheme:light}
+:root{--bg:#150c10;--card:#24141b;--raised:#321d26;--ink:#f8f2f5;--soft:#cdbac3;--line:rgba(255,226,238,.15);--main:#ff5fa2;--on:#2a0716;--tint:#45202f;--pink:#ff94c1;--amber:#ffc673;--warn:#33240f;--shade:0 18px 50px rgba(0,0,0,.5);--g:24px;color-scheme:dark}
+[data-mode=light]{--bg:#fbf4f6;--card:#fff;--raised:#f6e8ed;--ink:#2a1019;--soft:#6b515c;--line:rgba(42,16,25,.14);--main:#d3155f;--on:#fff;--tint:#fde6ee;--pink:#b00e4d;--amber:#8a4b00;--warn:#fff1dc;--shade:0 18px 44px rgba(90,30,55,.2);color-scheme:light}
 *{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:84px;-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.5 Figtree,system-ui,sans-serif;transition:background .2s,color .2s}
-h1,h2{font-family:Montserrat,Figtree,sans-serif;font-weight:300;line-height:1.15;margin:0;text-wrap:balance}
-button{font:inherit;color:inherit;cursor:pointer}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.5 Figtree,system-ui,sans-serif}
+h1,h2,h3,p,ul,ol,figure{margin:0;padding:0}ul,ol{list-style:none}
+h1,h2{font-family:Montserrat,Figtree,sans-serif;font-weight:300;line-height:1.14;text-wrap:balance}
+button,input,textarea{font:inherit;color:inherit}button{cursor:pointer;border:0;background:none;padding:0;text-align:left}
+a{color:inherit}img{display:block}
+[hidden]{display:none!important}
 :focus-visible{outline:3px solid var(--ink);outline-offset:3px}
-.wrap{max-width:1360px;margin:0 auto;padding:0 24px}
-.top{padding:56px 0 28px;display:grid;gap:14px}
-.top h1{font-size:clamp(34px,5vw,56px)}
-.top p{margin:0;max-width:62ch;color:var(--soft);font-size:18px;text-wrap:pretty}
-.flow{display:flex;gap:0;overflow-x:auto;padding:14px 24px 26px;margin:0 -24px;scrollbar-width:none}
-.flow::-webkit-scrollbar{display:none}
-.flow a{flex:1 0 118px;display:grid;justify-items:center;gap:10px;text-align:center;text-decoration:none;color:var(--ink);font-weight:500;font-size:14.5px;line-height:1.25;position:relative}
-.flow a>span:first-child{width:74px;height:74px;border-radius:50%;overflow:hidden;border:2px solid var(--line);background:var(--card);position:relative;z-index:1;transition:border-color .2s,transform .2s}
-.flow a:hover>span:first-child{border-color:var(--main);transform:translateY(-3px)}
-.flow img{width:100%;height:100%;object-fit:cover;display:block}
-.flow a+a::before{content:'';position:absolute;top:38px;right:calc(50% + 42px);left:calc(-50% + 42px);height:2px;background:var(--main);opacity:.55}
+svg.i{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.wrap{max-width:1360px;margin:0 auto;padding-left:var(--g);padding-right:var(--g)}
+.go{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 28px;border-radius:27px;background:var(--main);color:var(--on);font-weight:600;font-size:17px;transition:transform .15s}
+.go:active{transform:scale(.97)}
+.quiet{background:var(--tint);color:var(--ink)}
+
+/* the bar */
 .bar{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
-.bar .wrap{display:flex;gap:10px;align-items:center;flex-wrap:wrap;padding-top:10px;padding-bottom:10px}
+.bar .wrap{display:flex;gap:10px;align-items:center;padding-top:9px;padding-bottom:9px}
 .pick{display:flex;background:var(--raised);border-radius:14px;padding:3px}
-.pick button{border:0;background:none;border-radius:11px;min-height:40px;padding:0 15px;font-weight:500;color:var(--soft);white-space:nowrap}
+.pick button{border-radius:11px;min-height:44px;padding:0 15px;font-weight:500;color:var(--soft);white-space:nowrap;text-align:center}
 .pick button[aria-pressed=true]{background:var(--main);color:var(--on);font-weight:600}
-section{padding:52px 0 10px;border-top:1px solid var(--line)}
-section:first-of-type{border-top:0}
-.head{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin-bottom:22px}
-.head h2{font-size:32px}.head p{margin:0;color:var(--soft);font-size:17px}
-.row{display:grid;gap:30px 22px;grid-template-columns:repeat(auto-fill,minmax(var(--w),1fr));margin:0 0 34px;padding:0;list-style:none}
-[data-size=phone]{--w:212px}[data-size=laptop]{--w:400px}
-[data-size=phone][data-show=both]{--w:380px}[data-size=laptop][data-show=both]{--w:620px}
-.row li{min-width:0;display:flex;flex-direction:column}
-.shot{display:flex;gap:10px;padding:0;border:0;background:none;width:100%;text-align:left}
+.tool{display:grid;place-items:center;width:46px;height:50px;border-radius:14px;background:var(--raised);flex:none}
+.tool[aria-expanded=true]{background:var(--main);color:var(--on)}
+#ask{margin-left:auto}#looks-button{display:none}
+.looks{display:flex;gap:10px}
+.mine{display:none}[data-notes] .mine{display:block}.mine button{min-height:50px;border-radius:14px;padding:0 16px;background:var(--main);color:var(--on);font-weight:600;white-space:nowrap}.mine button:disabled{background:var(--raised);color:var(--soft)}
+
+/* what this is */
+.top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:center;padding-top:44px;padding-bottom:52px}
+.top h1{font-size:clamp(34px,4.6vw,60px)}
+.top .say{margin:20px 0 28px;max-width:54ch;font-size:18px;color:var(--soft);text-wrap:pretty}
+.fan{position:relative;height:430px}
+.fan img{position:absolute;left:50%;top:14px;width:186px;aspect-ratio:390/844;border-radius:26px;border:1px solid var(--line);background:var(--card);box-shadow:var(--shade)}
+.fan img:nth-child(1){transform:translateX(-118%) translateY(24px) rotate(-7deg)}
+.fan img:nth-child(2){transform:translateX(18%) translateY(24px) rotate(7deg)}
+.fan img:nth-child(3){transform:translateX(-50%)}
+
+/* her journey, one picture */
+.part{padding:6px 0 0}
+.part>header{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin-bottom:22px}
+.part h2{font-size:30px}.part>header p{color:var(--soft);font-size:17px}
+.stops{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:0}
+.stop{position:relative;display:block;width:100%;padding-right:26px}
+.stop .pic{display:block;position:relative;width:132px;height:172px;border-radius:22px;overflow:hidden;border:2px solid var(--line);background:var(--card);transition:transform .2s,border-color .2s;z-index:1}
+.stop .pic img{width:100%;height:100%;object-fit:cover;object-position:top}
+.stop.foot-first .pic img{object-position:bottom}
+.stop:hover .pic{transform:translateY(-4px);border-color:var(--main)}
+.stop b{display:block;margin-top:14px;font-size:18px;font-weight:600;line-height:1.25;text-wrap:balance}
+.stop .for{display:block;margin-top:4px;color:var(--soft);font-size:15px;line-height:1.42;text-wrap:pretty}
+.stop .many{display:block;margin-top:7px;font-size:14px;color:var(--pink)}
+.stops>li{position:relative}
+.stops>li:not(:last-child)::before{content:'';position:absolute;left:142px;right:9px;top:86px;border-top:2px solid var(--main);opacity:.7}
+.stops>li:not(:last-child)::after{content:'';position:absolute;right:6px;top:81px;border:6px solid transparent;border-left:9px solid var(--main);border-right:0;opacity:.85}
+.stop.bad .pic{border-color:color-mix(in srgb,var(--amber) 60%,transparent)}.stop.bad .many{color:var(--amber)}
+.round{display:flex;align-items:flex-end;justify-content:center;height:40px;margin:16px calc(100%/var(--n) - 66px) 0 64px;border:2px solid var(--main);border-top:0;border-radius:0 0 26px 26px;opacity:.95;position:relative}
+.round::before{content:'';position:absolute;left:-7px;top:-9px;border:6px solid transparent;border-bottom:9px solid var(--main);border-top:0}
+.round span{transform:translateY(50%);background:var(--bg);padding:0 14px;font-size:15px;color:var(--soft)}
+.every{margin-top:46px}.after{margin-top:62px;padding-bottom:20px}
+.apart .stops>li::before,.apart .stops>li::after{display:none}
+.off{margin-top:26px}
+.beside{display:none}
+.break{display:flex;align-items:center;justify-content:space-between;gap:30px;width:100%;padding:20px 24px;border-radius:24px;border:2px dashed color-mix(in srgb,var(--amber) 60%,transparent);background:var(--warn)}.break:hover{border-color:var(--amber)}
+.break b{display:block;font-size:20px;font-weight:600;color:var(--amber)}.break>span:first-child span{display:block;margin-top:3px;max-width:46ch;text-wrap:pretty}
+.few{display:flex;gap:10px}.few img{width:62px;height:92px;object-fit:cover;object-position:top;border-radius:12px;border:1px solid var(--line)}
+
+/* one stage */
+.back{display:inline-flex;align-items:center;gap:8px;min-height:44px;color:var(--soft);font-weight:500}.back:hover{color:var(--ink)}
+.stage{padding-top:22px;padding-bottom:40px}
+.stage>h2{font-size:clamp(30px,3.4vw,44px);margin:8px 0 8px}.stage>.line{font-size:18px;color:var(--soft);max-width:60ch;text-wrap:pretty}
+.here{margin-top:14px;font-size:16px;color:var(--soft);max-width:70ch}.here b{color:var(--ink);font-weight:600}
+.stage>.go{margin:22px 0 6px}
+.key{display:flex;gap:8px 26px;flex-wrap:wrap;color:var(--soft);font-size:15px;padding:18px 0 4px}.key span::before{content:'';display:inline-block;width:26px;border-top:2px solid var(--main);vertical-align:middle;margin-right:9px}.key .bad::before{border-top:2px dashed var(--amber)}
+[data-faults=no] .key .bad{display:none}
+.turn{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:40px;padding-top:22px;border-top:1px solid var(--line)}
+.turn button{display:flex;align-items:center;gap:14px;min-height:72px;border-radius:18px;padding:12px 18px;background:var(--card);border:1px solid var(--line)}
+.turn button:hover{border-color:var(--main)}.turn span{display:block;font-size:14px;color:var(--soft)}.turn b{font-weight:600;font-size:17px;line-height:1.25}.turn .on{grid-column:2;justify-content:flex-end;text-align:right}
+/* a stage as strips, on a narrow screen */
+.path{margin-top:26px}
+.path>h3{font-size:18px;font-weight:600;line-height:1.3;text-wrap:balance}.path>h3 small{display:block;font-size:15px;font-weight:400;color:var(--soft)}
+.strip{display:flex;align-items:flex-start;overflow-x:auto;scroll-snap-type:x proximity;scroll-padding-left:var(--g);margin:12px calc(var(--g)*-1) 0;padding:2px var(--g) 8px;scrollbar-width:none}
+.strip::-webkit-scrollbar{display:none}
+.strip .one{flex:none;scroll-snap-align:start;width:min-content;display:flex;flex-direction:column}
+.strip .one img{height:var(--sh);width:auto;aspect-ratio:var(--ar);object-fit:cover;object-position:top;border-radius:18px;border:1px solid var(--line);background:var(--card)}
+.one b{display:block;margin-top:8px;font-size:15px;font-weight:600;line-height:1.25}.one i{font-style:normal;font-weight:400;color:var(--soft);margin-right:5px}
+.how{flex:none;width:92px;height:var(--sh);display:flex;flex-direction:column;justify-content:center;gap:8px;padding:0 9px;font-size:14px;line-height:1.25;text-align:center;text-wrap:balance}
+.how::after{content:'';height:9px;background:linear-gradient(var(--main),var(--main)) left center/calc(100% - 6px) 2px no-repeat,conic-gradient(from 235deg at 100% 50%,var(--main) 0 70deg,transparent 0) right center/9px 9px no-repeat}
+.how.or{width:40px;color:var(--soft)}.how.or::after{display:none}
+.then{flex:none;width:170px;height:var(--sh);display:flex;align-items:center;padding-left:16px;color:var(--soft);font-size:15px;line-height:1.4;text-wrap:pretty}
+.fault{margin-top:12px;padding:14px 0 6px var(--g);margin-right:calc(var(--g)*-1);border-radius:18px 0 0 18px;background:var(--warn);--sh:158px}
+.fault h4{margin:0 var(--g) 0 0;font-size:16px;font-weight:600;color:var(--amber);line-height:1.3}
+.fault .put{margin:2px var(--g) 8px 0;font-size:15px;line-height:1.4;color:var(--ink)}
+.fault .strip{margin:10px 0 0 calc(var(--g)*-1)}.fault .strip .one img{border-radius:13px}.fault .one b{font-size:14px;max-width:104px}.fault .how{width:76px;font-size:13px}
+.fault .how::after{filter:none;background:linear-gradient(var(--amber),var(--amber)) left center/calc(100% - 6px) 2px no-repeat,conic-gradient(from 235deg at 100% 50%,var(--amber) 0 70deg,transparent 0) right center/9px 9px no-repeat}.fault .how.or{width:14px;padding:0;font-size:0}
+/* a stage as a tree, on a wide one */
+.lane{overflow-x:auto;margin:14px calc(50% - 50vw) 0;padding:6px max(var(--g),calc(50vw - 656px)) 18px;scrollbar-width:thin;scrollbar-color:var(--raised) transparent}
+.map{position:relative}.map svg{position:absolute;inset:0;pointer-events:none;overflow:visible}
+.map path{fill:none;stroke:var(--main);stroke-width:2;opacity:.75}.map path.bad{stroke:var(--amber);stroke-dasharray:5 5}.map path.tip{fill:var(--main);stroke:none}.map path.tip.bad{fill:var(--amber);stroke:none}
+.map .go-on{position:absolute;font-size:14px;line-height:1.25;text-align:center;text-wrap:balance;display:flex;align-items:flex-end;justify-content:center}
+.map .go-on.bad,.map .from.bad{color:var(--amber)}.map .or{position:absolute;font-size:14px;color:var(--soft);text-align:center}
+.map .from{position:absolute;display:flex;align-items:center;font-size:15px;line-height:1.3;font-weight:600;text-wrap:balance}
+.map .end{position:absolute;display:flex;align-items:center;font-size:14px;line-height:1.35;color:var(--soft);text-wrap:pretty}
+.map .step{position:absolute}.map .step img{width:100%;object-fit:cover;object-position:top;border-radius:12px;border:1px solid var(--line);background:var(--card);transition:transform .2s,border-color .2s}
+[data-size=laptop] .map .step img{border-radius:9px}.map .step.bad img{border-color:color-mix(in srgb,var(--amber) 55%,transparent)}.map .step:hover img{transform:translateY(-3px);border-color:var(--main)}
+.map .step b{display:block;margin-top:7px;font-size:14px;font-weight:600;line-height:1.25;text-wrap:balance}.map .step i{font-style:normal;color:var(--soft);font-weight:400;margin-right:5px}
+
+/* every screen */
+.all section{padding:44px 0 6px;border-top:1px solid var(--line)}.all section:first-child{border-top:0;padding-top:30px}
+.head{display:flex;align-items:baseline;gap:6px 14px;flex-wrap:wrap;margin-bottom:22px}.head h2{font-size:30px}.head p{color:var(--soft);font-size:17px}
+.row{display:grid;gap:30px 22px;grid-template-columns:repeat(auto-fill,minmax(var(--w),1fr));margin:0 0 34px}
+[data-size=phone]{--w:212px}[data-size=laptop]{--w:400px}[data-size=phone][data-show=both]{--w:380px}[data-size=laptop][data-show=both]{--w:620px}
+.row li{min-width:0}
+.shot{display:flex;gap:10px;width:100%}[data-show=both] .shot>span:only-of-type{max-width:calc(50% - 5px)}
 .shot>span{flex:1 1 0;min-width:0;position:relative;display:block;border-radius:20px;overflow:hidden;border:1px solid var(--line);background:var(--card);transition:transform .2s,border-color .2s}
-[data-size=laptop] .shot>span{border-radius:12px}
-.shot:hover>span{transform:translateY(-3px);border-color:var(--main)}
-.shot img{display:block;width:100%;height:auto;aspect-ratio:390/844;object-fit:cover;object-position:top}
-[data-size=laptop] .shot img{aspect-ratio:1440/900}
-.tag{position:absolute;left:10px;bottom:10px;font-size:13px;font-weight:600;padding:3px 10px;border-radius:99px;background:rgba(21,12,16,.86);color:#f8f2f5}
-.tag.new{background:var(--main);color:var(--on)}
-.none{display:grid;place-items:center;aspect-ratio:390/844;color:var(--soft);font-size:14.5px;padding:18px;text-align:center}
-[data-size=laptop] .none{aspect-ratio:1440/900}
-.row h3{margin:14px 0 2px;font-size:17px;font-weight:600;line-height:1.3}
-.row p{margin:0;color:var(--soft);font-size:15px;line-height:1.42;text-wrap:pretty}
-.wrongs{display:flex;align-items:center;gap:10px;margin:0 0 18px;font-size:17px;font-weight:600;color:var(--amber)}
-/* the map: each stage a tree, read from left to right */
-[data-view=map] .pick[data-key=show],[data-view=list] .pick[data-key=faults]{display:none}
-.lane{overflow-x:auto;margin:0 calc(50% - 50vw);padding:6px max(24px,calc(50vw - 656px)) 18px;scrollbar-width:thin;scrollbar-color:var(--raised) transparent}
-.map{position:relative}
-.map svg{position:absolute;inset:0;pointer-events:none;overflow:visible}
-.map path{fill:none;stroke:var(--main);stroke-width:2;opacity:.75}.map path.bad{stroke:var(--amber);stroke-dasharray:5 5}
-.map path.tip{fill:var(--main);stroke:none}.map path.tip.bad{fill:var(--amber);stroke:none}
-.map .go{position:absolute;font-size:13px;line-height:1.25;color:var(--ink);text-align:center;text-wrap:balance;display:flex;align-items:flex-end;justify-content:center}
-.map .go.bad,.map .from.bad{color:var(--amber)}
-.map .or{position:absolute;font-size:13px;color:var(--soft);text-align:center}
-.map .from{position:absolute;display:flex;align-items:center;font-size:14.5px;line-height:1.3;font-weight:600;text-wrap:balance}
-.map .end{position:absolute;display:flex;align-items:center;font-size:13.5px;line-height:1.35;color:var(--soft);text-wrap:pretty}
-.map .step{position:absolute;padding:0;border:0;background:none;text-align:left}
-.map .step img{display:block;width:100%;object-fit:cover;object-position:top;border-radius:12px;border:1px solid var(--line);background:var(--card);transition:transform .2s,border-color .2s}
-[data-size=laptop] .map .step img{border-radius:8px}
-.map .step.bad img{border-color:color-mix(in srgb,var(--amber) 55%,transparent)}
-.map .step:hover img{transform:translateY(-3px);border-color:var(--main)}
-.map .step b{display:block;margin-top:7px;font-size:13.5px;font-weight:600;line-height:1.25;text-wrap:balance}
-.map .step i{font-style:normal;color:var(--soft);font-weight:400;margin-right:5px}
-.key{display:flex;gap:8px 26px;flex-wrap:wrap;color:var(--soft);font-size:15px;padding-top:22px}.key span::before{content:'';display:inline-block;width:26px;border-top:2px solid var(--main);vertical-align:middle;margin-right:9px}.key .bad::before{border-top:2px dashed var(--amber)}
-[data-view=list] .key{display:none}
-footer{padding:44px 0 70px;color:var(--soft);border-top:1px solid var(--line);margin-top:40px}footer p{margin:0 0 8px;max-width:70ch}
-dialog{border:0;padding:0;margin:0;width:100vw;height:100dvh;max-width:none;max-height:none;background:var(--bg);color:var(--ink)}
-.big{height:100%;display:grid;grid-template-rows:auto minmax(0,1fr) auto;padding:14px 20px calc(18px + env(safe-area-inset-bottom))}
-.big header{display:flex;justify-content:space-between;align-items:center;gap:12px}
-.big header span{color:var(--soft)}
-.big button.i{min-width:48px;min-height:48px;border-radius:14px;border:0;background:var(--raised);font-size:20px;padding:0 14px}
-.pics{display:flex;justify-content:center;align-items:center;gap:22px;min-height:0;padding:14px 0}
-.pics figure{margin:0;min-width:0;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;flex:0 1 auto}
-.pics img{max-width:100%;max-height:calc(100% - 32px);min-height:0;border-radius:18px;border:1px solid var(--line);object-fit:contain}
-.pics figcaption{color:var(--soft);font-size:15px}
-.big footer{border:0;margin:0;padding:0;display:flex;justify-content:space-between;align-items:center;gap:14px;text-align:center;color:var(--ink)}
-.big footer b{display:block;font-size:19px;font-weight:600}.big footer div span{color:var(--soft)}
-h3 i{font-style:normal;color:var(--soft);font-weight:500;margin-right:7px;font-variant-numeric:tabular-nums}
-.pics figure{cursor:zoom-in}.pics.one figure:not(.pick1){display:none}.pics.one figure{cursor:zoom-out}
-.say{display:none;gap:10px;align-items:stretch;padding:0 0 12px;max-width:720px;margin:0 auto;width:100%}
-[data-notes] .say{display:flex}[data-notes] .big{grid-template-rows:auto minmax(0,1fr) auto auto}
-.say textarea{flex:1;min-width:0;height:52px;resize:none;border:1px solid var(--line);border-radius:16px;background:var(--card);color:var(--ink);font:400 16px/1.35 Figtree,system-ui,sans-serif;padding:8px 14px}
-.say button,.mine button{border:0;border-radius:26px;min-height:52px;padding:0 20px;background:var(--tint);color:var(--ink);font-weight:600;white-space:nowrap}.say button[aria-pressed=true]{background:var(--main);color:var(--on)}
-.mine{display:none}[data-notes] .mine{display:flex;flex:none;align-items:center}.mine button{min-height:46px;background:var(--main);color:var(--on)}.mine button:disabled{background:var(--raised);color:var(--soft)}
-.shot .noted{position:absolute;right:10px;top:10px;font-size:13px;font-weight:600;padding:3px 10px;border-radius:99px;background:var(--main);color:var(--on)}.shot .noted.ok{background:#7fe0b2;color:#06301c}
-@media (max-width:640px){.wrap{padding:0 16px}.flow{margin:0 -16px;padding-left:16px;padding-right:16px}.top{padding-top:34px}
- [data-size=phone]{--w:150px}[data-size=phone][data-show=both]{--w:290px}[data-size=laptop],[data-size=laptop][data-show=both]{--w:290px}
- .row{gap:24px 14px}.bar .wrap{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}.pick{flex:none}.pics{gap:10px}.head h2{font-size:27px}section{padding-top:38px}}
-@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+[data-size=laptop] .shot>span{border-radius:12px}.shot:hover>span{transform:translateY(-3px);border-color:var(--main)}
+.shot img,.none{width:100%;aspect-ratio:390/844;object-fit:contain;object-position:top}[data-size=laptop] .shot img,[data-size=laptop] .none{aspect-ratio:1440/900}
+.none{display:grid;place-items:center;color:var(--soft);font-size:15px;padding:18px;text-align:center}
+.tag{display:block;font-size:15px;font-weight:600;line-height:20px;padding:7px 12px;color:var(--soft)}.tag.new{color:var(--pink)}.track .tag{padding:0 0 8px;text-align:center}
+.noted{position:absolute;right:10px;top:10px;font-size:14px;font-weight:600;padding:3px 10px;border-radius:99px;background:var(--main);color:var(--on)}.noted.ok{background:#7fe0b2;color:#06301c}
+.row h3{margin:14px 0 2px;font-size:17px;font-weight:600;line-height:1.3}.row h3 i{font-style:normal;color:var(--soft);font-weight:500;margin-right:7px}.row p{color:var(--soft);font-size:15px;line-height:1.42;text-wrap:pretty}
+.wrongs{margin:0 0 18px;font-size:17px;font-weight:600;color:var(--amber)}
+.foot{padding-top:30px;padding-bottom:60px;margin-top:44px;color:var(--soft);border-top:1px solid var(--line)}.foot p{margin:0 0 8px;max-width:70ch}
+
+/* the walk: one screen at a time */
+dialog{border:0;padding:0;margin:0;width:100vw;height:100dvh;max-width:none;max-height:none;background:var(--bg);color:var(--ink);overflow:hidden}
+body:has(dialog[open]){overflow:hidden}
+.walk{height:100%;display:grid;grid-template:"head head" auto "track track" minmax(0,1fr) "text text" auto "note note" auto "feet feet" auto/1fr 1fr;padding-bottom:max(14px,env(safe-area-inset-bottom))}
+.walk header{grid-area:head;display:grid;grid-template-columns:82px minmax(0,1fr) 82px;align-items:center;gap:8px;padding:10px 12px 8px}
+.walk header button{width:48px;height:48px;border-radius:14px;background:var(--raised);display:grid;place-items:center}.walk header #compare{width:auto;padding:0 14px;justify-self:end;font-weight:600;font-size:15px}.walk header #compare[aria-pressed=true]{background:var(--main);color:var(--on)}
+.walk header p{text-align:center;font-size:15px;color:var(--soft);line-height:1.3}.walk header p b{display:block;color:var(--ink);font-weight:600;font-size:16px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.far{height:3px;background:var(--raised);grid-column:1/-1;border-radius:2px;overflow:hidden}.far i{display:block;height:100%;background:var(--main);transform-origin:left;transition:transform .25s}
+.track{grid-area:track;display:flex;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;overscroll-behavior:contain;scrollbar-width:none;align-items:center;gap:var(--gap);padding:10px calc((100% - var(--sw))/2);outline:0}
+.track::-webkit-scrollbar{display:none}
+.track figure{flex:none;width:var(--sw);height:100%;scroll-snap-align:center;scroll-snap-stop:always;display:flex;align-items:center;justify-content:center;gap:12px;opacity:.38;transform:scale(.93);transition:opacity .25s,transform .25s}
+.track figure.now{opacity:1;transform:none}
+.track button{position:relative;min-width:0;cursor:zoom-in}
+.track img{max-width:100%;max-height:var(--sh2);width:auto;height:auto;border-radius:22px;border:1px solid var(--line);background:var(--card);box-shadow:var(--shade)}
+.track img.wide{border-radius:12px}
+.text{grid-area:text;padding:4px 14px 12px;text-align:center;min-height:188px}
+.text .by{font-size:15px;color:var(--pink);min-height:23px;font-weight:500}.text .by.bad{color:var(--amber)}
+.text h2{font:600 21px/1.25 Figtree,system-ui,sans-serif;margin:1px 0 3px}.text h2 i{font-style:normal;color:var(--soft);font-weight:400;margin-right:7px}
+.text .line{color:var(--soft);max-width:44ch;margin:0 auto;text-wrap:pretty}.text .ends{margin:6px auto 0;max-width:44ch;text-wrap:pretty}
+.more{display:flex;gap:8px;justify-content:center;margin-top:12px;flex-wrap:wrap}@media (max-width:420px){.more{gap:6px}.more button{padding:0 12px;white-space:nowrap}}
+.more button{min-height:44px;border-radius:22px;padding:0 14px;font-weight:600;font-size:15px;background:var(--tint)}.more .bad{background:var(--warn);color:var(--amber)}
+.side{display:none}
+.feet{grid-area:feet;display:grid;grid-template-columns:54px minmax(0,1fr);gap:10px;padding:0 16px}
+.feet button{min-height:54px;border-radius:27px;font-weight:600;font-size:17px;background:var(--main);color:var(--on);display:flex;align-items:center;justify-content:center;gap:10px;padding:0 20px;min-width:0}
+.feet button span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.feet .prev{background:var(--raised);color:var(--ink);padding:0}.feet .prev:disabled{opacity:.35}
+.note{display:none}[data-notes] .note{grid-area:note;display:flex;gap:10px;padding:0 16px 10px;width:100%;max-width:720px;margin:0 auto}
+.note textarea{flex:1;min-width:0;height:52px;resize:none;border:1px solid var(--line);border-radius:16px;background:var(--card);font-size:16px;line-height:1.35;padding:8px 14px}
+.note button{border-radius:26px;min-height:52px;padding:0 20px;background:var(--tint);font-weight:600}.note button[aria-pressed=true]{background:var(--main);color:var(--on)}
+/* what can go wrong here, what else she can do */
+.sheet{position:absolute;inset:auto 0 0;max-height:78dvh;overflow:auto;background:var(--card);border-radius:24px 24px 0 0;padding:8px 18px calc(24px + env(safe-area-inset-bottom));box-shadow:0 -20px 60px rgba(0,0,0,.45);z-index:3;animation:up .2s ease-out}
+@keyframes up{from{transform:translateY(24px);opacity:0}}
+.dim{position:absolute;inset:0;background:rgba(10,4,7,.55);z-index:2}
+.sheet>header{display:flex;justify-content:space-between;align-items:center;gap:12px;position:sticky;top:-8px;background:var(--card);padding:10px 0;z-index:1}.sheet>header b{font-size:19px;font-weight:600}
+.sheet>header button{width:46px;height:46px;border-radius:14px;background:var(--raised);display:grid;place-items:center;flex:none}
+.other{padding:12px 0;border-top:1px solid var(--line)}.sheet .other:first-of-type{border-top:0}
+.other>b{display:block;font-weight:600;line-height:1.3}.other.bad>b{color:var(--amber)}.other p{font-size:15px;color:var(--soft);line-height:1.4;margin:1px 0 0}
+.other ul{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}.other li button{width:76px;font-size:14px;line-height:1.2}
+.other li img{width:76px;height:112px;object-fit:cover;object-position:top;border-radius:11px;border:1px solid var(--line);margin-bottom:5px;background:var(--bg)}
+.zoom{position:absolute;inset:0;z-index:4;background:var(--bg);overflow:auto;cursor:zoom-out;display:grid;place-items:start center}.zoom img{width:min(100%,560px);height:auto}.zoom img.wide{width:auto;max-width:none;height:min(100dvh,900px)}
+.zoom::after{content:'Tap to close';position:fixed;left:50%;bottom:calc(18px + env(safe-area-inset-bottom));transform:translateX(-50%);padding:9px 18px;border-radius:22px;background:rgba(21,12,16,.88);color:#f8f2f5;font-weight:600;font-size:15px}
+
+/* search */
+#find{width:min(680px,calc(100vw - 24px));height:auto;max-height:min(82dvh,760px);margin:max(9dvh,12px) auto auto;border-radius:24px;border:1px solid var(--line);background:var(--card);overflow:hidden}
+#find[open]{display:flex;flex-direction:column}#find::backdrop{background:rgba(10,4,7,.6)}
+#find form{display:flex;align-items:center;gap:10px;padding:10px 10px 10px 18px;border-bottom:1px solid var(--line)}#find input{flex:1;min-width:0;border:0;background:none;outline:0;height:48px;font-size:18px}
+#find form button{width:46px;height:46px;border-radius:14px;background:var(--raised);display:grid;place-items:center;flex:none}
+#hits{overflow:auto;padding:8px}#hits button{display:flex;align-items:center;gap:14px;width:100%;padding:8px 10px;border-radius:14px}#hits button:hover,#hits button:focus-visible{background:var(--raised);outline-offset:-3px}
+#hits img{width:44px;height:58px;object-fit:cover;object-position:top;border-radius:9px;border:1px solid var(--line);flex:none}#hits b{display:block;font-weight:600;line-height:1.3}#hits span span{color:var(--soft);font-size:15px;line-height:1.35;display:block}#hits p{padding:16px 12px;color:var(--soft)}
+
+@media (min-width:900px){
+ .walk{grid-template:"head head" auto "text track" minmax(0,1fr) "feet track" auto "note track" auto/minmax(340px,400px) minmax(0,1fr);padding-bottom:26px}
+ .walk header{padding:14px 24px 10px}.text{text-align:left;padding:3vh 12px 34px 40px;overflow:auto;min-height:0;scrollbar-width:thin;mask-image:linear-gradient(#000 calc(100% - 34px),transparent)}.text h2{font:300 32px/1.18 Montserrat,Figtree,sans-serif;margin:6px 0 8px}.text h2 i{font-size:20px}.text .line,.text .ends{margin-left:0;font-size:17px}.text .ends{margin-top:12px}
+ .more{display:none}.side{display:block;margin-top:22px}.feet{padding:0 12px 0 40px}[data-notes] .note{padding:12px 12px 0 40px}
+ .side>h3{font-size:16px;font-weight:600;margin:16px 0 2px}.side .other{padding:10px 0}.side .other li button{width:68px;font-size:13px}.side .other li img{width:68px;height:88px}
+ .side .else{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}.side .else button{min-height:40px;border-radius:20px;padding:0 14px;background:var(--tint);font-weight:500;font-size:15px}
+}
+@media (max-width:1180px){#looks-button{display:grid}.looks{display:none;position:absolute;right:var(--g);top:calc(100% + 8px);flex-direction:column;align-items:stretch;padding:14px;border-radius:22px;background:var(--card);border:1px solid var(--line);box-shadow:var(--shade)}.looks.open{display:flex}.looks .pick button{flex:1}}
+@media (max-width:899px){
+ :root{--g:16px}.bar .pick[data-key=view] button{padding:0 13px}
+ .top{grid-template-columns:minmax(0,1fr);gap:0;padding-top:24px;padding-bottom:30px}.top h1{font-size:33px}.top .say{font-size:17px;margin:12px 0 18px}.top .go{width:100%}
+ .fan{height:250px;overflow:hidden;margin:0 calc(var(--g)*-1);-webkit-mask-image:linear-gradient(#000 72%,transparent);mask-image:linear-gradient(#000 72%,transparent)}.fan img{width:158px;border-radius:22px;top:18px}
+ .part h2{font-size:26px}.part>header{margin-bottom:16px;display:block}.part>header p{font-size:16px;margin-top:2px}
+ .stops{grid-template-columns:minmax(0,1fr)}.every{margin-top:34px}.after{margin-top:36px}
+ .stop{display:grid;grid-template-columns:84px minmax(0,1fr);gap:0 16px;align-items:center;padding:0 0 22px}.stop .pic{width:84px;height:104px;border-radius:18px}.stop b{margin-top:0}.stop .many{margin-top:4px}
+ .stops>li:not(:last-child)::before{left:41px;right:auto;top:104px;bottom:0;border-top:0;border-left:2px solid var(--main)}
+ .stops>li:not(:last-child)::after{left:37px;right:auto;top:auto;bottom:0;border:5px solid transparent;border-top:8px solid var(--main);border-bottom:0}
+ .stops>li:last-child .stop{padding-bottom:0}
+ .stops .beside{display:block;margin:-6px 0 0 41px;padding:0 0 22px 26px;position:relative}.stops>li .beside::before{content:'';position:absolute;left:0;top:-14px;width:18px;height:62px;border:2px dashed var(--amber);border-top:0;border-right:0;border-radius:0 0 0 14px}
+ .stops .beside::after{content:'';position:absolute;left:0;top:-16px;bottom:0;border-left:2px solid var(--main)}
+ .stops .beside .stop{padding:0;grid-template-columns:62px minmax(0,1fr);gap:0 14px}.beside .pic{width:62px;height:78px;border-radius:14px}
+ .off{display:none}
+ .round{height:auto;margin:14px 0 0;border:0;justify-content:flex-start}.round::before{display:none}.round span{transform:none;display:flex;gap:10px;align-items:center;padding:0 0 0 30px;color:var(--pink);font-weight:500}
+ .stage>.go{width:100%}.key{display:none}.turn{gap:10px}.turn button{padding:12px 14px}.turn b{font-size:16px}
+ [data-size=phone]{--w:150px}[data-size=phone][data-show=both]{--w:290px}[data-size=laptop],[data-size=laptop][data-show=both]{--w:290px}.row{gap:24px 14px}.head h2{font-size:26px}
+}
+@media (min-width:900px){.round svg{display:none}}
+@media (max-width:360px){.top .say{font-size:16px}.fan{height:180px}.bar .pick[data-key=view] button{padding:0 9px;font-size:15px}}
+@media (max-height:700px) and (max-width:899px){.fan{height:170px}.text{min-height:128px}.text .line{font-size:15px;line-height:1.35}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 </style>
 </head>
 <body>
-<header class="wrap">
-  <div class="top">
-    <h1>How she goes live with HALO</h1>
-    <p>From the day she joins to the end of a show, on a phone and a laptop. The flow map shows what leads to what. Every screen shows each one, before and now. Press a picture to see it full size.</p>
-  </div>
-  <nav class="flow" id="flow" aria-label="The steps"></nav>
-</header>
+<svg hidden><symbol id="left" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></symbol><symbol id="right" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></symbol><symbol id="x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol><symbol id="glass" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></symbol><symbol id="look" viewBox="0 0 24 24"><path d="M4 8h9M19 8h1M4 16h1M11 16h9"/><circle cx="16" cy="8" r="2.6"/><circle cx="8" cy="16" r="2.6"/></symbol><symbol id="again" viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-2.6-5.9M20 3v5h-5"/></symbol></svg>
 <div class="bar"><div class="wrap">
-  <div class="pick" data-key="view" role="group" aria-label="Show as"><button value="map">Flow map</button><button value="list">Every screen</button></div>
-  <div class="pick" data-key="size" role="group" aria-label="Screen"><button value="phone">Phone</button><button value="laptop">Laptop</button></div>
-  <div class="pick" data-key="show" role="group" aria-label="Version"><button value="new">New</button><button value="both">Before and new</button></div>
-  <div class="pick" data-key="faults" role="group" aria-label="Paths"><button value="yes">With what can go wrong</button><button value="no">Only when it goes right</button></div>
-  <div class="pick" data-key="mode" role="group" aria-label="Look"><button value="dark">Dark</button><button value="light">Light</button></div>
+  <div class="pick" data-key="view" role="group" aria-label="Show as"><button type="button" value="map">Her journey</button><button type="button" value="list">Every screen</button></div>
+  <button type="button" class="tool" id="ask" aria-label="Find a screen"><svg class="i"><use href="#glass"/></svg></button>
+  <button type="button" class="tool" id="looks-button" aria-label="Phone or laptop, dark or light, before or new" aria-expanded="false" aria-controls="looks"><svg class="i"><use href="#look"/></svg></button>
+  <div class="looks" id="looks">
+    <div class="pick" data-key="size" role="group" aria-label="Screen"><button type="button" value="phone">Phone</button><button type="button" value="laptop">Laptop</button></div>
+    <div class="pick" data-key="mode" role="group" aria-label="Look"><button type="button" value="dark">Dark</button><button type="button" value="light">Light</button></div>
+    <div class="pick" data-key="show" role="group" aria-label="Version"><button type="button" value="new">New</button><button type="button" value="both">Before and new</button></div>
+    <div class="pick" data-key="faults" role="group" aria-label="Paths"><button type="button" value="yes">With faults</button><button type="button" value="no">Without</button></div>
+  </div>
   <div class="mine"><button type="button" id="copy">Copy my notes</button></div>
 </div></div>
-<div class="wrap key"><span>What she does, and what comes next</span><span class="bad">Something goes wrong, and how it is put right</span></div>
-<main class="wrap" id="main"></main>
-<footer class="wrap"><p>The creator, her fans and every number here are made up.</p>
-<p>Before is the app as it was on 22 December 2026. New is on HALO's test server and is not switched on for creators yet. The welcome steps a new creator takes before her first show are shown as they are: they were not changed.</p></footer>
-<dialog id="big" aria-label="Screen, full size"><div class="big">
-  <header><span id="where"></span><button class="i" id="x" aria-label="Close">✕</button></header>
-  <div class="pics" id="pics"></div>
-  <div class="say"><button type="button" id="good" aria-pressed="false">Good</button><textarea id="note" aria-label="What would you change?" placeholder="What would you change?"></textarea></div>
-  <footer><button class="i" id="prev" aria-label="Previous screen">←</button><div><b id="name"></b><span id="line"></span></div><button class="i" id="next" aria-label="Next screen">→</button></footer>
+<main id="main"></main>
+<footer class="wrap foot"><p>Before is the app as it was on 22 December 2026. New is what this shows. The joining steps and Creator Space were not changed.</p></footer>
+<dialog id="big" aria-label="One screen at a time"><div class="walk">
+  <header><button type="button" id="x-back" aria-label="Close"><svg class="i"><use href="#x"/></svg></button><p><b id="where"></b><span id="count"></span></p><button type="button" id="compare" aria-pressed="false" aria-label="Show it as it was before">Before</button><div class="far"><i id="far"></i></div></header>
+  <div class="track" id="track" tabindex="-1"></div>
+  <div class="text"><div aria-live="polite"><p class="by" id="by"></p><h2 id="name"></h2><p class="line" id="line"></p><p class="ends" id="ends"></p></div><div class="more" id="more"></div><div class="side" id="side"></div></div>
+  <div class="note"><button type="button" id="good" aria-pressed="false">Good</button><textarea id="note" aria-label="What would you change?" placeholder="What would you change?"></textarea></div>
+  <div class="feet"><button type="button" class="prev" id="prev" aria-label="The screen before"><svg class="i"><use href="#left"/></svg></button><button type="button" id="next"><span id="next-says"></span><svg class="i"><use href="#right"/></svg></button></div>
 </div></dialog>
+<dialog id="find" aria-label="Find a screen"><form><svg class="i"><use href="#glass"/></svg><input id="words" type="search" autocomplete="off" placeholder="A word, or a number" aria-label="A word, or a number"><button type="button" id="find-x" aria-label="Close"><svg class="i"><use href="#x"/></svg></button></form><div id="hits"></div></dialog>
 <script>
 const MAP = /*DATA*/null
+// Her journey as one picture. Joining comes once, a show comes round again and again, and what stands beside a stage hangs from it.
+const PARTS = [
+  { name: 'Once, at the start', line: 'She does these one time.', ids: ['joining', 'streaming-setup', 'sign-in', 'first-check'] },
+  { name: 'Every show', line: 'From her week to the end of the night.', ids: ['creator-space', 'studio', 'ready', 'going-live', 'on-air', 'ending'], round: 'And round again for the next show', beside: { 'on-air': 'breaks' } },
+  { name: 'Whenever she likes', line: 'Before a show, after one, or on a day off.', ids: ['dashboard', 'settings'] },
+]
+const FACE = { 'creator-space': 'home', 'on-air': 'live', ending: 'recap', 'going-live': 'some-rooms', studio: 'studio-loading', breaks: 'camera-stopped', ready: 'hold' }
+/** Where her face fills the picture, what matters is at its foot. */
+const FOOT = new Set(['ready', 'on-air'])
+const FACES = ['home', 'recap', 'live']
+/** Cam's own part, which the new version leaves as it is: there is no before to show beside it. */
+const SAME = new Set(['joining', 'creator-space'])
+/** Beside each stage's first path, the walk takes this one: a tip, and the goal it fills. */
+const ALSO = ['tip']
 const root = document.documentElement, $ = (id) => document.getElementById(id), KEYS = { view: ['map', 'list'], size: ['phone', 'laptop'], show: ['new', 'both'], mode: ['dark', 'light'], faults: ['yes', 'no'] }
-const asked = new URLSearchParams(location.search)
+const asked = new URLSearchParams(location.search), still = matchMedia('(prefers-reduced-motion: reduce)'), broad = matchMedia('(min-width: 900px)')
 // ?notes: going through it to say what to change. The notes stay in this browser and go nowhere until they are copied.
 const noting = asked.has('notes'), KEEP = 'halo-her-app-notes'
 let notes = {}; try { notes = JSON.parse(localStorage.getItem(KEEP)) ?? {} } catch { notes = {} }
 if (noting) { root.dataset.notes = ''; if (!asked.get('show')) root.dataset.show = 'both'; if (!asked.get('view')) root.dataset.view = 'list' }
-MAP.flatMap((g) => g.steps).forEach((s, i) => { s.n = i + 1 })
 for (const [k, all] of Object.entries(KEYS)) if (all.includes(asked.get(k))) root.dataset[k] = asked.get(k)
 if (!asked.get('size') && innerWidth > 900) root.dataset.size = 'laptop'
-const el = (tag, props = {}, ...kids) => { const e = Object.assign(document.createElement(tag), props); e.append(...kids.filter(Boolean)); return e }
-const src = (s, kind) => { const { size, mode } = root.dataset; const has = (m) => s.has.includes(`${kind}-${size}-${m}`); const m = has(mode) ? mode : has('dark') ? 'dark' : has('light') ? 'light' : null; return m && `img/${s.id}-${kind}-${size}-${m}.webp` }
-const seen = () => MAP.flatMap((g) => g.steps.filter((s) => src(s, 'a')).map((s) => ({ g, s })))
-const pic = (s, kind, tag) => { const from = src(s, kind)
-  const box = el('span', {}, from ? el('img', { src: from, alt: `${s.name}${kind === 'b' ? ', before' : ''}`, loading: 'lazy', decoding: 'async' }) : el('span', { className: 'none', textContent: 'Not in the app before' }))
-  if (tag) box.append(el('span', { className: kind === 'a' ? 'tag new' : 'tag', textContent: tag })); return box }
-const card = (s) => { const both = root.dataset.show === 'both'
-  const b = el('button', { className: 'shot', type: 'button', onclick: () => open(s.id) }, both && pic(s, 'b', 'Before'), pic(s, 'a', both ? 'New' : ''))
-  b.setAttribute('aria-label', `${s.name}, full size`); const mine = noting && notes[s.id]; if (mine) b.lastChild.append(el('span', { className: mine.text ? 'noted' : 'noted ok', textContent: mine.text ? 'Noted' : 'Good' }))
-  return el('li', {}, b, el('h3', {}, el('i', { textContent: String(s.n) }), s.name), el('p', { textContent: s.line })) }
+const STEPS = new Map(MAP.flatMap((g) => g.steps.map((s) => [s.id, Object.assign(s, { g })]))), STAGE = new Map(MAP.map((g) => [g.id, g])), BYN = new Map([...STEPS.values()].map((s) => [s.n, s]))
+for (const g of MAP) for (const p of g.paths) p.g = g
+const PATHS = MAP.flatMap((g) => g.paths), pathWith = (id) => PATHS.find((p) => p.steps.some((s) => s.id === id))
+
+const el = (tag, props = {}, ...kids) => { const e = Object.assign(document.createElement(tag), props); e.append(...kids.flat().filter(Boolean)); return e }
+const icon = (id) => { const s = document.createElementNS(SVG, 'svg'); s.setAttribute('class', 'i'); s.innerHTML = `<use href="#${id}"/>`; return s }, SVG = 'http://www.w3.org/2000/svg'
+/** The picture of a screen: at the size asked for, or at the only size it has. */
+function shot(s, kind, size = root.dataset.size) { for (const z of [size, size === 'phone' ? 'laptop' : 'phone']) for (const m of [root.dataset.mode, 'dark', 'light']) if (s.has.includes(`${kind}-${z}-${m}`)) return { src: `img/${s.id}-${kind}-${z}-${m}.webp`, wide: z === 'laptop' }; return null }
+const before = (s) => (SAME.has(s.g.id) ? null : shot(s, 'b'))
+const image = (s, props = {}, size) => { const p = shot(s, 'a', size); return el('img', { src: p.src, alt: '', loading: 'lazy', decoding: 'async', ...props, className: `${props.className ?? ''}${p.wide ? ' wide' : ''}` }) }
+const plural = (n, one, many) => `${n} ${n === 1 ? one : many}`
+const hides = (p) => p.wrong && root.dataset.faults === 'no'
+
+// ── Her journey ──────────────────────────────────────────────────────────────────────────────────────────────────────────
+function stop(id) { const g = STAGE.get(id), face = STEPS.get(FACE[id]) ?? g.steps[0], bad = g.steps.filter((s) => s.wrong).length, ok = g.steps.length - bad
+  return el('button', { type: 'button', className: `stop${ok ? '' : ' bad'}${FOOT.has(id) ? ' foot-first' : ''}`, onclick: () => visit(id) }, el('span', { className: 'pic' }, image(face, {}, 'phone')),
+    el('span', {}, el('b', { textContent: g.name }), el('span', { className: 'for', textContent: g.line }), el('span', { className: 'many', textContent: ok ? plural(ok, 'screen', 'screens') : `${bad} faults, each with its way back` }))) }
+function journey() {
+  const walk = el('button', { type: 'button', className: 'go', onclick: () => openWalk(0) }, 'Start the walk', icon('right'))
+  const top = el('div', { className: 'wrap top' }, el('div', {}, el('h1', { textContent: 'How she goes live with HALO' }),
+    el('p', { className: 'say', textContent: 'This is the whole app a creator uses, from her first day to the end of a show. Everything from Go Live on is new, and not switched on for creators yet. Start the walk and swipe through it, or open any part of her journey below. She, her fans and every number here are made up.' }), walk),
+    el('div', { className: 'fan', ariaHidden: 'true' }, FACES.map((id) => image(STEPS.get(id), { loading: 'eager' }, 'phone'))))
+  const parts = PARTS.map((part, i) => { const n = part.ids.length, stops = el('ol', { className: 'stops' }, part.ids.map((id) => el('li', {}, stop(id), part.beside?.[id] && root.dataset.faults === 'yes' && el('div', { className: 'beside' }, stop(part.beside[id])))))
+    const sec = el('section', { className: `part ${['once', 'every', 'after'][i]}` }, el('header', {}, el('h2', { textContent: part.name }), el('p', { textContent: part.line })), stops,
+      part.round && el('div', { className: 'round' }, el('span', {}, icon('again'), part.round)))
+    if (!part.round && i > 0) sec.classList.add('apart')
+    sec.style.setProperty('--n', String(Math.max(n, i === 1 ? n : 4))); return sec })
+  if (root.dataset.faults === 'yes') parts.splice(2, 0, el('section', { className: 'part off' }, Object.values(PARTS[1].beside).map((id) => wideFaults(id))))
+  return [top, el('div', { className: 'wrap' }, parts)]
+}
+/** On a wide screen, what can break stands in a row of its own, under the show it breaks into. */
+function wideFaults(id) { const g = STAGE.get(id), b = el('button', { type: 'button', className: 'break', onclick: () => visit(id) }, el('span', {}, el('b', { textContent: g.name }), el('span', { textContent: `${g.line} ${plural(g.steps.length, 'fault', 'faults')}, each with its way back.` })), el('span', { className: 'few' }, g.steps.slice(0, 6).map((s) => image(s, {}, 'phone')))); return b }
+
+// ── One stage ────────────────────────────────────────────────────────────────────────────────────────────────────────────
+/** The paths of a stage in the order they are read: a path, then what goes wrong on it, then what leaves it. */
+function inOrder(g) { const out = [], lay = (p) => { out.push(p); for (const s of p.steps) for (const q of g.paths) if (q.from === s.id) lay(q) }; for (const p of g.paths) if (p.from === 'start') lay(p); return out }
+const mains = (g) => inOrder(g).filter((p) => !p.wrong)
+const place = (g) => MAP.indexOf(g)
+function stagePage(g) {
+  const from = g.ways.filter((w) => w.to === `@${g.id}`), first = inOrder(g).find((p) => !hides(p)) ?? g.paths[0], before = MAP[place(g) - 1], after = MAP[place(g) + 1]
+  const here = el('p', { className: 'here' }, 'She gets here from ', from.flatMap((w, i) => [i ? (i === from.length - 1 ? ', or from ' : ', from ') : '', el('b', { textContent: w.from === 'outside' ? 'outside' : STEPS.get(w.from).name }), ` (${w.why.charAt(0).toLowerCase()}${w.why.slice(1)})`]), '.')
+  const turn = (to, on) => el('button', { type: 'button', className: on ? 'on' : '', onclick: () => visit(to.id) }, !on && icon('left'), el('span', {}, el('span', { textContent: on ? 'Next' : 'Before this' }), el('b', { textContent: to.name })), on && icon('right'))
+  return el('div', { className: 'wrap stage' }, el('button', { type: 'button', className: 'back', onclick: home }, icon('left'), 'Her journey'), el('h2', { textContent: g.name, tabIndex: -1 }), el('p', { className: 'line', textContent: g.line }), from.length > 0 && here,
+    el('button', { type: 'button', className: 'go', onclick: () => openPath(first, 0) }, first.wrong ? 'Walk through the faults' : 'Walk through this part', icon('right')),
+    broad.matches ? [el('div', { className: 'key' }, el('span', { textContent: 'What she does, and what comes next' }), el('span', { className: 'bad', textContent: 'Something goes wrong, and how it is put right' })), tree(g)] : strips(g),
+    el('div', { className: 'turn' }, before && turn(before, false), after && turn(after, true)))
+}
+function strip(p) { const row = el('div', { className: 'strip' })
+  p.steps.forEach((s, i) => { const S = STEPS.get(s.id), pic = shot(S, 'a'); if (i) row.append(el('div', { className: s.or ? 'how or' : 'how', textContent: s.or ? 'or' : s.by }))
+    const im = image(S); im.style.setProperty('--ar', pic.wide ? '1440/900' : '390/844'); row.append(el('button', { type: 'button', className: 'one', onclick: () => openPath(p, i) }, im, el('b', {}, el('i', { textContent: String(S.n) }), S.name))) })
+  if (p.end && !p.wrong) row.append(el('div', { className: 'then', textContent: p.end })); return row }
+function strips(g) { const out = el('div', {}); out.style.setProperty('--sh', root.dataset.size === 'phone' ? '300px' : '190px')
+  const fault = (p) => el('div', { className: 'fault' }, el('h4', { textContent: p.why }), p.end && el('p', { className: 'put', textContent: p.end }), strip(p))
+  const seen = new Set()
+  for (const p of inOrder(g)) { if (seen.has(p) || hides(p)) continue
+    if (p.wrong) { out.append(fault(p)); continue }
+    out.append(el('section', { className: 'path' }, el('h3', {}, p.from !== 'start' && el('small', { textContent: `From ${STEPS.get(p.from).name}` }), p.why), strip(p)))
+    // What can go wrong stands under the path it belongs to, not after the paths that leave it.
+    for (const s of p.steps) for (const q of g.paths) if (q.wrong && q.from === s.id && !hides(q)) { seen.add(q); out.append(fault(q)) } }
+  return out }
 // One stage as a tree. A path runs to the right; the paths that leave its steps hang below it, the rightmost first, so no line crosses another.
-const STEPS = new Map(MAP.flatMap((g) => g.steps).map((s) => [s.id, s])), SVG = 'http://www.w3.org/2000/svg'
 function tree(g) {
-  const phone = root.dataset.size === 'phone', W = phone ? 100 : 176, H = Math.round(phone ? W * 844 / 390 : W * 10 / 16), GO = 118, OR = 34, START = 128, ROW = H + 74
+  const phone = root.dataset.size === 'phone', W = phone ? 108 : 190, H = Math.round(phone ? W * 844 / 390 : W * 10 / 16), GO = 118, OR = 34, START = 136, ROW = H + 76
   const box = el('div', { className: 'map' }), svg = document.createElementNS(SVG, 'svg'), at = new Map(), taken = []; let wide = 0
   svg.setAttribute('aria-hidden', 'true'); box.append(svg)
   const put = (className, x, y, w, h, text) => { const e = el('span', { className, textContent: text }); Object.assign(e.style, { left: `${x}px`, top: `${y}px`, width: `${w}px`, height: `${h}px` }); box.append(e); wide = Math.max(wide, x + w) }
@@ -162,57 +335,156 @@ function tree(g) {
   // Paths that leave the same step share their way down. The rows end below everything drawn, so there is always room.
   const room = (after, a, b, drop, mine) => { for (let r = after + 1; r <= taken.length; r++) if (free(r, a, b) && (drop === null || Array.from({ length: r - after - 1 }, (_, i) => after + 1 + i).every((q) => free(q, drop - 8, drop + 8, mine)))) return r
     return Math.max(after + 1, taken.length) }
-  const lay = (p) => { const steps = p.steps.filter((s) => STEPS.has(s.id) && src(STEPS.get(s.id), 'a')); if (!steps.length) return
-    const from = at.get(p.from), long = steps.reduce((n, s, i) => n + W + (i ? (s.or ? OR : GO) : 0), 0) + (p.end ? 172 : 16)
+  const lay = (p) => { const steps = p.steps, from = at.get(p.from), long = steps.reduce((n, s, i) => n + W + (i ? (s.or ? OR : GO) : 0), 0) + (p.end ? 172 : 16)
     let x = from ? from.x + W + GO : START; const left = from ? from.x + W / 2 : 0, row = room(from ? from.row : -1, left, x + long, from ? left : null, p.from)
     ;(taken[row] ??= []).push([left, x + long, from ? p.from : '']); if (from) for (let r = from.row + 1; r < row; r++) (taken[r] ??= []).push([left - 8, left + 8, p.from])
     const y = row * ROW, mid = y + H / 2, bad = p.wrong ? 'bad' : ''
-    if (from) { const down = from.x + W / 2, top = from.y + H + 46; arrow(`M${down} ${Math.min(top, mid - 10)}V${mid - 10}q0 10 10 10H${x - 6}`, x - 4, mid, bad); put(`go ${bad}`, down + 12, mid - 58, x - down - 24, 52, p.why) }
+    if (from) { const down = from.x + W / 2, top = from.y + H + 46; arrow(`M${down} ${Math.min(top, mid - 10)}V${mid - 10}q0 10 10 10H${x - 6}`, x - 4, mid, bad); put(`go-on ${bad}`, down + 12, mid - 58, x - down - 24, 52, p.why) }
     else { put(`from ${bad}`, 0, mid - 45, START - 34, 90, p.why); arrow(`M${START - 28} ${mid}H${x - 6}`, x - 4, mid, bad) }
     steps.forEach((s, i) => { const S = STEPS.get(s.id)
       if (i && s.or) { put('or', x, mid - 10, OR, 20, 'or'); x += OR }
-      else if (i) { arrow(`M${x + 6} ${mid}H${x + GO - 6}`, x + GO - 4, mid, bad); put(`go ${bad}`, x + 6, mid - 72, GO - 16, 66, s.by); x += GO }
-      const img = el('img', { src: src(S, 'a'), alt: '', loading: 'lazy', decoding: 'async' }); img.style.height = `${H}px`
-      const b = el('button', { type: 'button', className: `step ${bad}`, onclick: () => open(S.id) }, img, el('b', {}, el('i', { textContent: String(S.n) }), S.name)); Object.assign(b.style, { left: `${x}px`, top: `${y}px`, width: `${W}px` }); box.append(b)
+      else if (i) { arrow(`M${x + 6} ${mid}H${x + GO - 6}`, x + GO - 4, mid, bad); put(`go-on ${bad}`, x + 6, mid - 72, GO - 16, 66, s.by); x += GO }
+      const img = image(S); img.style.height = `${H}px`
+      const b = el('button', { type: 'button', className: `step ${bad}`, onclick: () => openPath(p, i) }, img, el('b', {}, el('i', { textContent: String(S.n) }), S.name)); Object.assign(b.style, { left: `${x}px`, top: `${y}px`, width: `${W}px` }); box.append(b)
       at.set(s.id, { x, y, row }); x += W })
     if (p.end) put('end', x + 14, mid - 50, 150, 100, p.end); wide = Math.max(wide, x)
-    for (const s of [...steps].reverse()) for (const q of g.paths) if (q.from === s.id && (root.dataset.faults === 'yes' || !q.wrong)) lay(q) }
-  for (const p of g.paths) if (p.from === 'start' && (root.dataset.faults === 'yes' || !p.wrong)) lay(p)
-  Object.assign(box.style, { width: `${wide}px`, height: `${taken.length * ROW - 20}px` }); return at.size > 0 && el('div', { className: 'lane' }, box)
+    for (const s of [...steps].reverse()) for (const q of g.paths) if (q.from === s.id && !hides(q)) lay(q) }
+  for (const p of g.paths) if (p.from === 'start' && !hides(p)) lay(p)
+  Object.assign(box.style, { width: `${wide}px`, height: `${taken.length * ROW - 20}px` }); return el('div', { className: 'lane' }, box)
 }
-function draw() {
-  $('flow').replaceChildren(...MAP.map((g) => { const s = g.steps.find((x) => src(x, 'a')); const a = el('a', { href: `#${g.id}` }, el('span', {}, s && el('img', { src: src(s, 'a'), alt: '' })), el('span', { textContent: g.name })); return a }))
-  $('main').replaceChildren(...MAP.map((g) => { const list = (wrong) => g.steps.filter((s) => s.wrong === wrong && src(s, 'a'))
-    const ok = list(false), bad = list(true), sec = el('section', { id: g.id }, el('div', { className: 'head' }, el('h2', { textContent: g.name }), el('p', { textContent: g.line })))
-    if (root.dataset.view === 'map') { const t = tree(g); if (t) sec.append(t); return t ? sec : '' }
-    if (ok.length) sec.append(el('ul', { className: 'row' }, ...ok.map(card)))
-    if (bad.length) sec.append(ok.length ? el('p', { className: 'wrongs', textContent: 'If something goes wrong' }) : '', el('ul', { className: 'row' }, ...bad.map(card)))
-    return sec }))
+
+// ── Every screen ─────────────────────────────────────────────────────────────────────────────────────────────────────────
+const pic = (s, kind, tag) => { const p = kind === 'b' ? before(s) : shot(s, kind)
+  const box = el('span', {}, p ? el('img', { src: p.src, alt: `${s.name}${kind === 'b' ? ', before' : ''}`, loading: 'lazy', decoding: 'async' }) : el('span', { className: 'none', textContent: 'Not in the app before' }))
+  if (tag) box.prepend(el('span', { className: tag === 'New' ? 'tag new' : 'tag', textContent: tag })); return box }
+const card = (s) => { const both = root.dataset.show === 'both'
+  const b = el('button', { className: 'shot', type: 'button', onclick: () => openList(s.id) }, both && !SAME.has(s.g.id) && pic(s, 'b', 'Before'), pic(s, 'a', !both ? '' : SAME.has(s.g.id) ? 'Not changed' : 'New'))
+  b.setAttribute('aria-label', `${s.name}, full size`); const mine = noting && notes[s.id]; if (mine) b.lastChild.append(el('span', { className: mine.text ? 'noted' : 'noted ok', textContent: mine.text ? 'Noted' : 'Good' }))
+  return el('li', {}, b, el('h3', {}, el('i', { textContent: String(s.n) }), s.name), el('p', { textContent: s.line })) }
+const everyScreen = () => el('div', { className: 'wrap all' }, MAP.map((g) => { const ok = g.steps.filter((s) => !s.wrong), bad = g.steps.filter((s) => s.wrong)
+  return el('section', { id: g.id }, el('div', { className: 'head' }, el('h2', { textContent: g.name }), el('p', { textContent: g.line })), ok.length > 0 && el('ul', { className: 'row' }, ok.map(card)),
+    bad.length > 0 && root.dataset.faults === 'yes' && [ok.length > 0 && el('p', { className: 'wrongs', textContent: 'If something goes wrong' }), el('ul', { className: 'row' }, bad.map(card))]) }))
+
+// ── Where we are: the address says it, so Back works and a link opens the same place ─────────────────────────────────────
+let homeAt = 0
+const here = () => decodeURIComponent(location.hash.slice(1))
+const query = () => `?${new URLSearchParams([...Object.keys(KEYS).map((k) => [k, root.dataset[k]]), ...(noting ? [['notes', '1']] : [])])}`
+function draw() { const g = root.dataset.view === 'map' && (STAGE.get(here()) ?? null)
+  $('main').replaceChildren(...(root.dataset.view === 'list' ? [everyScreen()] : g ? [stagePage(g)] : journey()))
   for (const p of document.querySelectorAll('.pick')) for (const b of p.children) b.setAttribute('aria-pressed', String(root.dataset[p.dataset.key] === b.value))
-}
+  document.title = g ? `${g.name}: how she goes live with HALO` : 'How she goes live with HALO' }
+function visit(id) { if (!STAGE.has(here())) homeAt = scrollY; history.pushState({ on: 1 }, '', `${location.search}#${id}`); draw(); scrollTo(0, 0); document.querySelector('.stage h2')?.focus({ preventScroll: true }) }
+function home() { history.pushState({ on: 1 }, '', location.pathname + location.search); draw(); scrollTo(0, homeAt) }
+function route() { const id = here(), n = /^s?(\d+)$/.exec(id)?.[1]
+  if (n && BYN.has(Number(n))) { const s = BYN.get(Number(n)); if (!$('big').open) { draw(); const p = pathWith(s.id); if (root.dataset.view === 'list') openList(s.id, false); else openPath(p, p.steps.findIndex((x) => x.id === s.id), null, false) } return }
+  if ($('big').open) { leaving = true; $('big').close() }
+  draw(); if (root.dataset.view === 'list') $(id)?.scrollIntoView(); else scrollTo(0, STAGE.has(id) ? 0 : homeAt) }
+addEventListener('popstate', route)
 for (const p of document.querySelectorAll('.pick')) p.addEventListener('click', (e) => { const b = e.target.closest('button'); if (!b) return
-  const near = [...document.querySelectorAll('.row li')].find((li) => li.getBoundingClientRect().bottom > 120), name = near?.querySelector('h3')?.textContent, part = [...document.querySelectorAll('main section')].findLast((x) => x.getBoundingClientRect().top < 160)?.id, was = near?.getBoundingClientRect().top
-  root.dataset[p.dataset.key] = b.value; draw()
-  const q = new URLSearchParams([...Object.keys(KEYS).map((k) => [k, root.dataset[k]]), ...(noting ? [['notes', '1']] : [])]); history.replaceState(null, '', `?${q}${location.hash}`)
-  const again = scrollY > 300 && [...document.querySelectorAll('.row li')].find((li) => li.querySelector('h3').textContent === name); if (again) scrollBy({ top: again.getBoundingClientRect().top - was, behavior: 'instant' }); else if (part) $(part)?.scrollIntoView({ behavior: 'instant' }) })
-let now = 0
-function show(i) { const all = seen(); now = (i + all.length) % all.length; const { g, s } = all[now], b = src(s, 'b')
-  $('pics').replaceChildren(...(b ? [el('figure', {}, el('img', { src: b, alt: `${s.name}, before` }), el('figcaption', { textContent: 'Before' }))] : []), el('figure', {}, el('img', { src: src(s, 'a'), alt: s.name }), el('figcaption', { textContent: 'New' })))
-  $('pics').classList.remove('one'); for (const f of $('pics').children) f.onclick = () => { for (const o of $('pics').children) o.classList.toggle('pick1', o === f); $('pics').classList.toggle('one') }
-  $('where').textContent = g.name; $('name').textContent = `${s.n}. ${s.name}`; $('line').textContent = s.line
-  $('note').value = notes[s.id]?.text ?? ''; $('good').setAttribute('aria-pressed', String(notes[s.id]?.good === true)); $('note').oninput = () => keep(s, { text: $('note').value.trim(), good: false }); $('good').onclick = () => { const on = notes[s.id]?.good !== true; keep(s, { text: '', good: on }); if (on) show(now + 1) } }
+  const near = [...document.querySelectorAll('.row li')].find((li) => li.getBoundingClientRect().bottom > 120), name = near?.querySelector('h3')?.textContent, was = near?.getBoundingClientRect().top, y = scrollY, turned = p.dataset.key === 'view', to = turned ? here() : ''
+  // Pressing "Her journey" on a stage goes back to all of it.
+  if (turned && root.dataset.view === 'map' && b.value === 'map') { if (STAGE.has(here())) home(); return }
+  root.dataset[p.dataset.key] = b.value; history.replaceState(history.state, '', `${query()}${location.hash}`); draw()
+  if (turned) { if (STAGE.has(to) && b.value === 'list') $(to)?.scrollIntoView({ behavior: 'instant' }); else scrollTo(0, 0); return }
+  const again = y > 300 && [...document.querySelectorAll('.row li')].find((li) => li.querySelector('h3').textContent === name); if (again) scrollBy({ top: again.getBoundingClientRect().top - was, behavior: 'instant' }); else scrollTo(0, y) })
+$('looks-button').onclick = () => { const on = $('looks').classList.toggle('open'); $('looks-button').setAttribute('aria-expanded', String(on)) }
+document.addEventListener('click', (e) => { if (!e.target.closest('#looks, #looks-button')) { $('looks').classList.remove('open'); $('looks-button').setAttribute('aria-expanded', 'false') } })
+let wasBroad = broad.matches; addEventListener('resize', () => { if (broad.matches !== wasBroad) { wasBroad = broad.matches; draw() } if ($('big').open) fit() })
+
+// ── The walk: one screen at a time, with a finger, the arrow keys or the button ──────────────────────────────────────────
+/** What is being walked: its screens in order, how each is reached, and what comes after. */
+let play = null, at = 0, aim = 0, leaving = false, pushed = false, was = false
+const upTo = (p, i) => p.steps.slice(0, i + 1)
+const itemsOf = (p) => p.steps.map((s, i) => ({ id: s.id, by: i === 0 ? p.why : s.or ? 'Or' : s.by, bad: p.wrong, path: p, end: i === p.steps.length - 1 || p.steps[i + 1]?.or || s.or ? p.end : '' }))
+const WALK = MAP.flatMap((g) => [g.paths.find((p) => p.from === 'start' && !p.wrong), ...g.paths.filter((p) => ALSO.includes(p.steps[0].id))].filter(Boolean)).flatMap((p) => itemsOf({ ...p, steps: p.steps.filter((s) => !s.or) }))
+function openWalk(i, push = true) { begin({ name: 'The walk', items: WALK, walk: true }, i, push) }
+function openPath(p, i, back = null, push = true) { begin({ name: p.g.name, items: itemsOf(p), path: p, back }, i, push) }
+function openList(id, push = true) { const all = MAP.flatMap((g) => [...g.steps.filter((s) => !s.wrong), ...(root.dataset.faults === 'yes' || STEPS.get(id).wrong ? g.steps.filter((s) => s.wrong) : [])]).toSorted((a, b) => a.n - b.n); begin({ items: all.map((s) => ({ id: s.id, by: '' })), list: true }, all.findIndex((s) => s.id === id), push) }
+function begin(next, i, push) { closeSheet(); play = next; was = false
+  $('track').replaceChildren(...play.items.map((it, k) => el('figure', { onclick: (e) => { if (k !== at) go(k); else if (e.target.tagName === 'IMG') zoom(e.target) } })))
+  if (!$('big').open) { leaving = false; pushed = push; $('big').showModal(); if (push) history.pushState({ on: 1 }, '', `${location.search}#s${STEPS.get(play.items[i].id).n}`) }
+  fit(); land(i) }
+function land(i) { aim = i; tell(i); $('track').scrollTo({ left: i * stride(), behavior: 'instant' }); $('track').focus({ preventScroll: true }) }
+let wide = 0; const GAP = 26, stride = () => wide + GAP
+/** One picture as large as there is room for, with its neighbours showing at the edges of a phone. */
+function fit() { const box = $('track').getBoundingClientRect(), H = box.height - 24 - (root.dataset.show === 'both' ? (root.dataset.size === 'laptop' ? 56 : 28) : 0), laptop = root.dataset.size === 'laptop', two = root.dataset.show === 'both', ratio = (laptop ? 1440 / 900 : 390 / 844) * (two && !laptop ? 2 : 1)
+  wide = Math.round(Math.min(box.width * (broad.matches ? .88 : two || laptop ? .92 : .74), H * ratio + (two ? 12 : 0)))
+  $('track').style.cssText = `--sw:${wide}px;--gap:${GAP}px;--sh2:${Math.round(two && laptop ? H / 2 - 8 : H)}px`; $('track').style.setProperty('--dir', two && laptop ? 'column' : 'row')
+  for (const f of $('track').children) f.style.flexDirection = two && laptop ? 'column' : 'row'
+  $('track').scrollTo({ left: at * stride(), behavior: 'instant' }) }
+function fill(k) { const f = $('track').children[k], it = play.items[k]; if (!f || !it) return; const s = STEPS.get(it.id), two = root.dataset.show === 'both', a = shot(s, 'a'), b = before(s), old = was && b && k === at
+  const want = [two && b && [b, `${s.name}, before`, 'Before'], [old ? b : a, `${s.name}${old ? ', before' : ''}`, !two ? '' : SAME.has(s.g.id) ? 'Not changed' : 'New']].filter(Boolean), key = want.map(([p]) => p.src).join()
+  if (f.dataset.key === key) return; f.dataset.key = key
+  f.replaceChildren(...want.map(([p, alt, tag]) => el('button', { type: 'button', tabIndex: k === at ? 0 : -1 }, tag && el('span', { className: tag === 'New' ? 'tag new' : 'tag', textContent: tag }), el('img', { src: p.src, alt, className: p.wide ? 'wide' : '', decoding: 'async', draggable: false })))) }
+const branches = (id, wrong) => { const g = STEPS.get(id).g, own = g.paths.filter((p) => p.from === id && Boolean(p.wrong) === wrong)
+  if (!wrong) return own.filter((p) => !(play.walk && WALK.some((w) => w.id === p.steps[0].id)))
+  // A fault that starts the stage belongs to its first screen, and a stage of faults to the screen it breaks into.
+  const start = g.paths.find((p) => p.from === 'start' && !p.wrong)?.steps[0].id === id ? g.paths.filter((p) => p.from === 'start' && p.wrong) : []
+  return [...start, ...own, ...MAP.filter((o) => o.steps.every((s) => s.wrong) && o.ways.some((w) => w.from === id)).flatMap((o) => o.paths)] }
+const lower = (t) => t && t.charAt(0).toUpperCase() + t.slice(1)
+/** What the button says is what she does: "Taps Tasks". */
+function onward() { const it = play.items[at + 1]
+  if (it) return play.list ? { says: STEPS.get(it.id).name, to: () => go(at + 1) } : { says: it.by === 'Or' ? `Or: ${STEPS.get(it.id).name}` : lower(it.by), to: () => go(at + 1) }
+  if (play.back) return { says: `Back to ${STEPS.get(play.back.play.items[play.back.at].id).name}`, to: goBack }
+  if (play.walk) return { says: 'That is the walk. Back to her journey', to: () => shut() }
+  if (play.list) return { says: 'Back to the first', to: () => go(0) }
+  const g = play.path.g, all = play.path.wrong ? inOrder(g).filter((p) => p.wrong) : mains(g), more = all[all.indexOf(play.path) + 1]
+  if (more) return { says: more.why, to: () => openPath(more, 0) }
+  const next = MAP[place(g) + 1]; return next ? { says: `Next: ${next.name}`, to: () => openPath(mains(next)[0] ?? next.paths[0], 0) } : { says: 'Back to her journey', to: () => shut() } }
+function goBack() { const b = play.back; play = null; begin(b.play, b.at, false) }
+function others(id) { const back = { play, at }, bad = branches(id, true), ok = play.list ? [] : branches(id, false)
+  const thumbs = (p) => el('ul', {}, p.steps.map((s, i) => el('li', {}, el('button', { type: 'button', onclick: () => openPath(p, i, back) }, image(STEPS.get(s.id), {}, 'phone'), STEPS.get(s.id).name))))
+  return { bad: bad.map((p) => el('div', { className: 'other bad' }, el('b', { textContent: p.why }), p.end && el('p', { textContent: p.end }), thumbs(p))), ok: ok.map((p) => ({ p, open: () => openPath(p, 0, back), row: () => el('div', { className: 'other' }, el('b', { textContent: p.why }), p.end && el('p', { textContent: p.end }), thumbs(p)) })) } }
+function tell(i) { at = i; const it = play.items[i], s = STEPS.get(it.id), old = Boolean(before(s)) && root.dataset.show === 'new'
+  for (const k of [i, i + 1, i - 1, i + 2]) fill(k)
+  ;[...$('track').children].forEach((f, k) => f.classList.toggle('now', k === i))
+  $('where').textContent = play.walk || play.list ? s.g.name : play.name; $('count').textContent = play.items.length > 1 ? `${i + 1} of ${play.items.length}` : play.path?.wrong ? 'If something goes wrong' : ''
+  $('far').style.transform = `scaleX(${(i + 1) / play.items.length})`
+  $('by').textContent = it.by; $('by').className = it.bad ? 'by bad' : 'by'; $('name').replaceChildren(el('i', { textContent: String(s.n) }), s.name); $('line').textContent = s.line; $('ends').textContent = it.end ?? ''
+  $('compare').style.visibility = old ? '' : 'hidden'; $('compare').setAttribute('aria-pressed', String(was && old))
+  const { bad, ok } = root.dataset.faults === 'yes' || it.bad ? others(it.id) : { ...others(it.id), bad: [] }, on = onward()
+  $('more').replaceChildren(...[bad.length > 0 && el('button', { type: 'button', className: 'bad', textContent: plural(bad.length, 'thing can go wrong', 'things can go wrong'), onclick: () => sheet('If something goes wrong', bad) }), ok.length > 0 && el('button', { type: 'button', textContent: 'What else she can do', onclick: () => sheet('What else she can do', ok.map((o) => o.row())) })].filter(Boolean))
+  $('side').replaceChildren(...[ok.length > 0 && [el('h3', { textContent: 'What else she can do' }), el('div', { className: 'else' }, ok.map((o) => el('button', { type: 'button', textContent: o.p.why, onclick: o.open })))], bad.length > 0 && [el('h3', { textContent: 'If something goes wrong' }), ...bad.map((b) => b)]].filter(Boolean).flat())
+  $('next-says').textContent = on.says; $('next').onclick = on.to; $('prev').disabled = i === 0 && !play.back; document.querySelector('.text').scrollTop = 0
+  if (history.state?.on || !pushed) history.replaceState(history.state, '', `${location.search}#s${s.n}`)
+  $('note').value = notes[s.id]?.text ?? ''; $('good').setAttribute('aria-pressed', String(notes[s.id]?.good === true)); $('note').oninput = () => keep(s, { text: $('note').value.trim(), good: false }); $('good').onclick = () => { const yes = notes[s.id]?.good !== true; keep(s, { text: '', good: yes }); if (yes && i < play.items.length - 1) go(i + 1) } }
+function go(i) { if (i < 0 || i >= play.items.length) return; aim = i; const far = Math.abs(i - at) > 2; fill(i); tell(i); $('track').scrollTo({ left: i * stride(), behavior: far || still.matches ? 'instant' : 'smooth' }) }
+let settle = 0, tall = 0; new ResizeObserver(() => { const h = $('track').clientHeight; if (play && h && Math.abs(h - tall) > 1) { tall = h; fit() } }).observe($('track'))
+$('track').addEventListener('scroll', () => { clearTimeout(settle); const i = Math.max(0, Math.min(play.items.length - 1, Math.round($('track').scrollLeft / stride())))
+  // A press has said where it goes; a finger says it as it passes the half.
+  if (aim !== at || i === aim) aim = i; settle = setTimeout(() => { aim = i; if (i !== at) tell(i) }, 90); if (i !== at && dragging) { aim = i; was = false; tell(i) } }, { passive: true })
+let dragging = false; $('track').addEventListener('touchstart', () => { dragging = true }, { passive: true }); for (const e of ['mousedown', 'keydown']) $('big').addEventListener(e, () => { dragging = false })
+function sheet(title, rows) { closeSheet(); const dim = el('div', { className: 'dim', onclick: closeSheet }), box = el('div', { className: 'sheet', role: 'dialog', ariaLabel: title }, el('header', {}, el('b', { textContent: title }), el('button', { type: 'button', ariaLabel: 'Close', onclick: closeSheet }, icon('x'))), rows); document.querySelector('.walk').append(dim, box); box.querySelector('button').focus() }
+function closeSheet() { for (const e of document.querySelectorAll('.sheet,.dim,.zoom')) e.remove() }
+function zoom(img) { const z = el('div', { className: 'zoom', onclick: closeSheet }, el('img', { src: img.src, alt: img.alt, className: img.className })); document.querySelector('.walk').append(z) }
+function shut() { $('big').close() }
+$('big').addEventListener('close', () => { closeSheet(); const id = play && STEPS.get(play.items[at].id); play = null
+  if (leaving) { leaving = false; return }
+  // It was opened from a page of ours: go back to it, where she left it. Opened by a link: the stage of that screen.
+  if (pushed) { history.back(); return } history.replaceState(null, '', `${location.search}${root.dataset.view === 'map' ? `#${id.g.id}` : ''}`); draw() })
+$('big').addEventListener('cancel', (e) => { if (document.querySelector('.sheet,.zoom')) { e.preventDefault(); closeSheet() } })
+$('x-back').onclick = shut; $('prev').onclick = () => (at === 0 && play.back ? goBack() : go(at - 1)); $('compare').onclick = () => { was = !was; tell(at) }
+$('big').addEventListener('keydown', (e) => { if (e.target === $('note') || document.querySelector('.sheet')) return
+  if (e.key === 'ArrowLeft') { e.preventDefault(); if (at === 0 && play.back) goBack(); else { was = false; go(at - 1) } } if (e.key === 'ArrowRight') { e.preventDefault(); was = false; $('next').click() } if (e.key === 'Home') go(0) })
 function keep(s, said) { if (said.text || said.good) notes[s.id] = said; else delete notes[s.id]
   $('good').setAttribute('aria-pressed', String(said.good)); try { localStorage.setItem(KEEP, JSON.stringify(notes)) } catch { /* a private window keeps them only while it is open */ } count() }
 function count() { const n = Object.keys(notes).length; $('copy').disabled = n === 0; $('copy').textContent = n ? `Copy my ${n} ${n === 1 ? 'note' : 'notes'}` : 'No notes yet' }
-$('copy').onclick = async () => { const text = MAP.flatMap((g) => g.steps).filter((s) => notes[s.id]).map((s) => `${s.n}. ${s.name}: ${notes[s.id].text || 'good'}`).join('\n')
+$('copy').onclick = async () => { const text = [...STEPS.values()].toSorted((a, b) => a.n - b.n).filter((s) => notes[s.id]).map((s) => `${s.n}. ${s.name}: ${notes[s.id].text || 'good'}`).join('\n')
   try { await navigator.clipboard.writeText(text); $('copy').textContent = 'Copied. Paste them in the chat' } catch { prompt('Copy these', text) } }
-$('big').addEventListener('close', () => draw())
-function open(id) { show(seen().findIndex((x) => x.s.id === id)); $('big').showModal() }
-$('x').onclick = () => $('big').close(); $('prev').onclick = () => show(now - 1); $('next').onclick = () => show(now + 1)
-$('big').addEventListener('keydown', (e) => { if (e.target !== $('note') && e.key === 'ArrowLeft') show(now - 1); if (e.target !== $('note') && e.key === 'ArrowRight') show(now + 1) })
-$('big').addEventListener('click', (e) => { if (e.target === $('pics')) $('big').close() })
-draw(); count()
-if (location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoView()
+
+// ── Find ─────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+function hits() { const q = $('words').value.toLowerCase().trim(), words = q.split(/\s+/).filter(Boolean), n = /^\d+$/.test(q) && BYN.get(Number(q))
+  const score = (s) => words.reduce((sum, w) => sum === -1 ? -1 : s.name.toLowerCase().includes(w) ? sum + 3 : `${s.line} ${s.g?.name ?? ''}`.toLowerCase().includes(w) ? sum + 1 : -1, 0)
+  const stages = q && !n ? MAP.filter((g) => score(g) > 2) : q ? [] : MAP, screens = n ? [n] : q ? [...STEPS.values()].filter((s) => score(s) > 0).toSorted((a, b) => score(b) - score(a)).slice(0, 40) : []
+  const row = (s, name, line, open) => el('button', { type: 'button', onclick: () => { $('find').close(); open() } }, image(s, {}, 'phone'), el('span', {}, el('b', { textContent: name }), el('span', { textContent: line })))
+  $('hits').replaceChildren(...stages.map((g) => row(STEPS.get(FACE[g.id]) ?? g.steps[0], g.name, plural(g.steps.length, 'screen', 'screens'), () => { if (root.dataset.view === 'list') $(g.id).scrollIntoView(); else visit(g.id) })),
+    ...screens.map((s) => row(s, `${s.n}. ${s.name}`, `${s.g.name}. ${s.line}`, () => { if (root.dataset.view === 'list') openList(s.id); else { const p = pathWith(s.id); openPath(p, p.steps.findIndex((x) => x.id === s.id)) } })))
+  if (!stages.length && !screens.length) $('hits').append(el('p', { textContent: 'Nothing has that in it. Try one word, like camera, goal or sound.' })) }
+const seek = () => { $('words').value = ''; hits(); $('find').showModal(); $('words').focus() }
+$('ask').onclick = seek; $('find-x').onclick = () => $('find').close(); $('words').oninput = hits; $('find').querySelector('form').onsubmit = (e) => { e.preventDefault(); $('hits').querySelector('button')?.click() }
+$('find').addEventListener('click', (e) => { if (e.target === $('find')) $('find').close() })
+addEventListener('keydown', (e) => { if (e.key === '/' && !$('big').open && !$('find').open && !/INPUT|TEXTAREA/.test(document.activeElement.tagName)) { e.preventDefault(); seek() } })
+route(); count()
 </script>
 </body>
 </html>
