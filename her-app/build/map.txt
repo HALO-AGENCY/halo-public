@@ -75,6 +75,7 @@ not-public-yet | Nearly on | Connected, and HALO is making sure fans can see her
 ! camera-blocked-by-device | Blocked by the phone itself | Points to privacy settings, not the browser.
 ! camera-missing | No camera | Check it's connected, then Try again.
 ! camera-in-use | Camera busy | Another app has it.
+! test-camera | A test camera | HALO never goes live with one, and says where to pick her own.
 ! camera-failed | Camera won't open | Anything else, with Try again.
 ! mic-in-use | Microphone busy | Another app has it. Going live without sound is the quieter button.
 ! mic-muted | No sound | Nobody would hear her. One tap checks again; going live silent is her choice.
