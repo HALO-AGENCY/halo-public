@@ -4,7 +4,7 @@ from html import escape
 from pathlib import Path
 
 HERE = Path(__file__).parent
-SAYS = {'works': 'Works', 'built': 'Built, first real show next', 'next': 'Coming', 'not': 'Not ours to do'}
+SAYS = {'works': 'Works', 'built': 'Built, being tested', 'next': 'Coming', 'not': 'Not ours to do'}
 ring = lambda s: f'<svg class="r {s}" role="img" aria-label="{SAYS[s]}"><title>{SAYS[s]}</title><use href="#{s}"/></svg>'
 
 
@@ -48,7 +48,7 @@ fills = {
         + '</ul></div></div>\n' for g in groups),
     'SITES': ''.join(f'<tr><th scope="row">{r[0]}</th>' + ''.join(cell(c, of) for c, of in zip(r[1:], NAMES)) + '</tr>\n' for r in SITES),
     'CLASS': ''.join(f'<tr><th scope="row">{a}</th><td data-of="Other tools">{b}</td>{cell(c, "HALO")}</tr>\n' for a, b, c in CLASS),
-    'works': ring('works'), 'built': ring('built'),
+    **{s: ring(s) for s in SAYS},
 }
 page = (HERE / 'page.html').read_text()
 for k, v in fills.items():

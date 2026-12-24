@@ -57,6 +57,7 @@ symbol .t{stroke:var(--track)}.r.works{stroke:var(--gold)}.r.built{stroke:var(--
 .bars dd::before{content:'';width:calc((100% - 70px)*var(--s)/6);height:14px;border-radius:7px;background:var(--fill)}
 
 /* every feature */
+.means{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 44px;margin-top:24px}.means li{display:grid;grid-template-columns:24px minmax(0,1fr);gap:12px;color:var(--soft);font-size:16px;line-height:1.45}.means b{color:var(--ink);font-weight:600}
 .pick{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);margin-top:32px;padding:12px 0}
 .pick .wrap{display:flex;gap:8px;flex-wrap:wrap}
 .pick button{display:inline-flex;align-items:center;gap:9px;min-height:46px;padding:0 16px 0 12px;border-radius:23px;background:var(--raised);font-weight:500;font-size:16px;white-space:nowrap}
@@ -115,7 +116,7 @@ footer p{max-width:86ch;text-wrap:pretty}footer p+p{margin-top:8px}
   .steps li{padding:0 0 26px 38px}.steps li:last-child{padding-bottom:0}
   .steps li::before{position:absolute;left:0;top:4px}.steps li:not(:last-child)::after{left:8px;right:auto;top:20px;bottom:-4px;border-top:0;border-left:2px solid var(--main)}
   .steps b{margin-top:0}
-  .speed,.nexts,.rules{grid-template-columns:minmax(0,1fr)}.rules{gap:20px}
+  .speed,.nexts,.rules,.means{grid-template-columns:minmax(0,1fr)}.rules{gap:20px}
   .bars div{grid-template-columns:104px minmax(0,1fr);gap:10px}
   .pick{padding:10px 0}.pick .wrap{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}.pick .wrap::-webkit-scrollbar{display:none}
   .group{grid-template-columns:minmax(0,1fr) 116px;gap:18px 20px;padding-top:60px;align-items:center}
@@ -170,7 +171,13 @@ footer p{max-width:86ch;text-wrap:pretty}footer p+p{margin-top:8px}
 <section id="features">
   <div class="wrap">
     <h2>Everything she can do</h2>
-    <p class="lead">Sixty things a Chaturbate room needs. Press one of these to see only those.</p>
+    <p class="lead">Sixty things a Chaturbate room needs, and how far each one is.</p>
+    <ul class="means">
+      <li>/*works*/<span><b>Works.</b> We watched it happen in a real Chaturbate room.</span></li>
+      <li>/*built*/<span><b>Built, being tested.</b> It is in HALO and passes our own tests. We have not watched it in a real room yet.</span></li>
+      <li>/*next*/<span><b>Coming.</b> Not switched on, or not made yet.</span></li>
+      <li>/*not*/<span><b>Not ours to do.</b> Only she or Chaturbate can, or HALO creators don’t need it.</span></li>
+    </ul>
   </div>
   <div class="pick"><div class="wrap" role="group" aria-label="Show">/*PICK*/</div></div>
   <div class="wrap">/*GROUPS*/</div>
@@ -225,7 +232,7 @@ footer p{max-width:86ch;text-wrap:pretty}footer p+p{margin-top:8px}
   </ol>
 </section>
 <footer><div class="wrap">
-  <p>“Works” means seen in a real room between 19 and 24 December 2026. Goal, menu, title and settings were seen with the camera off, so a whole show with them is still to come.</p>
+  <p>Seen in a real room between 19 and 24 December 2026. Goal, menu, title and settings were seen with the camera off, so a whole show with them is still to come.</p>
   <p>HALO is not part of Chaturbate or of any other site named here. Their names belong to them.</p>
 </div></footer>
 </main>
