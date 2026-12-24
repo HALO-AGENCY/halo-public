@@ -39,7 +39,7 @@ CLASS = [
 ]
 cell = lambda c, of: f'<td data-of="{of}"><span class="c">{ring(c[0])}{escape(c[1])}</span></td>'
 fills = {
-    'FAN': shot('goal', groups[1]['alt'], False) + shot('places-ask', groups[2]['alt'], False) + shot('goal-reached', 'Her goal is reached: the ring is full and gold over her live picture', False),
+    'FAN': shot('goal', groups[1]['alt'], False) + shot('set-chaturbate', 'Her Chaturbate page in Settings: what is on her room now, with Change beside her goal, her tip menu and her room title', False) + shot('goal-reached', 'Her goal is reached: the ring is full and gold over her live picture', False),
     'HER': shot('live', 'Her one camera, live'),
     'PICK': f'<button value="" aria-pressed="true">All <b>{len(rows)}</b></button>' + ''.join(f'<button value="{s}" aria-pressed="false">{ring(s)}{SAYS[s]} <b>{count[s]}</b></button>' for s in SAYS),
     'GROUPS': ''.join(
