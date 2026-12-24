@@ -123,6 +123,7 @@ person-top | Her top tipper | A gold ring, and a thank you ready to say.
 person-regular | A regular | How many nights they came, tip or no tip.
 person-back | Back after a while | Said first, so she can say it out loud.
 person-hide | Hide someone nasty | One press and they are gone from her chat, with Undo right there.
+person-room | Ban, silence or make moderator | In her Chaturbate room itself, for everybody. Folded away, so nobody is banned by a slip of a thumb.
 ! person-note-failed | A note didn't save | What she typed stays, with Try again.
 fans | Fans in the room | Who chatted and who tipped. Each one opens their card.
 person-from-fans | From the list to a card | Press anyone in her room to see who they are and what to say.
@@ -197,8 +198,12 @@ phone-settings | Go live, on a phone | The same, one thumb.
 set-goal | Goal | Steps, and what happens after the last one.
 set-tip-menu | Tip menu | The same menu as on air.
 set-safety | Chat and safety | Who can chat, and who can't.
-set-room-rules | Room rules | What fans see when they arrive.
+set-room-rules | Room rules | Tell her followers she is live, and what fans read when they arrive.
 set-hidden | Hidden people and words | Off her screen. Nobody is told.
+set-room-lists | Her Chaturbate room | Who is banned, silenced or a moderator, and the words that are banned.
+set-room-filter | Chaturbate's own filter | How strict, as one choice, or each kind by itself.
+set-room-bio | Her Chaturbate bio | Changed here, sent with one press.
+set-room-socials | Her links | What people see on her Chaturbate profile. She hides one, changes one, or puts a price on it.
 set-look | Your look | Her colour, how big chat is, light or dark. It follows her to her other devices.
 set-alerts | Alerts | What rings, and how loud.
 set-halo | HALO | Translation, and what it remembers.
