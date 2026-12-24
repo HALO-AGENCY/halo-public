@@ -1,5 +1,5 @@
 # stage | id | title | line. A line starting with ! is a state where something went wrong.
-@ joining | Joining HALO | Cam's own flow, and it works exactly as Cam built it. Only small looks were tidied.
+@ joining | Joining HALO | Cam's own flow, as Cam built it. The ID check and the details form are locked, so nobody can change them by accident.
 invite | Her invitation | Five short stages, one open at a time.
 identity | Her ID | A photo of it, checked by her agency.
 details | Her details | Who she is and how to reach her.
