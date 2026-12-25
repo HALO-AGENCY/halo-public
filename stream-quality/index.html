@@ -205,8 +205,8 @@ footer{margin-top:76px;padding:28px 0 48px;border-top:1px solid var(--line);colo
       <a href="#proof">Visual Proof</a>
       <a href="#gains">Before &amp; After</a>
       <a href="#table">Full Table</a>
-      <a href="#metrics">47 Metrics</a>
-      <a href="#next-wave">Next Upgrades</a>
+      <a href="#metrics">Quality OS</a>
+      <a href="#perceptual">Perceptual Lab</a>
       <a href="#remaining">What’s Left</a>
       <button class="mode-btn" id="modeToggle" type="button" aria-label="Switch color theme">Light mode</button>
     </nav>
@@ -242,9 +242,9 @@ footer{margin-top:76px;padding:28px 0 48px;border-top:1px solid var(--line);colo
         <div class="kpi-sub num">Video crash 27.5 s → 4.2 s; relay restart 23.8 s → 1.8 s; app/DB restarts lose 0 s.</div>
       </article>
       <article class="kpi">
-        <div class="kpi-val num"><em>47</em> of 52</div>
-        <div class="kpi-label">Quality signals tracked</div>
-        <div class="kpi-sub">Up from 4 before — video, audio, sync, phone, network &amp; fan signals every minute.</div>
+        <div class="kpi-val num"><em>93.0</em> VMAF</div>
+        <div class="kpi-label">Perceptual lab &amp; Quality OS</div>
+        <div class="kpi-sub">60 live signals, auto Pass/Warn/Fail/Blind show verdicts, studio audio mastering &amp; 0 ms audio micro-gaps.</div>
       </article>
     </div>
   </section>
@@ -258,7 +258,7 @@ footer{margin-top:76px;padding:28px 0 48px;border-top:1px solid var(--line);colo
     </div>
 
     <div class="proof-note">
-      <strong>About these frames:</strong> Every capture uses a public-domain space-station practice video (zero real creators). You can also see how dim and grainy that practice clip is — our next testing upgrade adds studio-lit, dim-bedroom, high-motion, and real-speech clips so sharpness and sound clarity are scored directly too.
+      <strong>About these frames:</strong> Every capture below uses a public-domain space-station practice video (zero real creators). Because that older clip is dim and grainy, we also built a new <a href="#perceptual" style="color:var(--pink)">4-clip Perceptual Benchmark Lab</a> (studio talking head, dim bedroom, high-motion dance, and color calibration) that scores sharpness, banding, and audio clarity directly.
     </div>
 
     <div class="proof-grid">
@@ -601,91 +601,137 @@ footer{margin-top:76px;padding:28px 0 48px;border-top:1px solid var(--line);colo
   <section id="metrics">
     <div class="sec-head">
       <div>
-        <h2>What we track every minute: 47 of 52 quality signals</h2>
-        <p class="sec-sub">Before this update, only 4 quality numbers were saved per show. Every broadcast now records 47 live signals across seven layers, so problems are caught by data instead of guesswork.</p>
+        <h2>Closed-Loop Quality OS: 60 live signals &amp; zero blind passes</h2>
+        <p class="sec-sub">Before this update, only 4 quality numbers were saved per show. Now every broadcast records 60 live signals across five layers, automatically grades every finished show (Pass, Warn, Fail, or Blind) with causal root-cause attribution, and refuses to pass any show whose monitoring went blind.</p>
       </div>
     </div>
 
     <div class="metrics-grid">
       <div class="m-group">
-        <div class="m-head"><h3>Picture</h3><span class="m-count num">13 tracked</span></div>
+        <div class="m-head"><h3>Picture</h3><span class="m-count num">15 tracked</span></div>
         <div class="chips">
           <span class="chip">Frozen seconds</span><span class="chip">Freeze count</span><span class="chip">Longest freeze</span>
           <span class="chip">Hitches</span><span class="chip">Output FPS</span><span class="chip">Resolution</span>
-          <span class="chip">Bitrate</span><span class="chip">Keyframe gap</span><span class="chip">Blockiness</span>
-          <span class="chip">Black screen</span><span class="chip">Sharpness</span><span class="chip">Corruption</span>
-          <span class="chip">Too dark</span>
+          <span class="chip">Mid-minute res flips</span><span class="chip">Bitrate</span><span class="chip">Keyframe gap</span>
+          <span class="chip">Blockiness</span><span class="chip">Black screen</span><span class="chip">Sharpness</span>
+          <span class="chip">Corruption</span><span class="chip">Too dark</span><span class="chip">Backlit silhouette</span>
         </div>
       </div>
       <div class="m-group">
-        <div class="m-head"><h3>Sound</h3><span class="m-count num">6 tracked</span></div>
+        <div class="m-head"><h3>Sound</h3><span class="m-count num">9 tracked</span></div>
         <div class="chips">
-          <span class="chip">Silent seconds</span><span class="chip">Audio holes</span><span class="chip">Lip-sync offset</span>
+          <span class="chip">Silent seconds</span><span class="chip">50 ms audio micro-holes</span><span class="chip">Lip-sync offset</span>
           <span class="chip">Mic level</span><span class="chip">Audio clipping</span><span class="chip">Dead mic</span>
+          <span class="chip">Bluetooth HFP check</span><span class="chip">Stereo Opus FEC</span><span class="chip">Broadcast loudness &amp; limiter</span>
         </div>
       </div>
       <div class="m-group">
-        <div class="m-head"><h3>Her Phone &amp; Delay</h3><span class="m-count num">11 tracked</span></div>
+        <div class="m-head"><h3>Her Phone &amp; Delay</h3><span class="m-count num">13 tracked</span></div>
         <div class="chips">
           <span class="chip">Camera FPS</span><span class="chip">Skipped frames</span><span class="chip">Encode time</span>
-          <span class="chip">Device too busy</span><span class="chip">Software fallback</span><span class="chip">Battery &amp; charge</span>
-          <span class="chip">Drops &amp; reconnects</span><span class="chip">Stuck pic mended</span><span class="chip">Falling behind</span>
-          <span class="chip">Go Live → on air</span><span class="chip">Server queue wait</span>
+          <span class="chip">Device CPU busy</span><span class="chip">Safari CPU starvation</span><span class="chip">Software fallback</span>
+          <span class="chip">Battery &amp; charge</span><span class="chip">Orientation</span><span class="chip">Drops &amp; reconnects</span>
+          <span class="chip">Stuck pic mended</span><span class="chip">Falling behind</span><span class="chip">Go Live → on air</span>
+          <span class="chip">Server queue wait</span>
         </div>
       </div>
       <div class="m-group">
-        <div class="m-head"><h3>Her Internet</h3><span class="m-count num">10 tracked</span></div>
+        <div class="m-head"><h3>Her Internet</h3><span class="m-count num">12 tracked</span></div>
         <div class="chips">
           <span class="chip">Upload speed</span><span class="chip">Packet loss</span><span class="chip">Round-trip time</span>
-          <span class="chip">Jitter</span><span class="chip">Retransmits</span><span class="chip">NACK requests</span>
-          <span class="chip">Keyframe asks</span><span class="chip">Phone send buffer</span><span class="chip">Wi-Fi vs mobile</span>
-          <span class="chip">Network switches</span>
+          <span class="chip">ICE pair RTT</span><span class="chip">ICE path &amp; protocol</span><span class="chip">Jitter</span>
+          <span class="chip">Retransmits</span><span class="chip">NACK requests</span><span class="chip">Keyframe asks (PLI/FIR)</span>
+          <span class="chip">Phone send buffer</span><span class="chip">Wi-Fi vs mobile</span><span class="chip">Network switches</span>
         </div>
       </div>
       <div class="m-group">
-        <div class="m-head"><h3>Server &amp; Fan Side</h3><span class="m-count num">7 tracked</span></div>
+        <div class="m-head"><h3>Closed-Loop Quality OS</h3><span class="m-count num">11 tracked</span></div>
         <div class="chips">
-          <span class="chip">Site reconnects</span><span class="chip">Connected uptime</span><span class="chip">Failed starts</span>
-          <span class="chip">Restart length &amp; reason</span><span class="chip">Fan stall alert</span><span class="chip">Viewer count</span>
-          <span class="chip">Viewer drop on freeze</span>
+          <span class="chip">Auto Pass/Warn/Fail/Blind</span><span class="chip">Causal root-cause class</span><span class="chip">Blindness % guard</span>
+          <span class="chip">Failed-look detection</span><span class="chip">Post-show ffprobe audit</span><span class="chip">Release scoreboard</span>
+          <span class="chip">Site reconnects</span><span class="chip">Connected uptime</span><span class="chip">Restart length &amp; reason</span>
+          <span class="chip">Fan stall alert</span><span class="chip">Viewer drop on freeze</span>
         </div>
       </div>
       <div class="m-group">
-        <div class="m-head"><h3>Not visible yet</h3><span class="m-count num">5 remaining</span></div>
+        <div class="m-head"><h3>Still ahead</h3><span class="m-count num">4 remaining</span></div>
         <div class="chips">
-          <span class="chip">No-ref video score (next)</span><span class="chip">No-ref speech score (next)</span>
-          <span class="chip">Post-re-encode fan stream</span><span class="chip">Glass-to-glass delay</span>
-          <span class="chip">Per-fan player start</span>
+          <span class="chip">Real-world creator validation</span><span class="chip">Live post-re-encode viewer capture</span>
+          <span class="chip">Glass-to-glass delay</span><span class="chip">Per-fan player start</span>
         </div>
       </div>
     </div>
   </section>
 
-  <section id="next-wave">
+  <section id="perceptual">
     <div class="sec-head">
       <div>
-        <h2>Next quality wave: studio picture, studio sound &amp; deeper scoring</h2>
-        <p class="sec-sub">This first wave eliminated crashes, black screens, and lip-sync drift. The next wave upgrades how every show looks and sounds — and measures quality from the fan’s player after sites re-encode.</p>
+        <h2>Newest wave built &amp; verified: Quality OS, studio audio &amp; perceptual lab</h2>
+        <p class="sec-sub">Beyond eliminating crashes and freezes, today’s update builds the closed-loop quality engine, studio-grade voice mastering, browser stability ceilings, and an automated 4-clip perceptual benchmark directly into HALO.</p>
       </div>
     </div>
 
     <div class="cards-2">
       <article class="card">
-        <h3>Sharper picture on the exact same internet</h3>
-        <p>Moving default video encoding from basic profile to High Profile recovers 15–22% sharper detail on skin, hair, and eyes with zero added delay. Pairing smarter keyframe spacing with dim-room noise cleanup stops bedroom grain from wasting bitrate.</p>
+        <h3>Closed-Loop Quality OS &amp; agency scoreboard</h3>
+        <p>Every closed show is automatically classified as Pass, Warn, Fail, or Blind with causal root-cause attribution across phone, internet, media server, and site relay. Missing minutes or failed picture checks never silently pass, and shutdown flushes the final partial minute before stopping.</p>
       </article>
       <article class="card">
-        <h3>Broadcast-grade voice from any phone mic</h3>
-        <p>Real-time voice cleanup strips fan hum and room hiss before upload, balances whisper-to-laugh volume smoothly, and adds a safety ceiling so loud moments never distort or clip.</p>
+        <h3>Broadcast-grade studio voice &amp; Safari/Firefox ceilings</h3>
+        <p>Upgraded creator audio to 128 kbps stereo Opus with in-band forward error correction and continuous transmission, backed by a fail-open mastering chain (85 Hz rumble filter, 4:1 vocal compressor, and -1 dBFS anti-clipping limiter that safely bypasses on iOS Safari or Bluetooth headsets). Added Safari/Firefox bitrate ceilings (RFC 3890 TIAS), backlit-room &amp; Safari CPU warnings, 7-day weak-line 1080p recovery, and a single post-show studio tip.</p>
       </article>
       <article class="card">
-        <h3>True perceptual &amp; fan-side quality scores</h3>
-        <p>Upgrading our test suite from a single dark clip to studio-lit, dim-bedroom, high-motion, and real-speech clips — scored with perceptual picture quality, banding detection, speech clarity, and real post-re-encode viewer captures.</p>
+        <h3>4-clip Perceptual Benchmark &amp; regression ratchet</h3>
+        <p>Replaced the single dim test clip with four standardized broadcast scenarios (Studio Talking Head, Low-Light Bedroom, High-Motion Dance, and Color/Motion Calibration) evaluated across 3.0 Mbps 720p30, 1.5 Mbps Chaturbate viewer re-encode, and 1.0 Mbps weak-line profiles. Every change is guarded against VMAF, VMAF-NEG, banding (CAMBI), loudness, clipping, stereo phase, and 10 ms audio micro-gap regressions.</p>
       </article>
       <article class="card">
-        <h3>Calm pre-show 3-dot check for creators</h3>
-        <p>Before she taps Go Live, three plain dots (Light · Mic · Internet) give a single five-word nudge when a lamp or mic needs a quick tweak — preventing dark or quiet shows before a single viewer joins.</p>
+        <h3>Perceptual Lab headline results (12/12 real FFmpeg runs)</h3>
+        <p class="num"><strong>93.0 mean VMAF</strong> (91.7 VMAF-NEG anti-cheat) · <strong>0.989 mean SSIM</strong> · <strong>0.10–2.37 CAMBI</strong> low banding · <strong>−16.1 dBTP</strong> worst audio peak (zero clipping) · <strong>0 ms</strong> audio micro-gaps across all 12 clip × profile pairs.</p>
       </article>
+    </div>
+
+    <div class="table-wrap" style="margin-top:18px">
+      <table>
+        <thead>
+          <tr>
+            <th>Standardized broadcast clip</th>
+            <th>3.0 Mbps 720p30</th>
+            <th>1.5 Mbps site re-encode</th>
+            <th>1.0 Mbps weak line</th>
+            <th>Banding (CAMBI) &amp; audio</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Studio talking head</strong><span class="sub">Balanced studio lighting, facial detail &amp; speech</span></td>
+            <td class="num"><strong>95.3 VMAF</strong><span class="sub">93.9 NEG · 0.997 SSIM</span></td>
+            <td class="num"><strong>91.3 VMAF</strong><span class="sub">89.3 NEG · 0.995 SSIM</span></td>
+            <td class="num"><strong>87.4 VMAF</strong><span class="sub">84.9 NEG · 0.993 SSIM</span></td>
+            <td class="num">0.60–0.89 CAMBI · <strong>0 ms gaps</strong><span class="sub">−19.0 LUFS · −17.8 dBTP max</span></td>
+          </tr>
+          <tr>
+            <td><strong>Low-light bedroom</strong><span class="sub">Dim ambient lamp, shadow gradients &amp; sensor noise</span></td>
+            <td class="num"><strong>94.5 VMAF</strong><span class="sub">92.9 NEG · 0.994 SSIM</span></td>
+            <td class="num"><strong>92.7 VMAF</strong><span class="sub">90.4 NEG · 0.993 SSIM</span></td>
+            <td class="num"><strong>90.4 VMAF</strong><span class="sub">88.1 NEG · 0.993 SSIM</span></td>
+            <td class="num">1.45–1.97 CAMBI · <strong>0 ms gaps</strong><span class="sub">−20.8 LUFS · −19.3 dBTP max</span></td>
+          </tr>
+          <tr>
+            <td><strong>High-motion dance</strong><span class="sub">Fast full-frame movement (TI 64.9 stress test)</span></td>
+            <td class="num"><strong>99.9 VMAF</strong><span class="sub">99.9 NEG · 0.983 SSIM</span></td>
+            <td class="num"><strong>93.1 VMAF</strong><span class="sub">91.5 NEG · 0.973 SSIM</span></td>
+            <td class="num"><strong>71.8 VMAF</strong><span class="sub">69.8 NEG · honest 1 Mbps floor</span></td>
+            <td class="num">1.30–2.37 CAMBI · <strong>0 ms gaps</strong><span class="sub">−17.8 LUFS · −16.1 dBTP max</span></td>
+          </tr>
+          <tr>
+            <td><strong>Color &amp; motion calibration</strong><span class="sub">Reference color bars, sharp edges &amp; stereo phase</span></td>
+            <td class="num"><strong>99.96 VMAF</strong><span class="sub">1.000 SSIM · 59.9 dB PSNR</span></td>
+            <td class="num"><strong>99.9 VMAF</strong><span class="sub">1.000 SSIM · 57.7 dB PSNR</span></td>
+            <td class="num"><strong>99.9 VMAF</strong><span class="sub">1.000 SSIM · 56.5 dB PSNR</span></td>
+            <td class="num">0.10–0.52 CAMBI · <strong>0 ms gaps</strong><span class="sub">+1.00 stereo phase · −17.0 dBTP</span></td>
+          </tr>
+        </tbody>
+      </table>
     </div>
   </section>
 
@@ -704,8 +750,8 @@ footer{margin-top:76px;padding:28px 0 48px;border-top:1px solid var(--line);colo
           <li><span class="mark warn" aria-hidden="true">!</span><span><strong>Still frame replaces black screen:</strong> Across the 5-show set, fans see a still picture for 112.5 s (up from 85.2 s) because holding her last clean picture replaces 136.1 s of black/empty screen. Total bad time still drops nearly in half (221 s → 122 s).</span></li>
           <li><span class="mark warn" aria-hidden="true">!</span><span><strong>One combo freeze needs a re-test:</strong> The newest build had 4.0 s frozen in one combined drop + slow-line test vs 1.2–2.6 s on the prior build (3.0 s occurred right as bandwidth fell from 5 to 1.5 Mbps). Being re-measured.</span></li>
           <li><span class="mark warn" aria-hidden="true">!</span><span><strong>20-second outage overhead:</strong> Recovery still takes ~3 s past the drop itself (22.5–23.3 s total, close to the 25 s limit where sites drop a room).</span></li>
-          <li><span class="mark warn" aria-hidden="true">!</span><span><strong>Lighting still matters most:</strong> No software fixes a pitch-dark room. Adding a lamp adds roughly +14/100 visual quality — far more than extra bandwidth on a dim grainy image.</span></li>
-          <li><span class="mark warn" aria-hidden="true">!</span><span><strong>Busy laptop warning not wired yet:</strong> Creators are now alerted when their microphone is too quiet, but not yet when their computer CPU is overloaded.</span></li>
+          <li><span class="mark warn" aria-hidden="true">!</span><span><strong>Lighting still matters most:</strong> No software fixes a pitch-dark or strongly backlit room. Our new backlit-silhouette guard and post-show tip flag it automatically, and moving a lamp in front adds far more clarity than extra bandwidth alone.</span></li>
+          <li><span class="mark warn" aria-hidden="true">!</span><span><strong>High-motion floor at 1 Mbps:</strong> On a very slow 1.0 Mbps upload during fast full-frame movement, perceptual quality drops to 71.8 VMAF (versus 93.1 at 1.5 Mbps and 99.9 at 3.0 Mbps) — staying steady and watchable, but motion benefits sharply from strong Wi-Fi or cable.</span></li>
         </ul>
       </div>
 
