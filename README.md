@@ -4,6 +4,7 @@ Pages HALO shares outside the agency, served by GitHub Pages at https://halo-age
 
 | Page | What it is |
 |---|---|
+| [stream-quality/](https://halo-agency.github.io/halo-public/stream-quality/) | Stream quality, before and after: every streaming upgrade from the 19 December show to the newest update, measured from the fan's side across phone pauses, dropouts, slow lines, audio sync, Android Chrome, and mid-show server crashes, 25 Dec 2026 |
 | [her-app/](https://halo-agency.github.io/halo-public/her-app/) | The streaming app, screen by screen: how a creator goes live, before and new, on a phone and a laptop. The creator and every number are made up. Rebuild with `python3 -I her-app/build/build.py <new pictures> <old pictures>`, 23 Dec 2026 |
 | [chaturbate/](https://halo-agency.github.io/halo-public/chaturbate/) | Chaturbate in HALO: sixty things a creator's room needs and how far each one is, how a change gets there, how it fits her other sites and what comes next. The creator and every number in the pictures are made up. The words are in `chaturbate/build/`; rebuild with `python3 -I chaturbate/build/build.py`, 24 Dec 2026 |
 | [multi-streaming/](https://halo-agency.github.io/halo-public/multi-streaming/) | HALO on every cam site: one camera, ten sign-ins, and the 154 sister sites and white labels that come with them: traffic, each site’s rules, where HALO stands on each, and every live site we know, 24 Dec 2026 |
