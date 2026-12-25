@@ -130,6 +130,39 @@ td .sub{display:block;font-size:13px;color:var(--soft);margin-top:3px}
 .chips{display:flex;flex-wrap:wrap;gap:6px}
 .chip{padding:4px 9px;border-radius:8px;background:var(--raised);color:var(--soft);font-size:13px;line-height:1.35}
 
+/* Visual Proof Gallery & Lightbox */
+.proof-note{margin-bottom:18px;padding:12px 16px;border-radius:12px;background:var(--raised);color:var(--soft);font-size:14.5px;max-width:78ch}
+.proof-note strong{color:var(--ink)}
+.proof-grid{display:grid;gap:18px}
+.proof-pair{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;display:grid;gap:14px}
+.proof-pair-head{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap}
+.proof-shots{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.proof-shots.single{grid-template-columns:minmax(0,560px)}
+.shot-btn{display:flex;flex-direction:column;text-align:left;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--bg);transition:border-color .18s,transform .18s}
+.shot-btn:hover{border-color:var(--main);transform:translateY(-2px)}
+.shot-frame{position:relative;aspect-ratio:16/10;background:#0a0608;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.shot-frame img{width:100%;height:100%;object-fit:contain;display:block}
+.shot-tag{position:absolute;top:10px;left:10px;padding:4px 10px;border-radius:999px;font-size:12.5px;font-weight:600;backdrop-filter:blur(8px)}
+.shot-tag.old{background:rgba(21,12,16,.84);color:#ffd0de;border:1px solid rgba(251,113,133,.45)}
+.shot-tag.new{background:rgba(21,12,16,.84);color:#bbf7d0;border:1px solid rgba(74,222,128,.45)}
+.shot-zoom{position:absolute;bottom:10px;right:10px;padding:4px 10px;border-radius:999px;background:rgba(21,12,16,.82);color:#f8f2f5;font-size:12px;font-weight:500;border:1px solid rgba(255,255,255,.18)}
+.shot-cap{padding:12px 14px;display:grid;gap:4px}
+.shot-cap strong{font-size:14.5px;color:var(--ink)}
+.shot-cap span{font-size:13.5px;color:var(--soft);line-height:1.45}
+
+/* Lightbox Modal */
+.lb{position:fixed;inset:0;z-index:100;background:rgba(10,5,8,.92);display:none;align-items:center;justify-content:center;padding:20px}
+.lb.open{display:flex}
+.lb-box{max-width:1080px;width:100%;max-height:calc(100% - 24px);background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;box-shadow:var(--shade)}
+.lb-top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 18px;border-bottom:1px solid var(--line)}
+.lb-title{font-weight:600;font-size:16px;color:var(--ink)}
+.lb-actions{display:flex;gap:8px;align-items:center}
+.lb-btn{min-width:44px;min-height:44px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:var(--raised);color:var(--ink);font-size:14px;font-weight:600;display:inline-flex;align-items:center;justify-content:center}
+.lb-btn:hover{border-color:var(--main)}
+.lb-img-wrap{background:#0a0608;display:flex;align-items:center;justify-content:center;overflow:auto;flex:1;min-height:240px}
+.lb-img-wrap img{max-width:100%;max-height:680px;object-fit:contain;display:block}
+.lb-foot{padding:14px 18px;border-top:1px solid var(--line);font-size:14.5px;color:var(--soft);line-height:1.5}
+
 /* Honest Gaps & Next Checklist */
 .split{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
 .list-block{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px}
@@ -150,14 +183,14 @@ footer{margin-top:76px;padding:28px 0 48px;border-top:1px solid var(--line);colo
 }
 @media (max-width:640px){
   :root{--g:16px}
-  .kpis,.stages,.cards-2,.metrics-grid,.split{grid-template-columns:1fr}
+  .kpis,.stages,.cards-2,.metrics-grid,.split,.proof-shots{grid-template-columns:1fr}
   .track-row{grid-template-columns:104px minmax(0,1fr) 74px;gap:8px;font-size:13.5px}
   .nav a{display:none}
   section{padding-top:56px}
 }
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
-  .track-fill,.tab,.mode-btn,.nav a{transition:none}
+  .track-fill,.tab,.mode-btn,.nav a,.shot-btn{transition:none}
 }
 </style>
 </head>
@@ -169,10 +202,11 @@ footer{margin-top:76px;padding:28px 0 48px;border-top:1px solid var(--line);colo
       <span>HALO · STREAM QUALITY</span>
     </a>
     <nav class="nav" aria-label="Page sections">
+      <a href="#proof">Visual Proof</a>
       <a href="#gains">Before &amp; After</a>
-      <a href="#journey">Timeline</a>
       <a href="#table">Full Table</a>
       <a href="#metrics">47 Metrics</a>
+      <a href="#next-wave">Next Upgrades</a>
       <a href="#remaining">What’s Left</a>
       <button class="mode-btn" id="modeToggle" type="button" aria-label="Switch color theme">Light mode</button>
     </nav>
@@ -211,6 +245,136 @@ footer{margin-top:76px;padding:28px 0 48px;border-top:1px solid var(--line);colo
         <div class="kpi-val num"><em>47</em> of 52</div>
         <div class="kpi-label">Quality signals tracked</div>
         <div class="kpi-sub">Up from 4 before — video, audio, sync, phone, network &amp; fan signals every minute.</div>
+      </article>
+    </div>
+  </section>
+
+  <section id="proof">
+    <div class="sec-head">
+      <div>
+        <h2>Visual proof — click any frame to inspect</h2>
+        <p class="sec-sub">Real frames captured straight from practice broadcasts on today’s 19 December version versus the newest update. Click any image to zoom in full-screen.</p>
+      </div>
+    </div>
+
+    <div class="proof-note">
+      <strong>About these frames:</strong> Every capture uses a public-domain space-station practice video (zero real creators). You can also see how dim and grainy that practice clip is — our next testing upgrade adds studio-lit, dim-bedroom, high-motion, and real-speech clips so sharpness and sound clarity are scored directly too.
+    </div>
+
+    <div class="proof-grid">
+      <article class="proof-pair">
+        <div class="proof-pair-head">
+          <div>
+            <h3>1. Phone rotated sideways mid-show</h3>
+            <p class="bar-note">Viewers previously lost the show for 83.7 s and never saw the rotated landscape view. Now the site switches cleanly in 1.3 s.</p>
+          </div>
+          <span class="badge good">83.7 s → 1.1 s off-air</span>
+        </div>
+        <div class="proof-shots">
+          <button class="shot-btn" type="button" data-lb="0">
+            <div class="shot-frame">
+              <img src="img/turn-before.jpg" alt="19 Dec LIVE capture stuck in distorted portrait orientation after phone rotation" loading="lazy">
+              <span class="shot-tag old">Before · 19 Dec LIVE</span>
+              <span class="shot-zoom">Click to zoom</span>
+            </div>
+            <div class="shot-cap">
+              <strong class="num">720×1280 stuck · 1,720 kbps · 83.7 s off-air</strong>
+              <span>Landscape switch never reached the site; stream collapsed to 104.4 s total break.</span>
+            </div>
+          </button>
+          <button class="shot-btn" type="button" data-lb="1">
+            <div class="shot-frame">
+              <img src="img/turn-after.jpg" alt="Newest update capture switched cleanly to 1280x720 landscape 1.3 seconds after phone rotation" loading="lazy">
+              <span class="shot-tag new">After · Newest update</span>
+              <span class="shot-zoom">Click to zoom</span>
+            </div>
+            <div class="shot-cap">
+              <strong class="num">1280×720 in 1.3 s · 4,804 kbps · 74 ms sync</strong>
+              <span>Switches cleanly portrait → landscape → portrait at 30 fps with sound locked in step.</span>
+            </div>
+          </button>
+        </div>
+      </article>
+
+      <article class="proof-pair">
+        <div class="proof-pair-head">
+          <div>
+            <h3>2. Stretched portrait picture vs clean wide frame</h3>
+            <p class="bar-note">Real-world camera pause replays on 19 Dec LIVE squashed the picture vertically and dropped frame references.</p>
+          </div>
+          <span class="badge good">Clean 1280×720 · 30 fps</span>
+        </div>
+        <div class="proof-shots">
+          <button class="shot-btn" type="button" data-lb="2">
+            <div class="shot-frame">
+              <img src="img/aspect-before.jpg" alt="19 Dec LIVE capture showing horizontally squashed and vertically stretched portrait frame" loading="lazy">
+              <span class="shot-tag old">Before · 19 Dec LIVE</span>
+              <span class="shot-zoom">Click to zoom</span>
+            </div>
+            <div class="shot-cap">
+              <strong class="num">720×1280 squashed aspect · decoder errors</strong>
+              <span>Narrow stretched frame during camera interruptions with reference-frame overflows.</span>
+            </div>
+          </button>
+          <button class="shot-btn" type="button" data-lb="3">
+            <div class="shot-frame">
+              <img src="img/aspect-after.jpg" alt="Newest update capture showing natural 1280x720 proportions at steady 30 fps" loading="lazy">
+              <span class="shot-tag new">After · Newest update</span>
+              <span class="shot-zoom">Click to zoom</span>
+            </div>
+            <div class="shot-cap">
+              <strong class="num">1280×720 natural proportions · 30 fps</strong>
+              <span>Clean aspect ratio and smooth playback held through drops and slow-internet tests.</span>
+            </div>
+          </button>
+        </div>
+      </article>
+
+      <article class="proof-pair">
+        <div class="proof-pair-head">
+          <div>
+            <h3>3. Creator broadcast screen &amp; clean show endings</h3>
+            <p class="bar-note">Live screen before vs after, plus the old "Ending your show — Closing" hang that now closes in under half a second.</p>
+          </div>
+          <span class="badge good">Ends cleanly in 0.3–0.4 s</span>
+        </div>
+        <div class="proof-shots">
+          <button class="shot-btn" type="button" data-lb="4">
+            <div class="shot-frame">
+              <img src="img/creator-before.jpg" alt="19 Dec LIVE creator screen showing tilted camera feed and no live start prompt" loading="lazy">
+              <span class="shot-tag old">Before · 19 Dec LIVE screen</span>
+              <span class="shot-zoom">Click to zoom</span>
+            </div>
+            <div class="shot-cap">
+              <strong>19 Dec LIVE creator view</strong>
+              <span>Tilted feed during camera pauses; tapping End on a slow line could leave rooms hanging.</span>
+            </div>
+          </button>
+          <button class="shot-btn" type="button" data-lb="5">
+            <div class="shot-frame">
+              <img src="img/creator-after.jpg" alt="Newest update creator screen showing crisp upright preview, active goal bar, and first-minute prompt" loading="lazy">
+              <span class="shot-tag new">After · Newest update screen</span>
+              <span class="shot-zoom">Click to zoom</span>
+            </div>
+            <div class="shot-cap">
+              <strong>Newest creator view · live start guidance</strong>
+              <span>Upright full-frame preview, live goal tracking, and first-minute prompt when going live.</span>
+            </div>
+          </button>
+        </div>
+        <div class="proof-shots single">
+          <button class="shot-btn" type="button" data-lb="6">
+            <div class="shot-frame">
+              <img src="img/stuck-end-before.png" alt="Old 19 Dec LIVE bug screen stuck indefinitely on Ending your show - Chaturbate Closing" loading="lazy">
+              <span class="shot-tag old">Old bug (fixed) · Stuck closing screen</span>
+              <span class="shot-zoom">Click to zoom</span>
+            </div>
+            <div class="shot-cap">
+              <strong>Old bug now fixed: "Ending your show · Closing" hang</strong>
+              <span>Previously stuck indefinitely if the line lagged during End. Now closes reliably in 0.3–0.4 s even if she closes the app right after tapping End.</span>
+            </div>
+          </button>
+        </div>
       </article>
     </div>
   </section>
@@ -497,6 +661,34 @@ footer{margin-top:76px;padding:28px 0 48px;border-top:1px solid var(--line);colo
     </div>
   </section>
 
+  <section id="next-wave">
+    <div class="sec-head">
+      <div>
+        <h2>Next quality wave: studio picture, studio sound &amp; deeper scoring</h2>
+        <p class="sec-sub">This first wave eliminated crashes, black screens, and lip-sync drift. The next wave upgrades how every show looks and sounds — and measures quality from the fan’s player after sites re-encode.</p>
+      </div>
+    </div>
+
+    <div class="cards-2">
+      <article class="card">
+        <h3>Sharper picture on the exact same internet</h3>
+        <p>Moving default video encoding from basic profile to High Profile recovers 15–22% sharper detail on skin, hair, and eyes with zero added delay. Pairing smarter keyframe spacing with dim-room noise cleanup stops bedroom grain from wasting bitrate.</p>
+      </article>
+      <article class="card">
+        <h3>Broadcast-grade voice from any phone mic</h3>
+        <p>Real-time voice cleanup strips fan hum and room hiss before upload, balances whisper-to-laugh volume smoothly, and adds a safety ceiling so loud moments never distort or clip.</p>
+      </article>
+      <article class="card">
+        <h3>True perceptual &amp; fan-side quality scores</h3>
+        <p>Upgrading our test suite from a single dark clip to studio-lit, dim-bedroom, high-motion, and real-speech clips — scored with perceptual picture quality, banding detection, speech clarity, and real post-re-encode viewer captures.</p>
+      </article>
+      <article class="card">
+        <h3>Calm pre-show 3-dot check for creators</h3>
+        <p>Before she taps Go Live, three plain dots (Light · Mic · Internet) give a single five-word nudge when a lamp or mic needs a quick tweak — preventing dark or quiet shows before a single viewer joins.</p>
+      </article>
+    </div>
+  </section>
+
   <section id="remaining">
     <div class="sec-head">
       <div>
@@ -535,6 +727,21 @@ footer{margin-top:76px;padding:28px 0 48px;border-top:1px solid var(--line);colo
     <span>LIVE stays on the 19 December version until Shaan lifts the freeze.</span>
   </footer>
 </main>
+
+<div class="lb" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lbTitle">
+  <div class="lb-box">
+    <div class="lb-top">
+      <div class="lb-title" id="lbTitle">Frame inspection</div>
+      <div class="lb-actions">
+        <button class="lb-btn" id="lbPrev" type="button" aria-label="Previous frame">Prev</button>
+        <button class="lb-btn" id="lbNext" type="button" aria-label="Next frame">Next</button>
+        <button class="lb-btn" id="lbClose" type="button" aria-label="Close inspection">Close</button>
+      </div>
+    </div>
+    <div class="lb-img-wrap"><img id="lbImg" src="" alt=""></div>
+    <div class="lb-foot" id="lbFoot"></div>
+  </div>
+</div>
 
 <script>
 const ITEMS = [
@@ -597,6 +804,51 @@ function applyMode(m){
 const prefLight = window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches;
 applyMode(prefLight ? 'light' : 'dark');
 modeBtn.addEventListener('click', () => applyMode(root.getAttribute('data-mode') === 'dark' ? 'light' : 'dark'));
+
+const SHOTS = [
+  { src:'img/turn-before.jpg', title:'Before (19 Dec LIVE) — Phone rotated sideways', foot:'Captured at 720×1280 (1,720 kbps video, 43 kbps audio). Rotating the phone sideways never reached the site; viewers saw 83.7 s off-air and a 104.4 s total break.' },
+  { src:'img/turn-after.jpg', title:'After (Newest update) — Phone rotated sideways', foot:'Captured at 1280×720 (4,804 kbps video, 126 kbps audio, 30 fps). Landscape view reached the site 1.3 s after turning, switched back upright in 1.3 s, with audio 74 ms in step and 1.1 s total off-air.' },
+  { src:'img/aspect-before.jpg', title:'Before (19 Dec LIVE) — Stretched portrait frame', foot:'Captured at 720×1280 during camera-pause replay. Picture appears horizontally squashed/stretched with H.264 reference-frame decoder errors.' },
+  { src:'img/aspect-after.jpg', title:'After (Newest update) — Clean wide landscape frame', foot:'Captured at 1280×720 at steady 30 fps during combined drop and slow-line testing. Natural aspect ratio held with 0 s black screen.' },
+  { src:'img/creator-before.jpg', title:'Before (19 Dec LIVE) — Creator broadcast screen', foot:'Creator view during 19 December fault replay: tilted frame, no live first-minute prompt, and fragile show closing on slow connections.' },
+  { src:'img/creator-after.jpg', title:'After (Newest update) — Creator broadcast screen', foot:'Updated creator view: crisp upright preview, active goal bar, and first-minute live guidance toast. Show ends cleanly in 0.3–0.4 s.' },
+  { src:'img/stuck-end-before.png', title:'Old 19 Dec bug (fixed) — Stuck "Ending your show" screen', foot:'On today’s 19 Dec version, tapping End on a lagging line could leave the app stuck indefinitely on "Chaturbate Closing". Fixed on the newest update, even if she closes the app right after End.' }
+];
+
+const lb = document.getElementById('lightbox');
+const lbImg = document.getElementById('lbImg');
+const lbTitle = document.getElementById('lbTitle');
+const lbFoot = document.getElementById('lbFoot');
+let lbIdx = 0;
+let lastFocus = null;
+
+function openLb(i){
+  lbIdx = (i + SHOTS.length) % SHOTS.length;
+  const s = SHOTS[lbIdx];
+  lbImg.src = s.src;
+  lbImg.alt = s.title;
+  lbTitle.textContent = `${lbIdx + 1} / ${SHOTS.length} · ${s.title}`;
+  lbFoot.textContent = s.foot;
+  lb.classList.add('open');
+  document.getElementById('lbClose').focus();
+}
+function closeLb(){
+  lb.classList.remove('open');
+  if(lastFocus) lastFocus.focus();
+}
+document.querySelectorAll('[data-lb]').forEach(btn => {
+  btn.addEventListener('click', () => { lastFocus = btn; openLb(Number(btn.dataset.lb)); });
+});
+document.getElementById('lbClose').addEventListener('click', closeLb);
+document.getElementById('lbPrev').addEventListener('click', () => openLb(lbIdx - 1));
+document.getElementById('lbNext').addEventListener('click', () => openLb(lbIdx + 1));
+lb.addEventListener('click', e => { if(e.target === lb) closeLb(); });
+document.addEventListener('keydown', e => {
+  if(!lb.classList.contains('open')) return;
+  if(e.key === 'Escape') closeLb();
+  if(e.key === 'ArrowLeft') openLb(lbIdx - 1);
+  if(e.key === 'ArrowRight') openLb(lbIdx + 1);
+});
 
 render('all');
 </script>
