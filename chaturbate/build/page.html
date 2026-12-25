@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Chaturbate in HALO</title>
-<meta name="description" content="Everything a creator can do in her Chaturbate room from HALO, how it works, how it fits her other sites, and what comes next. 24 Dec 2026.">
+<meta name="description" content="Christmas update (25 Dec 2026): everything a creator can do in her Chaturbate room from HALO, what is new on the test version, and what comes next.">
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#150c10" media="(prefers-color-scheme: dark)">
 <meta name="theme-color" content="#fbf4f6" media="(prefers-color-scheme: light)">
@@ -40,6 +40,15 @@ symbol .t{stroke:var(--track)}.r.works{stroke:var(--gold)}.r.built{stroke:var(--
 .fan picture:nth-child(2) .shot{transform:translateX(20%) translateY(26px) rotate(7deg)}
 .fan picture:nth-child(3) .shot{transform:translateX(-50%)}
 .made{margin-top:26px;font-size:15px;color:var(--soft)}
+
+/* christmas update band */
+.xmas{padding-top:52px}
+.xmas-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px 20px}
+.xmas-tag{display:inline-block;padding:4px 12px;border-radius:999px;background:var(--tint);color:var(--pink);font-size:13px;font-weight:600;letter-spacing:.03em;text-transform:uppercase}
+.xmas-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:24px}
+.xmas-card{padding:22px 24px;border-radius:20px;background:var(--card);border:1px solid var(--line)}
+.xmas-card b{display:block;font-size:18px;font-weight:600;line-height:1.3;color:var(--ink)}
+.xmas-card span{display:block;margin-top:6px;font-size:16px;line-height:1.45;color:var(--soft);text-wrap:pretty}
 
 /* one change */
 .steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:40px}
@@ -116,7 +125,7 @@ footer p{max-width:86ch;text-wrap:pretty}footer p+p{margin-top:8px}
   .steps li{padding:0 0 26px 38px}.steps li:last-child{padding-bottom:0}
   .steps li::before{position:absolute;left:0;top:4px}.steps li:not(:last-child)::after{left:8px;right:auto;top:20px;bottom:-4px;border-top:0;border-left:2px solid var(--main)}
   .steps b{margin-top:0}
-  .speed,.nexts,.rules,.means{grid-template-columns:minmax(0,1fr)}.rules{gap:20px}
+  .speed,.nexts,.rules,.means,.xmas-grid{grid-template-columns:minmax(0,1fr)}.rules{gap:20px}
   .bars div{grid-template-columns:104px minmax(0,1fr);gap:10px}
   .pick{padding:10px 0}.pick .wrap{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}.pick .wrap::-webkit-scrollbar{display:none}
   .group{grid-template-columns:minmax(0,1fr) 116px;gap:18px 20px;padding-top:60px;align-items:center}
@@ -144,10 +153,35 @@ footer p{max-width:86ch;text-wrap:pretty}footer p+p{margin-top:8px}
   <div>
     <h1>Her Chaturbate room, run from one app</h1>
     <p class="lead">She goes live, reads her chat, sets her goal and hides from home, all in HALO. HALO makes the change in her room, looks that it is really there, and only then says it is done.</p>
-    <p class="made">24 December 2026. The creator, the fans and the numbers in these pictures are made up.</p>
+    <p class="made">25 December 2026 · Christmas update. Everything new below is on the test version first; creators stay on the current version until three full shows pass cleanly. The creator, the fans and the numbers in these pictures are made up.</p>
   </div>
   <div class="fan">/*FAN*/</div>
 </div>
+
+<section class="wrap xmas" id="christmas">
+  <div class="xmas-head">
+    <h2>What’s new on the test version</h2>
+    <span class="xmas-tag">25 December update</span>
+  </div>
+  <div class="xmas-grid">
+    <div class="xmas-card">
+      <b>One Chaturbate page in her app</b>
+      <span>Goal, tip menu, title, blocked places, bio, social links, bans and moderators all sit under Settings → Chaturbate, showing whether each room app is really running.</span>
+    </div>
+    <div class="xmas-card">
+      <b>Missed changes never go quiet</b>
+      <span>If a ban, bio, price or room setting fails to reach Chaturbate, her app tells her on Home, Notifications, Settings and over her live picture with a direct link to resend — and staff on duty are alerted too.</span>
+    </div>
+    <div class="xmas-card">
+      <b>Safer Go Live and steadier picture</b>
+      <span>An unreadable blocked place holds Go Live safely. Pressing End reaches HALO even if she closes her phone right away, and a slow line no longer leaves audio behind her picture.</span>
+    </div>
+    <div class="xmas-card">
+      <b>12 of 12 real-room checks passed this morning</b>
+      <span>At 04:22 UTC on 25 December, HALO automatically ran every goal, tip menu and rotating-notice check against a real Chaturbate room (off air) in 1.8 to 6.2 seconds per step.</span>
+    </div>
+  </div>
+</section>
 
 <section class="wrap" id="how">
   <h2>What happens when she presses Send</h2>
@@ -158,12 +192,14 @@ footer p{max-width:86ch;text-wrap:pretty}footer p+p{margin-top:8px}
     <li><b>Then it says Done</b><span>If the change isn’t there, she is told so, with one thing to do.</span></li>
   </ol>
   <div class="speed">
-    <div><h3>Send to seen, in seconds</h3><p>Measured in a real room on 24 December, with the camera off. The older way took between 6 and 30.</p></div>
+    <div><h3>Send to seen, in seconds</h3><p>Measured automatically in a real room at 04:22 UTC on 25 December, with the camera off (12 of 12 checks passed). The older way took 6 to 30 seconds.</p></div>
     <dl class="bars">
-      <div><dt>Goal up</dt><dd style="--s:4.2">4.2 s</dd></div>
-      <div><dt>Goal off</dt><dd style="--s:5.1">5.1 s</dd></div>
-      <div><dt>Tip menu up</dt><dd style="--s:5.2">5.2 s</dd></div>
-      <div><dt>Tip menu off</dt><dd style="--s:2.9">2.9 s</dd></div>
+      <div><dt>Goal up</dt><dd style="--s:3.6">3.6 s</dd></div>
+      <div><dt>Goal off</dt><dd style="--s:4.7">4.7 s</dd></div>
+      <div><dt>Tip menu up</dt><dd style="--s:5.6">5.6 s</dd></div>
+      <div><dt>Tip menu off</dt><dd style="--s:2.8">2.8 s</dd></div>
+      <div><dt>Notices up</dt><dd style="--s:3.1">3.1 s</dd></div>
+      <div><dt>Notices off</dt><dd style="--s:1.8">1.8 s</dd></div>
     </dl>
   </div>
 </section>
@@ -232,7 +268,7 @@ footer p{max-width:86ch;text-wrap:pretty}footer p+p{margin-top:8px}
   </ol>
 </section>
 <footer><div class="wrap">
-  <p>Seen in a real room between 19 and 24 December 2026. Goal, menu, title and settings were seen with the camera off, so a whole show with them is still to come.</p>
+  <p>Seen in a real room between 19 and 25 December 2026. Goal, menu, title, notices and settings were verified with the camera off; three full on-camera shows on the test version come next before creators move over.</p>
   <p>HALO is not part of Chaturbate or of any other site named here. Their names belong to them.</p>
 </div></footer>
 </main>
